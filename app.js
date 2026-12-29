@@ -240,7 +240,7 @@ function help() {
 }
 
 /* ---------- reminders, sharing, files ---------- */
-function mark(x) { return x.kind === "expected" ? { d: x.opens, txt: "Check if applications are open: " + x.name.en } : { d: x.closes, txt: "Last date: " + x.name.en }; }
+function mark(x) { return x.kind === "expected" && x.opens > today() ? { d: x.opens, txt: "Check if applications are open: " + x.name.en } : { d: x.closes, txt: "Last date: " + x.name.en }; }
 function ics(xs) {
   function e(s) { return s.replace(/[\\;,]/g, "\\$&").replace(/\n/g, "\\n"); }
   function fold(s) { var o = ""; while (s.length > 70) { o += s.slice(0, 70) + "\r\n "; s = s.slice(70); } return o + s; }
@@ -249,7 +249,7 @@ function ics(xs) {
   xs.forEach(function (x) {
     var m = mark(x);
     a.push("BEGIN:VEVENT", "UID:" + x.id + "-2027@biotech-internships", "DTSTAMP:" + stamp, "DTSTART;VALUE=DATE:" + c(m.d), "DTEND;VALUE=DATE:" + c(shift(m.d, 1)), "SUMMARY:" + e(m.txt), "DESCRIPTION:" + e("Official page: " + x.link), "URL:" + x.link);
-    (x.kind === "expected" ? ["PT9H"] : ["-P6DT15H", "-P2DT15H", "-PT15H"]).forEach(function (g) { a.push("BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + e(m.txt), "TRIGGER:" + g, "END:VALARM"); });
+    (m.d === x.opens ? ["PT9H"] : ["-P6DT15H", "-P2DT15H", "-PT15H"]).forEach(function (g) { a.push("BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + e(m.txt), "TRIGGER:" + g, "END:VALARM"); });
     a.push("END:VEVENT");
   });
   return a.concat("END:VCALENDAR", "").map(fold).join("\r\n");

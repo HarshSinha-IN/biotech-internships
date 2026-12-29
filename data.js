@@ -164,6 +164,44 @@ window.LISTINGS = [
     sources: ["https://iicb.res.in/sites/default/files/news-events/Notification%20CSIR-IICB%20Internship%20Program-%202027%20updated.pdf", "https://iicb.res.in/academics/summer-internship", "https://www.biotecnika.org/2026/12/csir-iicb-internship-2027-2/"]
   },
   {
+    id: "iiscphcco",
+    kind: "expected",
+    opens: "2026-12-29",
+    closes: "2027-01-31",
+    fit: "ask",
+    paid: true, abroad: false, remote: false,
+    name: { en: "IISc cancer computing summer training", bn: "IISc ক্যানসার কম্পিউটিং সামার ট্রেনিং" },
+    host: { en: "Param Hansa Centre for Computational Oncology, Indian Institute of Science", bn: "পরম হংস সেন্টার ফর কম্পিউটেশনাল অঙ্কোলজি, ইন্ডিয়ান ইনস্টিটিউট অফ সায়েন্স" },
+    city: { en: "Bengaluru", bn: "বেঙ্গালুরু" },
+    pay: { en: "₹15,000 mentioned, not confirmed", bn: "₹১৫,০০০-এর উল্লেখ আছে, নিশ্চিত নয়" },
+    length: { en: "About 6 weeks, May to June", bn: "প্রায় ৬ সপ্তাহ, মে থেকে জুন" },
+    fee: { en: "None, according to one website", bn: "একটি ওয়েবসাইট অনুযায়ী লাগে না" },
+    summary: {
+      en: "Learn how computers and maths are used to study cancer, at one of India's top institutes. About 25 bachelor's students were taken in past years.",
+      bn: "দেশের সেরা প্রতিষ্ঠানগুলোর একটিতে কম্পিউটার ও অঙ্ক দিয়ে ক্যানসার নিয়ে গবেষণা শেখার সুযোগ। আগের বছরগুলোতে প্রায় ২৫ জন স্নাতক পড়ুয়া নেওয়া হয়েছিল।"
+    },
+    todo: {
+      en: ["Attend lectures and guest talks on campus.", "Do hands-on computer sessions. This is dry lab work, not work at a bench."],
+      bn: ["ক্যাম্পাসে ক্লাস ও অতিথি বিজ্ঞানীদের বক্তৃতায় যোগ দেওয়া।", "কম্পিউটারে হাতে-কলমে কাজ করা। এটি ড্রাই ল্যাবের কাজ, বেঞ্চে বসে পরীক্ষা নয়।"]
+    },
+    who: {
+      en: ["Bachelor's students. Life sciences is on the list, according to one website.", "No rule about year of study or marks was found. Ask first."],
+      bn: ["স্নাতক স্তরের পড়ুয়া। একটি ওয়েবসাইট অনুযায়ী তালিকায় জীববিজ্ঞানও আছে।", "কোন বর্ষ বা কত নম্বর লাগবে, তা পাওয়া যায়নি। আগে জিজ্ঞেস করে নাও।"]
+    },
+    apply: {
+      en: ["Open the IISc page and look for the 2027 notice.", "Check the last date and if 2nd-year students can apply.", "If it is open, apply online early."],
+      bn: ["IISc-এর পাতা খুলে ২০২৭-এর বিজ্ঞপ্তি খোঁজো।", "শেষ তারিখ আর দ্বিতীয় বর্ষের পড়ুয়ারা আবেদন করতে পারে কি না, দেখে নাও।", "ফর্ম খোলা থাকলে আগেভাগে অনলাইনে আবেদন করো।"]
+    },
+    unsure: {
+      en: ["The last date of 31 January comes from one website only. In 2024 the last date was 10 January, so check this week.", "The dates, pay and rules for 2027 were not confirmed on IISc's own website."],
+      bn: ["শেষ তারিখ ৩১ জানুয়ারি, এই তথ্য শুধু একটি ওয়েবসাইটের। ২০২৪-এ শেষ তারিখ ছিল ১০ জানুয়ারি, তাই এই সপ্তাহেই দেখে নাও।", "২০২৭-এর তারিখ, ভাতা ও নিয়ম IISc-এর নিজের ওয়েবসাইটে মিলিয়ে দেখা যায়নি।"]
+    },
+    docs: ["cv", "marks", "statement"],
+    rules: {},
+    link: "https://be.iisc.ac.in/~mkjolly/summer-training-program-at-param-hansa-centre-for-computational-oncology/",
+    sources: ["https://pharmastuff.org/job/iisc-phcco-summer-training"]
+  },
+  {
     id: "amgen",
     kind: "dated",
     closes: "2027-02-01",
