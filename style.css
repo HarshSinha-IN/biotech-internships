@@ -67,6 +67,7 @@ main{padding-block:24px 40px;min-height:70vh}
 .btns{display:flex;flex-wrap:wrap;gap:8px}
 
 .bar{display:grid;gap:10px;margin-bottom:16px}
+.bar input,.bar select{height:50px}
 .field{display:grid;gap:4px}.field>span{font-weight:600;font-size:.95rem}
 input:not([type=checkbox]),select,textarea{width:100%;min-height:46px;border:1px solid var(--field);border-radius:8px;background:var(--card);padding:8px 12px}
 textarea{resize:vertical;line-height:1.55}
@@ -133,7 +134,7 @@ details.panel[open] summary{margin-bottom:12px}
   .nav a svg{display:none}.nav a:hover{background:var(--tint)}
   .nav a[aria-current]{background:var(--tint)}
   main{padding-top:36px}
-  .bar{grid-template-columns:minmax(260px,1fr) auto;align-items:end}
+  .bar{grid-template-columns:minmax(260px,1fr) 260px auto;align-items:end}
   .detail{grid-template-columns:minmax(0,1fr) 330px;align-items:start}
   .side{position:sticky;top:80px}
   .jdlang{width:auto}

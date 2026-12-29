@@ -29,7 +29,7 @@ var T = {
   nextUp: ["Closing next", "সবার আগে শেষ হচ্ছে"], view: ["View details", "বিস্তারিত দেখো"],
   search: ["Search", "খোঁজো"], searchPh: ["City, institute or topic", "শহর, প্রতিষ্ঠান বা বিষয়"],
   sort: ["Sort by", "কোন ক্রমে"], sDate: ["Last date, soonest first", "শেষ তারিখ আগে যার"], sFit: ["Best fit for 2nd year", "দ্বিতীয় বর্ষের জন্য উপযুক্ত"],
-  filters: ["Filters", "ফিল্টার"], fOpen: ["Open now", "এখন খোলা"], fPaid: ["Paid", "ভাতা আছে"], fGood: ["Good fit", "ভালো মিল"], fKol: ["Kolkata", "কলকাতা"], fRemote: ["Can be remote", "বাড়ি থেকে সম্ভব"],
+  filters: ["Filters", "ফিল্টার"], fOpen: ["Open now", "এখন খোলা"], fPaid: ["Paid", "ভাতা আছে"], fGood: ["Good fit", "ভালো মিল"], where_: ["Where", "কোথায়"], wAll: ["Anywhere", "যেকোনো জায়গা"], wRemote: ["Remote, from home", "রিমোট, বাড়ি থেকে"], wAbroad: ["Abroad", "বিদেশ"], wAllOf: ["All of {r}", "পুরো {r}"], watch: ["Watch these: dates not known yet", "নজর রাখো: তারিখ এখনও জানা যায়নি"],
   list: ["List", "তালিকা"], timeline: ["Timeline", "সময়রেখা"], none: ["Nothing matches these filters.", "এই ফিল্টারে কিছু মিলছে না।"], clear: ["Clear filters", "ফিল্টার মুছে দাও"],
   save: ["Save", "সেভ করো"], saved: ["Saved", "সেভ করা আছে"], tSaved: ["Saved to My list", "আমার তালিকায় সেভ হয়েছে"], tGone: ["Removed from My list", "আমার তালিকা থেকে সরানো হয়েছে"],
   noSave: ["This browser is blocking saving, so your list will be lost when you close the page.", "এই ব্রাউজারে সেভ করা যাচ্ছে না, পাতা বন্ধ করলে তালিকা মুছে যাবে।"],
@@ -114,7 +114,7 @@ function judge(x) {
 }
 
 /* ---------- pages ---------- */
-var F = { q: "", sort: "date", on: {}, view: "list" }, cardLang = {}, jdLang = null, jdFor = null;
+var F = { q: "", where: "", sort: "date", on: {}, view: "list" }, cardLang = {}, jdLang = null, jdFor = null;
 
 function saveBtn(x) { var on = !!S.my[x.id]; return '<button type="button" class="btn" data-save="' + x.id + '" aria-pressed="' + on + '">' + icon("my") + "<span>" + t(on ? "saved" : "save") + '</span></button>'; }
 function tags(x) {
@@ -127,14 +127,28 @@ function card(x) {
     '<div lang="' + l + '" class="stack"><h3><a href="#/i/' + x.id + '">' + x.name[l] + "</a></h3><p>" + x.summary[l] + '</p><div class="meta"><div>' + icon("pin") + "<span>" + x.city[l] + "</span></div><div>" + icon("money") + "<span>" + x.pay[l] + "</span></div><div>" + icon("time") + "<span>" + x.length[l] + "</span></div></div></div>" +
     '<div class="btns"><a class="btn main" href="#/i/' + x.id + '" aria-label="' + esc(t("view") + ": " + x.name[S.lang]) + '">' + t("view") + '</a><button type="button" class="btn" data-cardlang="' + x.id + '" lang="' + o + '">' + (o === "bn" ? "বাংলা" : "English") + "</button>" + saveBtn(x) + "</div></article>";
 }
+/* w: "" | "remote" | "abroad" | "r:<region>" | a city. Listings marked "any" match every place in India. */
+function inPlace(x, w) {
+  if (!w) return true;
+  if (w === "remote") return x.remote;
+  if (w === "abroad") return x.places.indexOf("abroad") >= 0;
+  return x.places.some(function (p) { return p === "any" || p === w || (window.PLACES[p] && "r:" + window.PLACES[p].r === w); });
+}
+function whereSelect() {
+  var P = window.PLACES, R = window.REGIONS;
+  function opt(v, lab) { return '<option value="' + v + '"' + (v === F.where ? " selected" : "") + ">" + lab + " (" + num(L.filter(function (x) { return inPlace(x, v); }).length) + ")</option>"; }
+  return '<label class="field"><span>' + t("where_") + '</span><select id="where">' + opt("", t("wAll")) + opt("remote", t("wRemote")) + opt("abroad", t("wAbroad")) + Object.keys(R).map(function (r) {
+    var c = Object.keys(P).filter(function (p) { return P[p].r === r && L.some(function (x) { return x.places.indexOf(p) >= 0; }); });
+    return c.length ? '<optgroup label="' + R[r][S.lang] + '">' + opt("r:" + r, t("wAllOf", { r: R[r][S.lang] })) + c.map(function (p) { return opt(p, S.lang === "bn" ? P[p].bn : p); }).join("") + "</optgroup>" : "";
+  }).join("") + "</select></label>";
+}
 function matches() {
   var q = F.q.trim().toLowerCase();
   var r = L.filter(function (x) {
     if (F.on.fOpen && state(x).s !== "open") return false;
     if (F.on.fPaid && !x.paid) return false;
     if (F.on.fGood && x.fit !== "good") return false;
-    if (F.on.fKol && x.city.en !== "Kolkata") return false;
-    if (F.on.fRemote && !x.remote) return false;
+    if (!inPlace(x, F.where)) return false;
     if (!q) return true;
     return [x.name, x.host, x.city, x.summary].map(function (o) { return o.en + " " + o.bn; }).concat(x.todo.en, x.todo.bn, x.who.en, x.who.bn).join(" ").toLowerCase().indexOf(q) >= 0;
   });
@@ -165,10 +179,11 @@ function home() {
   var nx = L.filter(function (x) { return state(x).s === "open"; }).sort(byDate)[0];
   var h = '<div class="intro"><h1 tabindex="-1">' + t("h1") + "</h1><p>" + t("sub") + "</p></div>";
   if (nx) h += '<div class="next"><div>' + t("nextUp") + "<br><b>" + nx.name[S.lang] + "</b><br>" + date(nx.closes) + " · " + state(nx).txt + '</div><a class="btn next-btn" href="#/i/' + nx.id + '">' + t("view") + "</a></div>";
-  h += '<div class="bar"><label class="field"><span>' + t("search") + '</span><input type="search" id="q" value="' + esc(F.q) + '" placeholder="' + t("searchPh") + '"></label><label class="field"><span>' + t("sort") + '</span><select id="sort"><option value="date">' + t("sDate") + '</option><option value="fit"' + (F.sort === "fit" ? " selected" : "") + ">" + t("sFit") + "</option></select></label></div>";
-  h += '<div class="chips" role="group" aria-label="' + t("filters") + '">' + ["fOpen", "fPaid", "fGood", "fKol", "fRemote"].map(function (k) { return '<button type="button" data-f="' + k + '" aria-pressed="' + !!F.on[k] + '">' + t(k) + "</button>"; }).join("") + "</div>";
+  h += '<div class="bar"><label class="field"><span>' + t("search") + '</span><input type="search" id="q" value="' + esc(F.q) + '" placeholder="' + t("searchPh") + '"></label>' + whereSelect() + '<label class="field"><span>' + t("sort") + '</span><select id="sort"><option value="date">' + t("sDate") + '</option><option value="fit"' + (F.sort === "fit" ? " selected" : "") + ">" + t("sFit") + "</option></select></label></div>";
+  h += '<div class="chips" role="group" aria-label="' + t("filters") + '">' + ["fOpen", "fPaid", "fGood"].map(function (k) { return '<button type="button" data-f="' + k + '" aria-pressed="' + !!F.on[k] + '">' + t(k) + "</button>"; }).join("") + "</div>";
   h += '<div class="gap">' + profileForm(false) + "</div>";
   h += '<div class="row"><h2 id="count" aria-live="polite"></h2><div class="seg">' + ["list", "timeline"].map(function (v) { return '<button type="button" data-view="' + v + '" aria-pressed="' + (F.view === v) + '">' + t(v) + "</button>"; }).join("") + '</div></div><div id="results"></div>';
+  h += '<section class="panel" id="watch" style="margin-top:28px"><h2>' + t("watch") + "</h2><ul>" + window.WATCH.map(function (x) { return "<li><b>" + ext(x.link, x.name[S.lang]) + ".</b> " + x.why[S.lang] + "</li>"; }).join("") + "</ul></section>";
   h += '<section class="panel" style="margin-top:28px"><h2>' + t("nextYear") + "</h2><ul>" + window.NEXT_YEAR.map(function (x) { return "<li><b>" + x.name[S.lang] + ".</b> " + x.why[S.lang] + "</li>"; }).join("") + "</ul></section>";
   return h;
 }
@@ -302,7 +317,7 @@ document.addEventListener("click", function (ev) {
   if (d.f) { F.on[d.f] = !F.on[d.f]; b.setAttribute("aria-pressed", F.on[d.f]); results(); return; }
   if (d.view) { F.view = d.view; document.querySelectorAll("[data-view]").forEach(function (e) { e.setAttribute("aria-pressed", e.dataset.view === F.view); }); results(); return; }
   if (d.cal) { download(d.cal + "-reminder.ics", "text/calendar", ics([find(d.cal)])); toast(t("tCal")); return; }
-  if (d.act === "clear") { F.q = ""; F.on = {}; draw(true); refocus("#q"); }
+  if (d.act === "clear") { F.q = ""; F.where = ""; F.on = {}; draw(true); refocus("#q"); }
   if (d.act === "allcal") { download("internship-reminders.ics", "text/calendar", ics(Object.keys(S.my).map(find))); toast(t("tCal")); }
   if (d.act === "export") download("internship-list-backup.json", "application/json", JSON.stringify({ app: "biotech-internships", my: S.my, profile: S.profile, mail: S.mail }, null, 2));
   if (d.act === "import") $("#file").click();
@@ -312,6 +327,7 @@ document.addEventListener("click", function (ev) {
 document.addEventListener("input", function (ev) {
   var e = ev.target, d = e.dataset;
   if (e.id === "q") { F.q = e.value; results(); }
+  else if (e.id === "where") { F.where = e.value; results(); }
   else if (e.id === "sort") { F.sort = e.value; results(); }
   else if (d.p) { S.profile[d.p] = e.value; save(); if ($("#results")) results(); if ($("#judge")) $("#judge").innerHTML = judgeBox(find(route()[1])); }
   else if (d.m) { S.mail[d.m] = e.value; save(); fillMail(); }

@@ -5,6 +5,7 @@
          "expected" = this year's dates are not announced; opens/closes are a guess
    verified: true = read on the host's own website on CHECKED_ON
    fit:  "good" | "ask" | "tough"
+   places: cities from PLACES below, "abroad", or "any" for anywhere in India. Used by the "Where" filter.
    rules: used by the "Can I apply?" check. Only put rules a source actually states. */
 
 window.CHECKED_ON = "2026-12-29";
@@ -16,6 +17,7 @@ window.LISTINGS = [
     closes: "2027-01-04",
     fit: "good",
     paid: true, abroad: false, remote: false,
+    places: ["Chandigarh"],
     name: { en: "CSIR-IMTECH student intern", bn: "CSIR-IMTECH স্টুডেন্ট ইন্টার্ন" },
     host: { en: "Institute of Microbial Technology", bn: "ইনস্টিটিউট অফ মাইক্রোবিয়াল টেকনোলজি" },
     city: { en: "Chandigarh", bn: "চণ্ডীগড়" },
@@ -54,6 +56,7 @@ window.LISTINGS = [
     closes: "2027-01-15",
     fit: "good",
     paid: true, abroad: false, remote: false,
+    places: ["Bengaluru"],
     name: { en: "JNCASR Summer Research Fellowship", bn: "JNCASR সামার রিসার্চ ফেলোশিপ" },
     host: { en: "Jawaharlal Nehru Centre for Advanced Scientific Research", bn: "জওহরলাল নেহরু সেন্টার ফর অ্যাডভান্সড সায়েন্টিফিক রিসার্চ" },
     city: { en: "Bengaluru", bn: "বেঙ্গালুরু" },
@@ -92,6 +95,7 @@ window.LISTINGS = [
     closes: "2027-01-11",
     fit: "good",
     paid: false, abroad: false, remote: false,
+    places: ["Kolkata"],
     name: { en: "CSIR-IICB short lab course (you pay)", bn: "CSIR-IICB ছোট ল্যাব কোর্স (নিজের খরচে)" },
     host: { en: "Indian Institute of Chemical Biology, Skill Development Programme", bn: "ইন্ডিয়ান ইনস্টিটিউট অফ কেমিক্যাল বায়োলজি, স্কিল ডেভেলপমেন্ট প্রোগ্রাম" },
     city: { en: "Kolkata", bn: "কলকাতা" },
@@ -131,6 +135,7 @@ window.LISTINGS = [
     closes: "2027-01-31",
     fit: "ask",
     paid: false, abroad: false, remote: false,
+    places: ["Kolkata"],
     name: { en: "CSIR-IICB internship", bn: "CSIR-IICB ইন্টার্নশিপ" },
     host: { en: "Indian Institute of Chemical Biology", bn: "ইন্ডিয়ান ইনস্টিটিউট অফ কেমিক্যাল বায়োলজি" },
     city: { en: "Kolkata", bn: "কলকাতা" },
@@ -170,6 +175,7 @@ window.LISTINGS = [
     closes: "2027-01-31",
     fit: "ask",
     paid: true, abroad: false, remote: false,
+    places: ["Bengaluru"],
     name: { en: "IISc cancer computing summer training", bn: "IISc ক্যানসার কম্পিউটিং সামার ট্রেনিং" },
     host: { en: "Param Hansa Centre for Computational Oncology, Indian Institute of Science", bn: "পরম হংস সেন্টার ফর কম্পিউটেশনাল অঙ্কোলজি, ইন্ডিয়ান ইনস্টিটিউট অফ সায়েন্স" },
     city: { en: "Bengaluru", bn: "বেঙ্গালুরু" },
@@ -207,6 +213,7 @@ window.LISTINGS = [
     closes: "2027-02-01",
     fit: "tough",
     paid: true, abroad: true, remote: false,
+    places: ["abroad", "Hyderabad"],
     name: { en: "Amgen Scholars Asia", bn: "Amgen Scholars Asia" },
     host: { en: "Universities in Singapore, Tokyo, Kyoto, Beijing and Hyderabad", bn: "সিঙ্গাপুর, টোকিও, কিয়োটো, বেজিং ও হায়দ্রাবাদের বিশ্ববিদ্যালয়" },
     city: { en: "Abroad or Hyderabad", bn: "বিদেশে বা হায়দ্রাবাদে" },
@@ -244,6 +251,7 @@ window.LISTINGS = [
     closes: "2027-03-30",
     fit: "good",
     paid: true, abroad: false, remote: true,
+    places: ["any"],
     name: { en: "NGSF research internship", bn: "NGSF রিসার্চ ইন্টার্নশিপ" },
     host: { en: "Any Indian institute where a professor accepts you", bn: "ভারতের যেকোনো প্রতিষ্ঠান, যেখানে কোনো অধ্যাপক তোমাকে নিতে রাজি" },
     city: { en: "Anywhere in India, or remote", bn: "ভারতের যেকোনো জায়গায়, অথবা বাড়ি থেকে" },
@@ -283,6 +291,7 @@ window.LISTINGS = [
     closes: "2027-02-20",
     fit: "good",
     paid: false, abroad: false, remote: false,
+    places: ["Pune"],
     name: { en: "IISER Pune Summer Student Programme", bn: "IISER পুণে সামার স্টুডেন্ট প্রোগ্রাম" },
     host: { en: "Indian Institute of Science Education and Research", bn: "ইন্ডিয়ান ইনস্টিটিউট অফ সায়েন্স এডুকেশন অ্যান্ড রিসার্চ" },
     city: { en: "Pune", bn: "পুণে" },
@@ -321,6 +330,7 @@ window.LISTINGS = [
     closes: "2027-03-05",
     fit: "ask",
     paid: true, abroad: false, remote: false,
+    places: ["Gandhinagar"],
     name: { en: "IIT Gandhinagar SRIP", bn: "IIT গান্ধীনগর SRIP" },
     host: { en: "Summer Research Internship Program", bn: "সামার রিসার্চ ইন্টার্নশিপ প্রোগ্রাম" },
     city: { en: "Gandhinagar", bn: "গান্ধীনগর" },
@@ -359,6 +369,7 @@ window.LISTINGS = [
     closes: "2027-03-14",
     fit: "good",
     paid: true, abroad: false, remote: false,
+    places: ["Hyderabad"],
     name: { en: "IIT Hyderabad SURE", bn: "IIT হায়দ্রাবাদ SURE" },
     host: { en: "Summer Undergraduate Research Exposure", bn: "সামার আন্ডারগ্র্যাজুয়েট রিসার্চ এক্সপোজার" },
     city: { en: "Hyderabad", bn: "হায়দ্রাবাদ" },
@@ -397,6 +408,7 @@ window.LISTINGS = [
     closes: "2027-05-31",
     fit: "ask",
     paid: false, abroad: false, remote: false,
+    places: ["Delhi"],
     name: { en: "NCDC internship", bn: "NCDC ইন্টার্নশিপ" },
     host: { en: "National Centre for Disease Control, Biochemistry division", bn: "ন্যাশনাল সেন্টার ফর ডিজিজ কন্ট্রোল, বায়োকেমিস্ট্রি বিভাগ" },
     city: { en: "Delhi", bn: "দিল্লি" },
@@ -427,7 +439,235 @@ window.LISTINGS = [
     rules: {},
     link: "https://ncdc.mohfw.gov.in/includes/Work_With_Us/internship.php",
     sources: ["https://www.biotecnika.org/2026/11/ncdc-internship-2026/"]
+  },
+  {
+    id: "vbc",
+    kind: "dated",
+    closes: "2027-01-11",
+    fit: "tough",
+    paid: true, abroad: true, remote: false,
+    places: ["abroad"],
+    name: { en: "Vienna BioCenter Summer School", bn: "ভিয়েনা বায়োসেন্টার সামার স্কুল" },
+    host: { en: "Vienna BioCenter, Austria", bn: "ভিয়েনা বায়োসেন্টার, অস্ট্রিয়া" },
+    city: { en: "Vienna, Austria", bn: "ভিয়েনা, অস্ট্রিয়া" },
+    pay: { en: "Paid, with housing and travel", bn: "ভাতা, থাকা ও যাতায়াত খরচ আছে" },
+    length: { en: "2 months, July and August", bn: "২ মাস, জুলাই ও আগস্ট" },
+    fee: { en: "None mentioned", bn: "কোনো ফি-র উল্লেখ নেই" },
+    summary: {
+      en: "A funded summer of life science research in Vienna, open to every nationality. Very competitive, and you need some lab experience already.",
+      bn: "ভিয়েনায় খরচসহ এক গ্রীষ্মের জীববিজ্ঞান গবেষণা, সব দেশের পড়ুয়ার জন্য খোলা। প্রতিযোগিতা খুব বেশি, আর আগে থেকে ল্যাবে কাজের অভিজ্ঞতা লাগবে।"
+    },
+    todo: {
+      en: ["Do a research project in a Vienna BioCenter lab, 1 July to 31 August 2027."],
+      bn: ["১ জুলাই থেকে ৩১ আগস্ট ২০২৭ পর্যন্ত ভিয়েনা বায়োসেন্টারের ল্যাবে একটি গবেষণা প্রকল্প করা।"]
+    },
+    who: {
+      en: ["Two full years of university finished before 30 June 2027.", "At least three months of lab or research experience.", "Still enrolled in your course when the programme starts."],
+      bn: ["৩০ জুন ২০২৭-এর আগে বিশ্ববিদ্যালয়ে পুরো দুই বছর শেষ হতে হবে।", "অন্তত তিন মাসের ল্যাব বা গবেষণার অভিজ্ঞতা।", "প্রোগ্রাম শুরুর সময়ও নিজের কোর্সে ভর্তি থাকতে হবে।"]
+    },
+    apply: {
+      en: ["Check that your 4th semester ends before 30 June.", "Open the official page and choose the Open Program.", "Submit by 11 January, 11 pm Vienna time. That is 3:30 am on 12 January in India.", "Results are due by 1 March."],
+      bn: ["দেখে নাও তোমার চতুর্থ সেমেস্টার ৩০ জুনের আগে শেষ হবে কি না।", "অফিসিয়াল পাতা খুলে Open Program বেছে নাও।", "ভিয়েনার সময় ১১ জানুয়ারি রাত ১১টার মধ্যে জমা দাও। ভারতে তখন ১২ জানুয়ারি ভোর ৩:৩০।", "ফল জানা যাবে ১ মার্চের মধ্যে।"]
+    },
+    unsure: {
+      en: ["Whether college lab classes count as experience is not clear. Ask them.", "Some websites say about €820 a month. We could not confirm this."],
+      bn: ["কলেজের ল্যাব ক্লাস অভিজ্ঞতা হিসেবে ধরা হবে কি না, স্পষ্ট নয়। ওদের জিজ্ঞেস করো।", "কিছু ওয়েবসাইটে মাসে প্রায় €৮২০ লেখা আছে। আমরা তা নিশ্চিত করতে পারিনি।"]
+    },
+    docs: ["cv", "marks", "statement", "recommendation", "passport"],
+    rules: {},
+    link: "https://training.vbc.ac.at/summer-school",
+    sources: ["https://natur.cuni.cz/en/faculty/foreign-affairs/summer-winter-schools/vienna-biocenter-summer-school-2027-open-program"]
+  },
+  {
+    id: "spark",
+    kind: "expected",
+    opens: "2027-02-15",
+    closes: "2027-03-08",
+    fit: "tough",
+    paid: true, abroad: false, remote: false,
+    places: ["Roorkee"],
+    name: { en: "IIT Roorkee SPARK internship", bn: "IIT রুরকি SPARK ইন্টার্নশিপ" },
+    host: { en: "Indian Institute of Technology Roorkee", bn: "ইন্ডিয়ান ইনস্টিটিউট অফ টেকনোলজি রুরকি" },
+    city: { en: "Roorkee, Uttarakhand", bn: "রুরকি, উত্তরাখণ্ড" },
+    pay: { en: "₹3,000 a week (2026)", bn: "সপ্তাহে ₹৩,০০০ (২০২৬)" },
+    length: { en: "6 to 8 weeks, May to July", bn: "৬ থেকে ৮ সপ্তাহ, মে থেকে জুলাই" },
+    fee: { en: "Not announced", bn: "এখনও জানানো হয়নি" },
+    summary: {
+      en: "Paid summer research at IIT Roorkee, with life science among the subjects. 2nd-year students can apply, but the grade needed is high.",
+      bn: "IIT রুরকিতে ভাতাসহ গ্রীষ্মের গবেষণা, বিষয়ের মধ্যে জীববিজ্ঞানও আছে। দ্বিতীয় বর্ষের পড়ুয়ারা আবেদন করতে পারে, তবে গ্রেড অনেক বেশি লাগে।"
+    },
+    todo: {
+      en: ["Work on a research project with an IIT Roorkee professor, on campus.", "Stay for the whole period. No leave was allowed last year."],
+      bn: ["ক্যাম্পাসে থেকে IIT রুরকির অধ্যাপকের সঙ্গে গবেষণা প্রকল্পে কাজ করা।", "পুরো সময় থাকতে হবে। গত বছর কোনো ছুটি ছিল না।"]
+    },
+    who: {
+      en: ["Last year: at least two semesters finished, and at least one still left after the summer.", "Last year: CGPA above 8.5 for most colleges, and above 8.0 for NITs and IISERs."],
+      bn: ["গত বছর: অন্তত দুটি সেমেস্টার শেষ, আর গ্রীষ্মের পরেও অন্তত একটি বাকি থাকতে হবে।", "গত বছর: বেশিরভাগ কলেজের জন্য CGPA ৮.৫-এর বেশি, NIT ও IISER-এর জন্য ৮.০-এর বেশি।"]
+    },
+    apply: {
+      en: ["Check your CGPA first.", "Watch the SPARK website from the start of February.", "Apply online as soon as the form opens."],
+      bn: ["আগে নিজের CGPA দেখে নাও।", "ফেব্রুয়ারির শুরু থেকে SPARK-এর ওয়েবসাইট দেখতে থাকো।", "ফর্ম খুললেই অনলাইনে আবেদন করো।"]
+    },
+    unsure: {
+      en: ["The 2027 programme is not announced yet. Everything here is from last year.", "Last year's exact opening date is not clear. The last date was 8 March."],
+      bn: ["২০২৭-এর প্রোগ্রাম এখনও ঘোষণা হয়নি। এখানকার সব তথ্য গত বছরের।", "গত বছর ঠিক কবে ফর্ম খুলেছিল, স্পষ্ট নয়। শেষ তারিখ ছিল ৮ মার্চ।"]
+    },
+    docs: ["cv", "marks", "statement"],
+    rules: {},
+    link: "https://spark.iitr.ac.in",
+    sources: ["https://iitianvibes.com/blog/deadline-desk/iit-roorkee-iit-roorkee-spark-2027/", "https://www.biotecnika.org/2026/02/iit-roorkee-spark-2026/"]
+  },
+  {
+    id: "niser",
+    kind: "expected",
+    opens: "2027-02-25",
+    closes: "2027-04-10",
+    fit: "good",
+    paid: false, abroad: false, remote: false,
+    places: ["Bhubaneswar"],
+    name: { en: "NISER Summer Internship Programme", bn: "NISER সামার ইন্টার্নশিপ প্রোগ্রাম" },
+    host: { en: "National Institute of Science Education and Research", bn: "ন্যাশনাল ইনস্টিটিউট অফ সায়েন্স এডুকেশন অ্যান্ড রিসার্চ" },
+    city: { en: "Bhubaneswar", bn: "ভুবনেশ্বর" },
+    pay: { en: "Not stated, ask first", bn: "জানানো হয়নি, আগে জিজ্ঞেস করো" },
+    length: { en: "2 months, mid-May to mid-July", bn: "২ মাস, মে-র মাঝামাঝি থেকে জুলাইয়ের মাঝামাঝি" },
+    fee: { en: "Not announced", bn: "এখনও জানানো হয়নি" },
+    summary: {
+      en: "Two months in a biology lab at a national institute in Odisha. Last year it was open to biotechnology students, with no rule about year of study.",
+      bn: "ওড়িশার একটি জাতীয় প্রতিষ্ঠানের জীববিজ্ঞান ল্যাবে দুই মাস। গত বছর বায়োটেকনোলজির পড়ুয়াদের জন্য খোলা ছিল, কোন বর্ষ তার কোনো নিয়ম ছিল না।"
+    },
+    todo: {
+      en: ["Work on a project with a professor in the School of Biological Sciences."],
+      bn: ["স্কুল অফ বায়োলজিক্যাল সায়েন্সেসের একজন অধ্যাপকের সঙ্গে প্রকল্পে কাজ করা।"]
+    },
+    who: {
+      en: ["Last year: Indian students in a bachelor's or master's degree with biology or biotechnology as a main subject.", "You cannot have done this programme before."],
+      bn: ["গত বছর: ভারতীয় পড়ুয়া, যাদের স্নাতক বা স্নাতকোত্তরে জীববিজ্ঞান বা বায়োটেকনোলজি প্রধান বিষয়।", "আগে এই প্রোগ্রাম করে থাকলে আবেদন করা যাবে না।"]
+    },
+    apply: {
+      en: ["Look at the NISER website from late February.", "Read about the biology professors and note whose work you like. The professor makes the choice.", "Ask your teachers for recommendation letters. Last year they had to email them directly to NISER by the last date."],
+      bn: ["ফেব্রুয়ারির শেষ থেকে NISER-এর ওয়েবসাইট দেখো।", "জীববিজ্ঞানের অধ্যাপকদের কাজ পড়ো, কার কাজ ভালো লাগে লিখে রাখো। অধ্যাপকই পড়ুয়া বেছে নেন।", "শিক্ষকদের সুপারিশপত্রের কথা বলো। গত বছর শেষ তারিখের মধ্যে তাঁদের সরাসরি NISER-কে ইমেল করতে হয়েছিল।"]
+    },
+    unsure: {
+      en: ["The 2027 programme is not announced yet. Everything here is from last year.", "We found nothing about pay, hostel or fees."],
+      bn: ["২০২৭-এর প্রোগ্রাম এখনও ঘোষণা হয়নি। এখানকার সব তথ্য গত বছরের।", "ভাতা, হোস্টেল বা ফি নিয়ে কিছু পাওয়া যায়নি।"]
+    },
+    docs: ["cv", "marks", "statement", "recommendation"],
+    rules: {},
+    link: "https://www.niser.ac.in",
+    sources: ["https://www.niser.ac.in/storage/notices/2026/academic/NSIP-2026.pdf", "https://www.biotecnika.org/2026/02/niser-summer-internship-2026-life-science-internship/"]
+  },
+  {
+    id: "iiserbhopal",
+    kind: "expected",
+    opens: "2027-03-11",
+    closes: "2027-03-29",
+    fit: "good",
+    paid: false, abroad: false, remote: false,
+    places: ["Bhopal"],
+    name: { en: "IISER Bhopal Summer Internship", bn: "IISER ভোপাল সামার ইন্টার্নশিপ" },
+    host: { en: "Indian Institute of Science Education and Research", bn: "ইন্ডিয়ান ইনস্টিটিউট অফ সায়েন্স এডুকেশন অ্যান্ড রিসার্চ" },
+    city: { en: "Bhopal", bn: "ভোপাল" },
+    pay: { en: "No pay, hostel costs extra (2026)", bn: "ভাতা নেই, হোস্টেলের খরচ আলাদা (২০২৬)" },
+    length: { en: "4 to 8 weeks, May to July", bn: "৪ থেকে ৮ সপ্তাহ, মে থেকে জুলাই" },
+    fee: { en: "Not announced", bn: "এখনও জানানো হয়নি" },
+    summary: {
+      en: "A short summer project at IISER Bhopal. Last year 2nd-year B.Tech students could apply for up to three projects.",
+      bn: "IISER ভোপালে গ্রীষ্মের একটি ছোট প্রকল্প। গত বছর B.Tech দ্বিতীয় বর্ষের পড়ুয়ারা সর্বোচ্চ তিনটি প্রকল্পে আবেদন করতে পেরেছিল।"
+    },
+    todo: {
+      en: ["Work on one project with an IISER Bhopal research group.", "Pay for your own hostel, food and travel."],
+      bn: ["IISER ভোপালের গবেষকদলের সঙ্গে একটি প্রকল্পে কাজ করা।", "হোস্টেল, খাবার ও যাতায়াতের খরচ নিজের।"]
+    },
+    who: {
+      en: ["Last year: 2nd, 3rd or 4th-year BSc, BTech, BE or BS students, and 1st-year master's students."],
+      bn: ["গত বছর: BSc, BTech, BE বা BS-এর দ্বিতীয়, তৃতীয় বা চতুর্থ বর্ষ, আর স্নাতকোত্তরের প্রথম বর্ষের পড়ুয়া।"]
+    },
+    apply: {
+      en: ["Check the IISER Bhopal website from the start of March.", "Choose up to three projects.", "Write your short write-up with care. Selection depends on it and on your marks."],
+      bn: ["মার্চের শুরু থেকে IISER ভোপালের ওয়েবসাইট দেখো।", "সর্বোচ্চ তিনটি প্রকল্প বেছে নাও।", "ছোট লেখাটি যত্ন করে লেখো। বাছাই হয় সেটি আর তোমার নম্বর দেখে।"]
+    },
+    unsure: {
+      en: ["The 2027 programme is not announced yet. Everything here is from last year.", "The no-pay detail comes from one website. Check the notice."],
+      bn: ["২০২৭-এর প্রোগ্রাম এখনও ঘোষণা হয়নি। এখানকার সব তথ্য গত বছরের।", "ভাতা না থাকার কথা একটি ওয়েবসাইট থেকে নেওয়া। বিজ্ঞপ্তি দেখে নিশ্চিত হও।"]
+    },
+    docs: ["cv", "marks", "statement"],
+    rules: {},
+    link: "https://www.iiserb.ac.in",
+    sources: ["https://www.iiserb.ac.in/assets/all_upload/doaa/IISER_Bhopal_Summer_Internship.pdf", "https://www.biotecnika.org/2026/03/iiser-bhopal-summer-internship-programme-2026-apply-online/"]
+  },
+  {
+    id: "iitdelhi",
+    kind: "expected",
+    opens: "2027-03-16",
+    closes: "2027-04-03",
+    fit: "tough",
+    paid: true, abroad: false, remote: false,
+    places: ["Delhi"],
+    name: { en: "IIT Delhi Summer Research Fellowship", bn: "IIT দিল্লি সামার রিসার্চ ফেলোশিপ" },
+    host: { en: "Indian Institute of Technology Delhi", bn: "ইন্ডিয়ান ইনস্টিটিউট অফ টেকনোলজি দিল্লি" },
+    city: { en: "Delhi", bn: "দিল্লি" },
+    pay: { en: "₹2,000 a week, hostel and food free (2026)", bn: "সপ্তাহে ₹২,০০০, থাকা-খাওয়া বিনামূল্যে (২০২৬)" },
+    length: { en: "8 weeks, mid-May to mid-July", bn: "৮ সপ্তাহ, মে-র মাঝামাঝি থেকে জুলাইয়ের মাঝামাঝি" },
+    fee: { en: "None last year", bn: "গত বছর লাগেনি" },
+    summary: {
+      en: "Paid research at IIT Delhi for toppers from other engineering colleges. You must be in the top ten of your branch.",
+      bn: "অন্য ইঞ্জিনিয়ারিং কলেজের সেরা পড়ুয়াদের জন্য IIT দিল্লিতে ভাতাসহ গবেষণা। নিজের বিভাগে প্রথম দশের মধ্যে থাকতে হবে।"
+    },
+    todo: {
+      en: ["Work on a research project with an IIT Delhi professor."],
+      bn: ["IIT দিল্লির একজন অধ্যাপকের সঙ্গে গবেষণা প্রকল্পে কাজ করা।"]
+    },
+    who: {
+      en: ["Last year: students of engineering colleges other than IIT Delhi.", "Last year: at least two years finished.", "Last year: rank in the top ten of your branch."],
+      bn: ["গত বছর: IIT দিল্লি ছাড়া অন্য ইঞ্জিনিয়ারিং কলেজের পড়ুয়া।", "গত বছর: অন্তত দুই বছর শেষ হতে হবে।", "গত বছর: নিজের বিভাগে প্রথম দশের মধ্যে র‍্যাঙ্ক।"]
+    },
+    apply: {
+      en: ["Ask your department for proof of your class rank.", "Look for the notice in mid-March.", "Apply online. Last year it was open for under three weeks."],
+      bn: ["বিভাগ থেকে ক্লাস র‍্যাঙ্কের প্রমাণপত্র নাও।", "মার্চের মাঝামাঝি বিজ্ঞপ্তি খোঁজো।", "অনলাইনে আবেদন করো। গত বছর ফর্ম তিন সপ্তাহেরও কম খোলা ছিল।"]
+    },
+    unsure: {
+      en: ["The 2027 programme is not announced yet. Everything here is from last year.", "You finish two years only when the 4th semester ends. Ask if that is in time."],
+      bn: ["২০২৭-এর প্রোগ্রাম এখনও ঘোষণা হয়নি। এখানকার সব তথ্য গত বছরের।", "চতুর্থ সেমেস্টার শেষ হলে তবেই দুই বছর পূর্ণ হবে। সেটা চলবে কি না, জিজ্ঞেস করো।"]
+    },
+    docs: ["cv", "marks", "rank"],
+    rules: {},
+    link: "https://oldacademics.iitd.ac.in/srf/",
+    sources: ["https://home.iitd.ac.in/show.php?amp=&id=837&in_sections=News"]
   }
+];
+
+/* City -> region, for the "Where" filter. Add a city here before using it in a listing. */
+window.REGIONS = {
+  east: { en: "East India", bn: "পূর্ব ভারত" },
+  northeast: { en: "North-east India", bn: "উত্তর-পূর্ব ভারত" },
+  north: { en: "North India", bn: "উত্তর ভারত" },
+  central: { en: "Central India", bn: "মধ্য ভারত" },
+  west: { en: "West India", bn: "পশ্চিম ভারত" },
+  south: { en: "South India", bn: "দক্ষিণ ভারত" }
+};
+window.PLACES = {
+  Kolkata: { r: "east", bn: "কলকাতা" },
+  Bhubaneswar: { r: "east", bn: "ভুবনেশ্বর" },
+  Guwahati: { r: "northeast", bn: "গুয়াহাটি" },
+  Chandigarh: { r: "north", bn: "চণ্ডীগড়" },
+  Delhi: { r: "north", bn: "দিল্লি" },
+  Roorkee: { r: "north", bn: "রুরকি" },
+  Lucknow: { r: "north", bn: "লখনউ" },
+  Bhopal: { r: "central", bn: "ভোপাল" },
+  Gandhinagar: { r: "west", bn: "গান্ধীনগর" },
+  Mumbai: { r: "west", bn: "মুম্বই" },
+  Pune: { r: "west", bn: "পুণে" },
+  Bengaluru: { r: "south", bn: "বেঙ্গালুরু" },
+  Chennai: { r: "south", bn: "চেন্নাই" },
+  Hyderabad: { r: "south", bn: "হায়দ্রাবাদ" },
+  Thiruvananthapuram: { r: "south", bn: "তিরুবনন্তপুরম" }
+};
+
+/* May open for this summer, but no dates are known yet. */
+window.WATCH = [
+  { name: { en: "IIT Guwahati biosciences summer training", bn: "IIT গুয়াহাটি বায়োসায়েন্সেস সামার ট্রেনিং" }, link: "https://www.iitg.ac.in/biotech/", why: { en: "Takes students from other colleges between May and July, for up to 10 weeks. There is a ₹5,000 fee. No dates or year-of-study rule posted yet.", bn: "মে থেকে জুলাইয়ের মধ্যে সর্বোচ্চ ১০ সপ্তাহের জন্য অন্য কলেজের পড়ুয়া নেয়। ফি ₹৫,০০০। তারিখ বা কোন বর্ষ লাগবে, এখনও জানানো হয়নি।" } },
+  { name: { en: "National Institute of Biologicals, Noida", bn: "ন্যাশনাল ইনস্টিটিউট অফ বায়োলজিক্যালস, নয়ডা" }, link: "https://www.biotecnika.org/2026/05/summer-training-program-2026-at-national-institute-of-biologicals/", why: { en: "Six weeks of training for B.Tech biotechnology students. In 2026 the last date was 15 May. Ask if 2nd-year students can join.", bn: "B.Tech বায়োটেকনোলজির পড়ুয়াদের জন্য ছয় সপ্তাহের ট্রেনিং। ২০২৬-এ শেষ তারিখ ছিল ১৫ মে। দ্বিতীয় বর্ষের পড়ুয়ারা পারবে কি না, জিজ্ঞেস করো।" } },
+  { name: { en: "NPTEL internships at IITs and IISc", bn: "IIT ও IISc-তে NPTEL ইন্টার্নশিপ" }, link: "https://nptel.ac.in/internship", why: { en: "Only for students who topped an NPTEL course or got an Elite-Gold certificate. The summer call usually comes by April.", bn: "শুধু তাদের জন্য, যারা NPTEL কোর্সে সেরা হয়েছে বা Elite-Gold সার্টিফিকেট পেয়েছে। গ্রীষ্মের বিজ্ঞপ্তি সাধারণত এপ্রিলের মধ্যে আসে।" } }
 ];
 
 /* Not possible for this summer, worth planning for in 3rd year. */
