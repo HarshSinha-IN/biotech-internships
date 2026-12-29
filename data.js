@@ -1,0 +1,431 @@
+/* All listings live here. To update the site, edit this file only.
+   Every text has an English (en) and a Bangla (bn) version.
+
+   kind: "dated"    = applications have announced dates (opens may be omitted if already open)
+         "expected" = this year's dates are not announced; opens/closes are a guess
+   verified: true = read on the host's own website on CHECKED_ON
+   fit:  "good" | "ask" | "tough"
+   rules: used by the "Can I apply?" check. Only put rules a source actually states. */
+
+window.CHECKED_ON = "2026-12-29";
+
+window.LISTINGS = [
+  {
+    id: "imtech",
+    kind: "dated",
+    closes: "2027-01-04",
+    fit: "good",
+    paid: true, abroad: false, remote: false,
+    name: { en: "CSIR-IMTECH student intern", bn: "CSIR-IMTECH স্টুডেন্ট ইন্টার্ন" },
+    host: { en: "Institute of Microbial Technology", bn: "ইনস্টিটিউট অফ মাইক্রোবিয়াল টেকনোলজি" },
+    city: { en: "Chandigarh", bn: "চণ্ডীগড়" },
+    pay: { en: "₹5,000 a month", bn: "মাসে ₹৫,০০০" },
+    length: { en: "2 months", bn: "২ মাস" },
+    fee: { en: "None mentioned", bn: "কোনো ফি-র উল্লেখ নেই" },
+    summary: {
+      en: "Join one lab project on how two proteins, Rho and H-NS, control genes in bacteria. There is only one place.",
+      bn: "ব্যাকটেরিয়ার জিন নিয়ন্ত্রণে Rho আর H-NS নামের দুটি প্রোটিন কীভাবে কাজ করে, সেই গবেষণায় যোগ দেওয়ার সুযোগ। আসন মাত্র একটি।"
+    },
+    todo: {
+      en: ["Help with experiments on bacteria in a molecular biology lab.", "Work on one running project (number GAP-0245), so the topic is already decided.", "Learn how genes are switched on and off in bacteria."],
+      bn: ["মলিকিউলার বায়োলজি ল্যাবে ব্যাকটেরিয়া নিয়ে পরীক্ষায় সাহায্য করা।", "একটি চলতি প্রকল্পে (নম্বর GAP-0245) কাজ করা, তাই বিষয় আগে থেকেই ঠিক করা আছে।", "ব্যাকটেরিয়ার জিন কীভাবে চালু ও বন্ধ হয়, তা শেখা।"]
+    },
+    who: {
+      en: ["Students now studying for a bachelor's or master's degree in any biological science.", "B.Tech is given as an example. No year of study or minimum marks is mentioned.", "Good marks and an interest in molecular biology, biochemistry, genetics or microbiology help."],
+      bn: ["যারা এখন জীববিজ্ঞানের যেকোনো শাখায় স্নাতক বা স্নাতকোত্তর পড়ছে।", "উদাহরণ হিসেবে B.Tech-এর নাম আছে। কোন বর্ষ বা কত নম্বর লাগবে, তা বলা নেই।", "ভালো নম্বর এবং মলিকিউলার বায়োলজি, বায়োকেমিস্ট্রি, জেনেটিক্স বা মাইক্রোবায়োলজিতে আগ্রহ থাকলে সুবিধা।"]
+    },
+    apply: {
+      en: ["Open the official form. It is for Rolling Advertisement 2026-12-06.", "Enter your email and the OTP it sends you.", "Fill it in and submit before 4 January. Do not wait for the last day."],
+      bn: ["অফিসিয়াল ফর্মটি খোলো। এটি Rolling Advertisement 2026-12-06-এর জন্য।", "ইমেল দাও, তারপর ইমেলে আসা OTP বসাও।", "৪ জানুয়ারির আগেই ফর্ম পূরণ করে জমা দাও। শেষ দিনের জন্য অপেক্ষা কোরো না।"]
+    },
+    unsure: {
+      en: ["The notice does not give a start date. Ask if you can start after your semester exams.", "The notice does not say if a hostel is provided."],
+      bn: ["বিজ্ঞপ্তিতে শুরুর তারিখ নেই। সেমেস্টার পরীক্ষার পরে শুরু করা যাবে কি না, জিজ্ঞেস করে নাও।", "হোস্টেল দেওয়া হবে কি না, বিজ্ঞপ্তিতে তা বলা নেই।"]
+    },
+    docs: ["cv", "letter", "marks"],
+    rules: {},
+    verified: true,
+    link: "https://www.imtech.res.in/recruitment-form/rolling-advt-no-2026-12-06",
+    sources: ["https://www.imtech.res.in/storage/app/uploads/admin/job-opening/Rolling%20Advt.%20No.%202026-12-06_6b2a080cc5519.pdf", "https://www.imtech.res.in/recruitment"]
+  },
+  {
+    id: "jncasr",
+    kind: "dated",
+    closes: "2027-01-15",
+    fit: "good",
+    paid: true, abroad: false, remote: false,
+    name: { en: "JNCASR Summer Research Fellowship", bn: "JNCASR সামার রিসার্চ ফেলোশিপ" },
+    host: { en: "Jawaharlal Nehru Centre for Advanced Scientific Research", bn: "জওহরলাল নেহরু সেন্টার ফর অ্যাডভান্সড সায়েন্টিফিক রিসার্চ" },
+    city: { en: "Bengaluru", bn: "বেঙ্গালুরু" },
+    pay: { en: "₹12,500 a month + train fare", bn: "মাসে ₹১২,৫০০ + ট্রেন ভাড়া" },
+    length: { en: "2 months, April to July", bn: "২ মাস, এপ্রিল থেকে জুলাইয়ের মধ্যে" },
+    fee: { en: "₹500, paid online", bn: "₹৫০০, অনলাইনে" },
+    summary: {
+      en: "Spend two summer months doing real research with a scientist at one of India's best-known research centres.",
+      bn: "দেশের অন্যতম নামী গবেষণাকেন্দ্রে একজন বিজ্ঞানীর সঙ্গে গ্রীষ্মের দুই মাস সত্যিকারের গবেষণা করার সুযোগ।"
+    },
+    todo: {
+      en: ["Work full time on a small research project under a faculty member.", "Choose Life Sciences as your subject when you apply.", "Learn lab methods, how to read papers and how to present results."],
+      bn: ["একজন অধ্যাপকের অধীনে ছোট একটি গবেষণা প্রকল্পে পুরো সময় কাজ করা।", "আবেদনের সময় বিষয় হিসেবে Life Sciences বেছে নেওয়া।", "ল্যাবের পদ্ধতি, গবেষণাপত্র পড়া আর ফলাফল উপস্থাপন করা শেখা।"]
+    },
+    who: {
+      en: ["1st, 2nd and 3rd-year B.Tech students can apply under Life Sciences.", "At least 65% in Class 10 and in Class 12, both overall and in your main subjects without languages.", "At least 60% in the semesters you have finished."],
+      bn: ["B.Tech প্রথম, দ্বিতীয় ও তৃতীয় বর্ষের পড়ুয়ারা Life Sciences বিভাগে আবেদন করতে পারে।", "দশম ও দ্বাদশ, দুটিতেই মোট নম্বরে এবং ভাষা বাদে মূল বিষয়গুলোতে অন্তত ৬৫%।", "শেষ হওয়া সেমেস্টারগুলোতে অন্তত ৬০% নম্বর।"]
+    },
+    apply: {
+      en: ["Ask a teacher now if they will recommend you.", "Fill in the online form and pay the fee.", "When you submit, your teacher gets an email with an upload link. Remind them to finish it in time."],
+      bn: ["একজন শিক্ষককে এখনই জিজ্ঞেস করো, তিনি তোমার জন্য সুপারিশপত্র দেবেন কি না।", "অনলাইন ফর্ম পূরণ করে ফি জমা দাও।", "ফর্ম জমা দিলেই শিক্ষকের কাছে আপলোড লিঙ্কসহ ইমেল যায়। সময়মতো কাজটা শেষ করতে তাঁকে মনে করিয়ে দাও।"]
+    },
+    unsure: {
+      en: ["If you choose Chemical Biology instead of Life Sciences, you must have had Maths in Class 10 and 12.", "₹12,500 a month has to cover your stay and food too."],
+      bn: ["Life Sciences-এর বদলে Chemical Biology বাছলে দশম ও দ্বাদশে অঙ্ক থাকতেই হবে।", "মাসের ₹১২,৫০০ থেকেই থাকা ও খাওয়ার খরচ চালাতে হবে।"]
+    },
+    docs: ["marks", "recommendation", "statement", "photo"],
+    rules: { x: 65, xii: 65, sem: 60 },
+    verified: true,
+    link: "https://srfp.aitchnu.tech/landing",
+    sources: ["https://www.jncasr.ac.in/academic/fandeprogrammes/srfp/"]
+  },
+  {
+    id: "iicbskill",
+    kind: "dated",
+    closes: "2027-01-11",
+    fit: "good",
+    paid: false, abroad: false, remote: false,
+    name: { en: "CSIR-IICB short lab course (you pay)", bn: "CSIR-IICB ছোট ল্যাব কোর্স (নিজের খরচে)" },
+    host: { en: "Indian Institute of Chemical Biology, Skill Development Programme", bn: "ইন্ডিয়ান ইনস্টিটিউট অফ কেমিক্যাল বায়োলজি, স্কিল ডেভেলপমেন্ট প্রোগ্রাম" },
+    city: { en: "Kolkata", bn: "কলকাতা" },
+    pay: { en: "No pay. You pay ₹5,000 to ₹6,000", bn: "ভাতা নেই। তোমাকে দিতে হবে ₹৫,০০০ থেকে ₹৬,০০০" },
+    length: { en: "1 or 2 weeks in February", bn: "ফেব্রুয়ারিতে ১ বা ২ সপ্তাহ" },
+    fee: { en: "Course fee ₹5,000 to ₹6,000, only if selected", bn: "কোর্স ফি ₹৫,০০০ থেকে ₹৬,০০০, শুধু নির্বাচিত হলে" },
+    summary: {
+      en: "This is a course, not an internship. You learn one lab skill, such as RT-PCR or gene cloning, at a government lab. It can help your CV for later applications.",
+      bn: "এটি ইন্টার্নশিপ নয়, একটি কোর্স। সরকারি ল্যাবে RT-PCR বা জিন ক্লোনিংয়ের মতো একটি কাজ শেখানো হয়। পরের আবেদনগুলোর জন্য CV-তে কাজে লাগবে।"
+    },
+    todo: {
+      en: ["Choose a course: RT-PCR, molecular cloning, bioinformatics, plant tissue culture, flow cytometry, microscopy and more.", "Attend classes and do hands-on practice in small groups.", "RT-PCR runs from 22 to 26 February. The other courses run from 15 to 26 February, Monday to Friday."],
+      bn: ["একটি কোর্স বেছে নেওয়া: RT-PCR, মলিকিউলার ক্লোনিং, বায়োইনফরমেটিক্স, প্ল্যান্ট টিস্যু কালচার, ফ্লো সাইটোমেট্রি, মাইক্রোস্কোপি ইত্যাদি।", "ক্লাস করা আর ছোট দলে হাতে-কলমে কাজ শেখা।", "RT-PCR চলবে ২২ থেকে ২৬ ফেব্রুয়ারি। বাকি কোর্স ১৫ থেকে ২৬ ফেব্রুয়ারি, সোম থেকে শুক্র।"]
+    },
+    who: {
+      en: ["Students still studying for, or finished with, a bachelor's or master's degree in science, technology or pharmacy.", "Some courses may ask for more. Check the one you want."],
+      bn: ["বিজ্ঞান, প্রযুক্তি বা ফার্মাসিতে স্নাতক বা স্নাতকোত্তর পড়ছে, বা শেষ করেছে, এমন যে কেউ।", "কিছু কোর্সে বাড়তি শর্ত থাকতে পারে। পছন্দের কোর্সটি দেখে নাও।"]
+    },
+    apply: {
+      en: ["Ask your head of department for permission on the form from the IICB website.", "Apply online before 5 pm on 11 January.", "Look for the result on 25 January.", "If you are selected, pay between 25 January and 1 February."],
+      bn: ["IICB-র ওয়েবসাইটের নির্দিষ্ট ফর্মে বিভাগীয় প্রধানের অনুমতি নাও।", "১১ জানুয়ারি বিকেল ৫টার আগে অনলাইনে আবেদন করো।", "ফল দেখো ২৫ জানুয়ারি।", "নির্বাচিত হলে ২৫ জানুয়ারি থেকে ১ ফেব্রুয়ারির মধ্যে টাকা জমা দাও।"]
+    },
+    unsure: {
+      en: ["The course falls during your semester. Check your class and exam dates first.", "The fee is not returned once you pay, unless IICB cancels the course.", "IICB asks for at least one COVID vaccine dose. It does not give you a place to stay."],
+      bn: ["কোর্সটি সেমেস্টারের মধ্যে পড়ছে। আগে ক্লাস ও পরীক্ষার তারিখ দেখে নাও।", "টাকা একবার দিলে ফেরত পাওয়া যায় না, যদি না IICB নিজে কোর্স বাতিল করে।", "অন্তত একটি কোভিড টিকা নেওয়া থাকতে হবে। থাকার জায়গা দেওয়া হয় না।"]
+    },
+    docs: ["permission", "marks", "vaccine"],
+    rules: {},
+    verified: true,
+    link: "https://iicb.res.in/academics/skill-development",
+    sources: ["https://iicb.res.in/sites/default/files/news-events/Flyer%20SDP%202026.pdf"]
+  },
+  {
+    id: "iicb",
+    kind: "expected",
+    opens: "2027-01-01",
+    closes: "2027-01-31",
+    fit: "ask",
+    paid: false, abroad: false, remote: false,
+    name: { en: "CSIR-IICB internship", bn: "CSIR-IICB ইন্টার্নশিপ" },
+    host: { en: "Indian Institute of Chemical Biology", bn: "ইন্ডিয়ান ইনস্টিটিউট অফ কেমিক্যাল বায়োলজি" },
+    city: { en: "Kolkata", bn: "কলকাতা" },
+    pay: { en: "Not clear. Ask IICB", bn: "পরিষ্কার নয়। IICB-কে জিজ্ঞেস করো" },
+    length: { en: "2 months to 1 year", bn: "২ মাস থেকে ১ বছর" },
+    fee: { en: "None", bn: "লাগে না" },
+    summary: {
+      en: "Research training in Jadavpur, Kolkata. Email them before you do anything else, because the dates and the B.Tech rule are not clear.",
+      bn: "কলকাতার যাদবপুরে গবেষণার প্রশিক্ষণ। তারিখ আর B.Tech-এর নিয়ম পরিষ্কার নয়, তাই সবার আগে তাদের ইমেল করো।"
+    },
+    todo: {
+      en: ["Work on a research project with a scientist in biological or chemical sciences.", "Stay at least two months.", "Arrange your own place to stay. IICB does not provide one."],
+      bn: ["জীববিজ্ঞান বা রসায়নের একজন বিজ্ঞানীর সঙ্গে গবেষণা প্রকল্পে কাজ করা।", "অন্তত দুই মাস থাকা।", "থাকার ব্যবস্থা নিজেকেই করতে হবে, IICB দেয় না।"]
+    },
+    who: {
+      en: ["At least 65% in every exam from Class 10 onwards.", "The internship must be a compulsory part of your course.", "Students of a four-year degree “with Honours with Research”, or of a master's course. The notice does not name B.Tech."],
+      bn: ["দশম শ্রেণি থেকে সব পরীক্ষায় অন্তত ৬৫% নম্বর।", "ইন্টার্নশিপ তোমার কোর্সের বাধ্যতামূলক অংশ হতে হবে।", "“Honours with Research” সহ চার বছরের ডিগ্রি বা স্নাতকোত্তরের পড়ুয়ারা। বিজ্ঞপ্তিতে B.Tech-এর নাম নেই।"]
+    },
+    apply: {
+      en: ["Email hrg.iicb@csir.res.in and ask if B.Tech counts and when the next form opens. The email kit has a draft.", "Ask your department for a letter saying the internship is compulsory.", "Check the IICB news page from 1 January.", "When the form opens, apply online with your marksheets and the college recommendation letter in IICB's own format."],
+      bn: ["hrg.iicb@csir.res.in-এ ইমেল করে জেনে নাও, B.Tech চলবে কি না আর পরের ফর্ম কবে খুলবে। ইমেল কিটে খসড়া আছে।", "ইন্টার্নশিপ যে বাধ্যতামূলক, তা জানিয়ে বিভাগ থেকে একটি চিঠি নাও।", "১ জানুয়ারি থেকে IICB-র খবরের পাতা দেখতে থাকো।", "ফর্ম খুললে মার্কশিট আর IICB-র নিজস্ব ছকে লেখা কলেজের সুপারিশপত্র দিয়ে অনলাইনে আবেদন করো।"]
+    },
+    unsure: {
+      en: ["Other websites say a form is open from 1 to 31 January for May to December. On 29 December, IICB's own website did not show this.", "The only 2027 notice on IICB's website was for January to May, and it closed on 18 December.", "Another IICB page describes a summer internship for final-year B.Sc and M.Sc students, with forms in February and March."],
+      bn: ["অন্য ওয়েবসাইট বলছে, মে থেকে ডিসেম্বরের জন্য ফর্ম ১ থেকে ৩১ জানুয়ারি খোলা থাকবে। ২৯ ডিসেম্বর IICB-র নিজের ওয়েবসাইটে এমন কিছু ছিল না।", "IICB-র ওয়েবসাইটে ২০২৭-এর একমাত্র বিজ্ঞপ্তিটি ছিল জানুয়ারি থেকে মে-র জন্য, আর সেটি ১৮ ডিসেম্বর বন্ধ হয়ে গেছে।", "IICB-র আরেকটি পাতায় শেষ বর্ষের B.Sc ও M.Sc পড়ুয়াদের জন্য গ্রীষ্মকালীন ইন্টার্নশিপের কথা আছে, ফর্ম ফেব্রুয়ারি ও মার্চে।"]
+    },
+    docs: ["marks", "recommendation", "compulsory", "statement", "photo"],
+    rules: { x: 65, xii: 65, sem: 65, compulsory: true },
+    verified: true,
+    link: "https://iicb.res.in/news",
+    sources: ["https://iicb.res.in/sites/default/files/news-events/Notification%20CSIR-IICB%20Internship%20Program-%202027%20updated.pdf", "https://iicb.res.in/academics/summer-internship", "https://www.biotecnika.org/2026/12/csir-iicb-internship-2027-2/"]
+  },
+  {
+    id: "amgen",
+    kind: "dated",
+    closes: "2027-02-01",
+    fit: "tough",
+    paid: true, abroad: true, remote: false,
+    name: { en: "Amgen Scholars Asia", bn: "Amgen Scholars Asia" },
+    host: { en: "Universities in Singapore, Tokyo, Kyoto, Beijing and Hyderabad", bn: "সিঙ্গাপুর, টোকিও, কিয়োটো, বেজিং ও হায়দ্রাবাদের বিশ্ববিদ্যালয়" },
+    city: { en: "Abroad or Hyderabad", bn: "বিদেশে বা হায়দ্রাবাদে" },
+    pay: { en: "Paid, amount depends on the university", bn: "ভাতা আছে, পরিমাণ বিশ্ববিদ্যালয় অনুযায়ী" },
+    length: { en: "One summer", bn: "এক গ্রীষ্ম" },
+    fee: { en: "None mentioned", bn: "কোনো ফি-র উল্লেখ নেই" },
+    summary: {
+      en: "A funded summer of biotechnology research at a top Asian university. Very competitive, but 2nd-year students can try.",
+      bn: "এশিয়ার সেরা কোনো বিশ্ববিদ্যালয়ে খরচসহ এক গ্রীষ্মের বায়োটেকনোলজি গবেষণা। প্রতিযোগিতা খুব বেশি, তবে দ্বিতীয় বর্ষের পড়ুয়ারাও চেষ্টা করতে পারে।"
+    },
+    todo: {
+      en: ["Do a research project in a university lab.", "Meet students from across Asia at a symposium in Japan in early August. Travel and stay are paid for.", "The National University of Singapore, for example, gives SGD 6,000 and housing."],
+      bn: ["বিশ্ববিদ্যালয়ের ল্যাবে একটি গবেষণা প্রকল্প করা।", "আগস্টের শুরুতে জাপানের সিম্পোজিয়ামে এশিয়ার নানা দেশের পড়ুয়াদের সঙ্গে দেখা করা। যাতায়াত ও থাকার খরচ দেওয়া হয়।", "যেমন, ন্যাশনাল ইউনিভার্সিটি অফ সিঙ্গাপুর ৬,০০০ সিঙ্গাপুর ডলার ও থাকার জায়গা দেয়।"]
+    },
+    who: {
+      en: ["Bachelor's students at a university in Asia. Any nationality.", "You must have finished at least your first year.", "You must go back to your course for at least one semester afterwards.", "Hyderabad (IIIT) reportedly wants two full years finished by 6 June 2027."],
+      bn: ["এশিয়ার কোনো বিশ্ববিদ্যালয়ে স্নাতক স্তরের পড়ুয়া। যেকোনো দেশের নাগরিক হতে পারে।", "অন্তত প্রথম বর্ষ শেষ হয়ে থাকতে হবে।", "পরে অন্তত এক সেমেস্টারের জন্য নিজের কোর্সে ফিরতে হবে।", "জানা গেছে, হায়দ্রাবাদ (IIIT) চায় ৬ জুন ২০২৭-এর মধ্যে পুরো দুই বছর শেষ হোক।"]
+    },
+    apply: {
+      en: ["Pick your universities. Each one has its own form.", "Check that you have a passport, or apply for one now.", "Ask teachers for recommendation letters early.", "Submit by 31 January. Closing times on 1 February differ by city."],
+      bn: ["কোন কোন বিশ্ববিদ্যালয়ে আবেদন করবে, ঠিক করো। প্রতিটির ফর্ম আলাদা।", "পাসপোর্ট আছে কি না দেখো, না থাকলে এখনই আবেদন করো।", "সুপারিশপত্রের জন্য শিক্ষকদের আগে থেকেই বলে রাখো।", "৩১ জানুয়ারির মধ্যে জমা দাও। ১ ফেব্রুয়ারির শেষ সময় শহর অনুযায়ী আলাদা।"]
+    },
+    unsure: {
+      en: ["One website gives 1 March as Beijing's last date. Others say 1 February.", "Whether flights are paid depends on the university."],
+      bn: ["একটি ওয়েবসাইটে বেজিংয়ের শেষ তারিখ ১ মার্চ লেখা। অন্যগুলোতে ১ ফেব্রুয়ারি।", "বিমান ভাড়া দেওয়া হবে কি না, তা বিশ্ববিদ্যালয়ের ওপর নির্ভর করে।"]
+    },
+    docs: ["marks", "recommendation", "statement", "cv", "passport"],
+    rules: {},
+    link: "https://amgenscholars.com",
+    sources: ["https://www.biotecnika.org/2026/11/amgen-scholars-asia-program-2027-nus-2/", "https://psigenei.com/blog/amgen-scholars-program-india"]
+  },
+  {
+    id: "ngsf",
+    kind: "dated",
+    closes: "2027-03-30",
+    fit: "good",
+    paid: true, abroad: false, remote: true,
+    name: { en: "NGSF research internship", bn: "NGSF রিসার্চ ইন্টার্নশিপ" },
+    host: { en: "Any Indian institute where a professor accepts you", bn: "ভারতের যেকোনো প্রতিষ্ঠান, যেখানে কোনো অধ্যাপক তোমাকে নিতে রাজি" },
+    city: { en: "Anywhere in India, or remote", bn: "ভারতের যেকোনো জায়গায়, অথবা বাড়ি থেকে" },
+    pay: { en: "₹6,000 a month (₹3,000 if remote)", bn: "মাসে ₹৬,০০০ (বাড়ি থেকে হলে ₹৩,০০০)" },
+    length: { en: "2 to 3 months, May to July", bn: "২ থেকে ৩ মাস, মে থেকে জুলাই" },
+    fee: { en: "None mentioned", bn: "কোনো ফি-র উল্লেখ নেই" },
+    summary: {
+      en: "You find a professor who agrees to take you, and NGSF pays you. This lets you choose the topic and the city.",
+      bn: "তুমি এমন একজন অধ্যাপক খুঁজে নেবে যিনি তোমাকে নিতে রাজি, আর ভাতা দেবে NGSF। তাই বিষয় আর শহর দুটোই নিজে বাছতে পারবে।"
+    },
+    todo: {
+      en: ["Do life science research in a professor's lab at another institute.", "Or do computational biology from home.", "On-site interns also get their train fare back."],
+      bn: ["অন্য কোনো প্রতিষ্ঠানে অধ্যাপকের ল্যাবে জীববিজ্ঞানের গবেষণা করা।", "অথবা বাড়ি থেকে কম্পিউটেশনাল বায়োলজির কাজ করা।", "ল্যাবে গিয়ে কাজ করলে ট্রেন ভাড়াও ফেরত পাওয়া যায়।"]
+    },
+    who: {
+      en: ["2nd or 3rd-year students of a four-year degree at an Indian institute. A 2nd-year B.Tech student fits.", "The professor must work at a different institute from yours.", "The professor should have been faculty for at least 3 years and have at least 3 papers as the lead author.", "You cannot get this money if another programme is already paying you, or if the lab charges you a fee."],
+      bn: ["ভারতীয় প্রতিষ্ঠানে চার বছরের ডিগ্রির দ্বিতীয় বা তৃতীয় বর্ষের পড়ুয়া। B.Tech দ্বিতীয় বর্ষ হলে চলবে।", "অধ্যাপককে তোমার কলেজের বাইরের কোনো প্রতিষ্ঠানের হতে হবে।", "অধ্যাপকের অন্তত ৩ বছর পড়ানোর অভিজ্ঞতা আর প্রধান লেখক হিসেবে অন্তত ৩টি গবেষণাপত্র থাকা উচিত।", "অন্য কোনো প্রোগ্রাম ভাতা দিলে, বা ল্যাব ফি নিলে, এই টাকা পাওয়া যাবে না।"]
+    },
+    apply: {
+      en: ["List 15 to 20 professors whose work you like.", "Write to each one separately. The email kit has a draft.", "Once one says yes, fill in the NGSF form with their acceptance.", "Apply early, because forms are read as they come in. Interviews are in April and results before 30 April."],
+      bn: ["যাঁদের কাজ তোমার ভালো লাগে, এমন ১৫ থেকে ২০ জন অধ্যাপকের তালিকা করো।", "প্রত্যেককে আলাদা করে লেখো। ইমেল কিটে খসড়া আছে।", "কেউ রাজি হলে তাঁর সম্মতিপত্রসহ NGSF ফর্ম পূরণ করো।", "আগেভাগে আবেদন করো, কারণ ফর্ম যেমন আসে তেমনই দেখা হয়। ইন্টারভিউ এপ্রিলে, ফল ৩০ এপ্রিলের আগে।"]
+    },
+    unsure: {
+      en: ["NGSF does not find a professor for you. Start writing in January, because replies take weeks.", "The form closes at “12:00 midnight on March 30”. To be safe, submit by 29 March.", "Remote interns can be at most 20% of those chosen."],
+      bn: ["NGSF তোমার জন্য অধ্যাপক খুঁজে দেয় না। উত্তর আসতে কয়েক সপ্তাহ লাগে, তাই জানুয়ারি থেকেই লেখা শুরু করো।", "ফর্ম বন্ধ হবে “৩০ মার্চ রাত ১২টায়”। নিরাপদ থাকতে ২৯ মার্চের মধ্যে জমা দাও।", "যারা সুযোগ পাবে, তাদের সর্বোচ্চ ২০% বাড়ি থেকে কাজ করতে পারবে।"]
+    },
+    docs: ["cv", "acceptance", "marks"],
+    rules: {},
+    verified: true,
+    link: "https://ngsf.in/ngs-internship-program/",
+    sources: ["https://ngsf.in/ngs-internship-program/appguidelines/"]
+  },
+  {
+    id: "iiserpune",
+    kind: "expected",
+    opens: "2027-02-02",
+    closes: "2027-02-20",
+    fit: "good",
+    paid: false, abroad: false, remote: false,
+    name: { en: "IISER Pune Summer Student Programme", bn: "IISER পুণে সামার স্টুডেন্ট প্রোগ্রাম" },
+    host: { en: "Indian Institute of Science Education and Research", bn: "ইন্ডিয়ান ইনস্টিটিউট অফ সায়েন্স এডুকেশন অ্যান্ড রিসার্চ" },
+    city: { en: "Pune", bn: "পুণে" },
+    pay: { en: "No pay, free hostel (2026)", bn: "ভাতা নেই, হোস্টেল বিনামূল্যে (২০২৬)" },
+    length: { en: "4 to 8 weeks, May to July", bn: "৪ থেকে ৮ সপ্তাহ, মে থেকে জুলাই" },
+    fee: { en: "Not announced", bn: "এখনও জানানো হয়নি" },
+    summary: {
+      en: "Pick up to two projects from a list and work on one at IISER Pune over the summer. Last year 2nd-year B.Tech students could apply.",
+      bn: "তালিকা থেকে সর্বোচ্চ দুটি প্রকল্প বেছে গ্রীষ্মে IISER পুণেতে একটিতে কাজ করার সুযোগ। গত বছর B.Tech দ্বিতীয় বর্ষের পড়ুয়ারা আবেদন করতে পেরেছিল।"
+    },
+    todo: {
+      en: ["Work on a short project with an IISER Pune research group.", "Pay for your own travel and food. The hostel was free last year."],
+      bn: ["IISER পুণের কোনো গবেষকদলের সঙ্গে ছোট একটি প্রকল্পে কাজ করা।", "যাতায়াত ও খাবারের খরচ নিজের। গত বছর হোস্টেল বিনামূল্যে ছিল।"]
+    },
+    who: {
+      en: ["Last year: 2nd, 3rd or 4th-year BSc, BTech or BE students from other colleges.", "Last year: at least 60% marks overall."],
+      bn: ["গত বছর: অন্য কলেজের BSc, BTech বা BE-র দ্বিতীয়, তৃতীয় বা চতুর্থ বর্ষের পড়ুয়া।", "গত বছর: মোট অন্তত ৬০% নম্বর।"]
+    },
+    apply: {
+      en: ["Check the IISER Pune website from the start of February.", "Read the project list and choose at most two.", "Fill in the online form. Last year it was open for under three weeks."],
+      bn: ["ফেব্রুয়ারির শুরু থেকে IISER পুণের ওয়েবসাইট দেখতে থাকো।", "প্রকল্পের তালিকা পড়ে সর্বোচ্চ দুটি বেছে নাও।", "অনলাইন ফর্ম পূরণ করো। গত বছর ফর্ম তিন সপ্তাহেরও কম খোলা ছিল।"]
+    },
+    unsure: {
+      en: ["The 2027 programme is not announced yet. Everything here is from last year."],
+      bn: ["২০২৭-এর প্রোগ্রাম এখনও ঘোষণা হয়নি। এখানকার সব তথ্য গত বছরের।"]
+    },
+    docs: ["cv", "marks", "statement"],
+    rules: { sem: 60 },
+    link: "https://www.iiserpune.ac.in",
+    sources: ["https://govtinternship.com/iiser-pune-summer-internship/"]
+  },
+  {
+    id: "iitgn",
+    kind: "expected",
+    opens: "2027-02-16",
+    closes: "2027-03-05",
+    fit: "ask",
+    paid: true, abroad: false, remote: false,
+    name: { en: "IIT Gandhinagar SRIP", bn: "IIT গান্ধীনগর SRIP" },
+    host: { en: "Summer Research Internship Program", bn: "সামার রিসার্চ ইন্টার্নশিপ প্রোগ্রাম" },
+    city: { en: "Gandhinagar", bn: "গান্ধীনগর" },
+    pay: { en: "About ₹2,000 a week (last year)", bn: "সপ্তাহে প্রায় ₹২,০০০ (গত বছর)" },
+    length: { en: "About 10 weeks, May to July", bn: "প্রায় ১০ সপ্তাহ, মে থেকে জুলাই" },
+    fee: { en: "Not announced", bn: "এখনও জানানো হয়নি" },
+    summary: {
+      en: "A paid summer of research at an IIT. Look for biology or bioengineering projects in the list when it opens.",
+      bn: "একটি IIT-তে ভাতাসহ গ্রীষ্মকালীন গবেষণা। চালু হলে তালিকায় বায়োলজি বা বায়োইঞ্জিনিয়ারিংয়ের প্রকল্প খুঁজে দেখো।"
+    },
+    todo: {
+      en: ["Work on a professor's research project on campus.", "The best interns may be considered for an award."],
+      bn: ["ক্যাম্পাসে থেকে একজন অধ্যাপকের গবেষণা প্রকল্পে কাজ করা।", "সেরা ইন্টার্নদের পুরস্কারের জন্য বিবেচনা করা হতে পারে।"]
+    },
+    who: {
+      en: ["Bachelor's and master's students from Indian institutions.", "Guides suggest 2nd-year B.Tech students can apply, but they do not agree on the exact rule."],
+      bn: ["ভারতীয় প্রতিষ্ঠানের স্নাতক ও স্নাতকোত্তর পড়ুয়া।", "বিভিন্ন গাইড অনুযায়ী B.Tech দ্বিতীয় বর্ষ আবেদন করতে পারে, তবে সঠিক নিয়ম নিয়ে মতভেদ আছে।"]
+    },
+    apply: {
+      en: ["Check the SRIP website from mid-February.", "Get your marksheets, statement of purpose and a recommendation letter ready before that.", "Apply on the SRIP portal."],
+      bn: ["ফেব্রুয়ারির মাঝামাঝি থেকে SRIP ওয়েবসাইট দেখতে থাকো।", "তার আগেই মার্কশিট, SOP আর সুপারিশপত্র তৈরি রাখো।", "SRIP পোর্টালে আবেদন করো।"]
+    },
+    unsure: {
+      en: ["The 2027 dates, pay and rules are not announced yet."],
+      bn: ["২০২৭-এর তারিখ, ভাতা ও নিয়ম এখনও জানানো হয়নি।"]
+    },
+    docs: ["marks", "recommendation", "statement"],
+    rules: {},
+    link: "https://srip.iitgn.ac.in",
+    sources: ["https://atyant.in/guides/iit-gandhinagar-research-internship", "https://theglobalscholarship.org/internships/summer-research-internship-by-iit-gandhinagar"]
+  },
+  {
+    id: "iithyd",
+    kind: "expected",
+    opens: "2027-02-20",
+    closes: "2027-03-14",
+    fit: "good",
+    paid: true, abroad: false, remote: false,
+    name: { en: "IIT Hyderabad SURE", bn: "IIT হায়দ্রাবাদ SURE" },
+    host: { en: "Summer Undergraduate Research Exposure", bn: "সামার আন্ডারগ্র্যাজুয়েট রিসার্চ এক্সপোজার" },
+    city: { en: "Hyderabad", bn: "হায়দ্রাবাদ" },
+    pay: { en: "₹15,000 for 2 months (2026)", bn: "২ মাসে মোট ₹১৫,০০০ (২০২৬)" },
+    length: { en: "1 to 2 months, May to July", bn: "১ থেকে ২ মাস, মে থেকে জুলাই" },
+    fee: { en: "Not announced", bn: "এখনও জানানো হয়নি" },
+    summary: {
+      en: "A big programme for students from outside IIT Hyderabad. Last year it had 250 places, with 100 only for women.",
+      bn: "IIT হায়দ্রাবাদের বাইরের পড়ুয়াদের জন্য বড় প্রোগ্রাম। গত বছর ২৫০টি আসন ছিল, তার ১০০টি শুধু মেয়েদের জন্য।"
+    },
+    todo: {
+      en: ["Work on a research project with an IIT Hyderabad professor.", "Choose one month, one and a half months or two months.", "Hostel is provided. You pay for food."],
+      bn: ["IIT হায়দ্রাবাদের একজন অধ্যাপকের সঙ্গে গবেষণা প্রকল্পে কাজ করা।", "এক মাস, দেড় মাস বা দুই মাস, যেকোনোটা বেছে নেওয়া।", "হোস্টেল দেওয়া হয়। খাবারের খরচ নিজের।"]
+    },
+    who: {
+      en: ["Last year: 2nd or 3rd-year B.Tech students of any branch, from outside IIT Hyderabad.", "Last year: you had to be in the top 20% of your class."],
+      bn: ["গত বছর: IIT হায়দ্রাবাদের বাইরের, যেকোনো শাখার B.Tech দ্বিতীয় বা তৃতীয় বর্ষের পড়ুয়া।", "গত বছর: ক্লাসের সেরা ২০%-এর মধ্যে থাকতে হত।"]
+    },
+    apply: {
+      en: ["Check the IIT Hyderabad website every few days in February.", "Ask your department for proof of your class rank.", "Apply quickly. Last year the form was open for about two weeks."],
+      bn: ["ফেব্রুয়ারিতে কয়েক দিন পরপর IIT হায়দ্রাবাদের ওয়েবসাইট দেখো।", "ক্লাসে তোমার র‍্যাঙ্কের প্রমাণপত্র বিভাগ থেকে নিয়ে রাখো।", "দ্রুত আবেদন করো। গত বছর ফর্ম প্রায় দুই সপ্তাহ খোলা ছিল।"]
+    },
+    unsure: {
+      en: ["The 2027 call is not out. In the last four cycles it opened between 4 and 28 February."],
+      bn: ["২০২৭-এর বিজ্ঞপ্তি বেরোয়নি। গত চারবার এটি ৪ থেকে ২৮ ফেব্রুয়ারির মধ্যে খুলেছিল।"]
+    },
+    docs: ["marks", "rank", "statement"],
+    rules: { top20: true },
+    link: "https://www.iith.ac.in",
+    sources: ["https://news.careers360.com/iit-hyderabad-sure-internship-2026-apply-march-10-dates-fellowship-selection-eligibility-250-seats-women-iith-ac-in/amp", "https://www.iith.ac.in/news/2026/02/27/Summer-Undergraduate-Research-Exposure/"]
+  },
+  {
+    id: "ncdc",
+    kind: "expected",
+    opens: "2027-05-01",
+    closes: "2027-05-31",
+    fit: "ask",
+    paid: false, abroad: false, remote: false,
+    name: { en: "NCDC internship", bn: "NCDC ইন্টার্নশিপ" },
+    host: { en: "National Centre for Disease Control, Biochemistry division", bn: "ন্যাশনাল সেন্টার ফর ডিজিজ কন্ট্রোল, বায়োকেমিস্ট্রি বিভাগ" },
+    city: { en: "Delhi", bn: "দিল্লি" },
+    pay: { en: "No pay mentioned", bn: "ভাতার উল্লেখ নেই" },
+    length: { en: "Up to 6 months, from 1 July", bn: "সর্বোচ্চ ৬ মাস, ১ জুলাই থেকে" },
+    fee: { en: "₹500 by demand draft", bn: "₹৫০০, ডিমান্ড ড্রাফটে" },
+    summary: {
+      en: "See how a government lab tracks diseases. The Biochemistry division accepts B.Tech Biotechnology, but has only 2 places a year.",
+      bn: "একটি সরকারি ল্যাব কীভাবে রোগের ওপর নজর রাখে, তা কাছ থেকে দেখার সুযোগ। বায়োকেমিস্ট্রি বিভাগ B.Tech বায়োটেকনোলজি নেয়, তবে বছরে আসন মাত্র ২টি।"
+    },
+    todo: {
+      en: ["Train in the Biochemistry division of a national public health lab.", "The cycle starts on 1 July, so it may overlap with your 5th semester."],
+      bn: ["দেশের জনস্বাস্থ্য ল্যাবের বায়োকেমিস্ট্রি বিভাগে প্রশিক্ষণ নেওয়া।", "শুরু ১ জুলাই, তাই পঞ্চম সেমেস্টারের ক্লাসের সঙ্গে সময় মিলে যেতে পারে।"]
+    },
+    who: {
+      en: ["B.Tech Biotechnology is on the list, next to MSc, PhD and MPH.", "The page does not say if you must have finished the degree. Ask first."],
+      bn: ["তালিকায় MSc, PhD ও MPH-এর পাশে B.Tech বায়োটেকনোলজিও আছে।", "ডিগ্রি শেষ হতে হবে কি না, পাতায় তা বলা নেই। আগে জিজ্ঞেস করে নাও।"]
+    },
+    apply: {
+      en: ["Ask your college if you can miss classes from July.", "Look for the notice on the NCDC website in late April.", "Apply between 1 and 31 May."],
+      bn: ["জুলাই থেকে ক্লাসে ছুটি পাওয়া যাবে কি না, কলেজে জিজ্ঞেস করো।", "এপ্রিলের শেষে NCDC-র ওয়েবসাইটে বিজ্ঞপ্তি খোঁজো।", "১ থেকে ৩১ মে-র মধ্যে আবেদন করো।"]
+    },
+    unsure: {
+      en: ["The May window is NCDC's usual rule. The notice for July 2027 is not out yet."],
+      bn: ["মে মাসে আবেদন নেওয়াই NCDC-র সাধারণ নিয়ম। জুলাই ২০২৭-এর বিজ্ঞপ্তি এখনও বেরোয়নি।"]
+    },
+    docs: ["cv", "marks", "noc", "draft"],
+    rules: {},
+    link: "https://ncdc.mohfw.gov.in/includes/Work_With_Us/internship.php",
+    sources: ["https://www.biotecnika.org/2026/11/ncdc-internship-2026/"]
+  }
+];
+
+/* Not possible for this summer, worth planning for in 3rd year. */
+window.NEXT_YEAR = [
+  { name: { en: "Science Academies' Summer Research Fellowship", bn: "সায়েন্স অ্যাকাডেমিজ সামার রিসার্চ ফেলোশিপ" }, why: { en: "Open to 2nd and 3rd-year B.Tech, but the last date for 2027 was 30 November. Apply next November.", bn: "B.Tech দ্বিতীয় ও তৃতীয় বর্ষের জন্য খোলা, কিন্তু ২০২৭-এর শেষ তারিখ ছিল ৩০ নভেম্বর। আগামী নভেম্বরে আবেদন করো।" } },
+  { name: { en: "IIT Madras Summer Fellowship", bn: "IIT মাদ্রাজ সামার ফেলোশিপ" }, why: { en: "For 3rd-year B.Tech students. The call usually comes in February.", bn: "B.Tech তৃতীয় বর্ষের জন্য। বিজ্ঞপ্তি সাধারণত ফেব্রুয়ারিতে বেরোয়।" } },
+  { name: { en: "IIT Kanpur SURGE", bn: "IIT কানপুর SURGE" }, why: { en: "Students from other colleges must be in 3rd year.", bn: "অন্য কলেজের পড়ুয়াদের তৃতীয় বর্ষে থাকতে হয়।" } },
+  { name: { en: "inStem summer fellowship, Bengaluru", bn: "inStem সামার ফেলোশিপ, বেঙ্গালুরু" }, why: { en: "For students about to start their 4th year. The 2026 form was open in February.", bn: "যারা চতুর্থ বর্ষে উঠতে চলেছে, তাদের জন্য। ২০২৬-এ ফর্ম ফেব্রুয়ারিতে খোলা ছিল।" } },
+  { name: { en: "OIST research internship, Japan", bn: "OIST রিসার্চ ইন্টার্নশিপ, জাপান" }, why: { en: "For the last two years of a bachelor's degree, with flights and housing paid. The placement falls during the semester.", bn: "স্নাতকের শেষ দুই বছরের জন্য, বিমান ভাড়া ও থাকার খরচসহ। তবে সময়টা সেমেস্টারের মধ্যে পড়ে।" } }
+];
+
+window.DOCS = {
+  cv: { en: "One-page CV", bn: "এক পাতার CV" },
+  letter: { en: "Short cover note", bn: "ছোট কভার লেটার" },
+  marks: { en: "Marksheets: Class 10, Class 12 and all semesters", bn: "মার্কশিট: দশম, দ্বাদশ ও সব সেমেস্টার" },
+  recommendation: { en: "Recommendation letter from a teacher", bn: "শিক্ষকের সুপারিশপত্র" },
+  statement: { en: "Statement of purpose", bn: "স্টেটমেন্ট অফ পারপাস (SOP)" },
+  photo: { en: "Passport-size photo", bn: "পাসপোর্ট সাইজের ছবি" },
+  compulsory: { en: "College letter: internship is compulsory", bn: "কলেজের চিঠি: ইন্টার্নশিপ বাধ্যতামূলক" },
+  permission: { en: "Permission from your head of department, on IICB's form", bn: "IICB-র ফর্মে বিভাগীয় প্রধানের অনুমতি" },
+  vaccine: { en: "COVID vaccine certificate", bn: "কোভিড টিকার সার্টিফিকেট" },
+  passport: { en: "Passport", bn: "পাসপোর্ট" },
+  acceptance: { en: "Professor's acceptance", bn: "অধ্যাপকের সম্মতিপত্র" },
+  rank: { en: "Proof of class rank", bn: "ক্লাস র‍্যাঙ্কের প্রমাণপত্র" },
+  noc: { en: "No-objection letter from college", bn: "কলেজের অনাপত্তি পত্র (NOC)" },
+  draft: { en: "₹500 demand draft", bn: "₹৫০০-র ডিমান্ড ড্রাফট" }
+};
+
+window.WORDS = [
+  [{ en: "Stipend", bn: "স্টাইপেন্ড" }, { en: "Money paid to you each month during the internship.", bn: "ইন্টার্নশিপের সময় প্রতি মাসে তোমাকে দেওয়া ভাতা।" }],
+  [{ en: "PI (principal investigator)", bn: "PI (প্রিন্সিপাল ইনভেস্টিগেটর)" }, { en: "The professor or scientist who runs a lab.", bn: "যে অধ্যাপক বা বিজ্ঞানী একটি ল্যাব চালান।" }],
+  [{ en: "SOP (statement of purpose)", bn: "SOP (স্টেটমেন্ট অফ পারপাস)" }, { en: "A page on why you want this internship and what you hope to learn.", bn: "এই ইন্টার্নশিপ কেন চাও আর কী শিখতে চাও, তা নিয়ে এক পাতার লেখা।" }],
+  [{ en: "Recommendation letter", bn: "সুপারিশপত্র" }, { en: "A letter from a teacher who knows your work. The teacher is called your referee.", bn: "তোমার কাজ চেনেন এমন শিক্ষকের লেখা চিঠি। সেই শিক্ষককে রেফারি বলা হয়।" }],
+  [{ en: "NOC (no-objection certificate)", bn: "NOC (অনাপত্তি পত্র)" }, { en: "A letter from your college saying it allows you to go.", bn: "কলেজ যে তোমাকে যাওয়ার অনুমতি দিচ্ছে, সেই চিঠি।" }],
+  [{ en: "Wet lab", bn: "ওয়েট ল্যাব" }, { en: "Work with cells, chemicals and samples at a bench.", bn: "কোষ, রাসায়নিক ও নমুনা নিয়ে হাতে-কলমে কাজ।" }],
+  [{ en: "Dry lab", bn: "ড্রাই ল্যাব" }, { en: "Biology done on a computer, such as studying DNA data.", bn: "কম্পিউটারে করা জীববিজ্ঞানের কাজ, যেমন DNA-র তথ্য বিশ্লেষণ।" }],
+  [{ en: "Rolling advertisement", bn: "রোলিং বিজ্ঞাপন" }, { en: "A notice that stays up while places are filled one by one. Apply early.", bn: "যে বিজ্ঞপ্তি খোলা থাকে আর একে একে আসন পূরণ হয়। তাই আগে আবেদন করা ভালো।" }],
+  [{ en: "Demand draft", bn: "ডিমান্ড ড্রাফট" }, { en: "A payment slip you buy at a bank, made out to the institute.", bn: "প্রতিষ্ঠানের নামে ব্যাংক থেকে কেনা টাকা জমার কাগজ।" }]
+];
