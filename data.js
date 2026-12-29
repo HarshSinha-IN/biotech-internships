@@ -285,6 +285,45 @@ window.LISTINGS = [
     sources: ["https://ngsf.in/ngs-internship-program/appguidelines/"]
   },
   {
+    id: "enveda",
+    kind: "expected",
+    opens: "2026-12-29",
+    closes: "2027-02-20",
+    fit: "ask",
+    paid: false, abroad: false, remote: false,
+    places: ["Hyderabad"],
+    name: { en: "Enveda research intern, biology", bn: "Enveda রিসার্চ ইন্টার্ন, বায়োলজি" },
+    host: { en: "Enveda, a biotech company that looks for medicines in plants", bn: "Enveda, উদ্ভিদ থেকে ওষুধ খোঁজে এমন একটি বায়োটেক কোম্পানি" },
+    city: { en: "Hyderabad", bn: "হায়দ্রাবাদ" },
+    pay: { en: "Not stated, ask first", bn: "জানানো হয়নি, আগে জিজ্ঞেস করো" },
+    length: { en: "6 weeks, at the office", bn: "৬ সপ্তাহ, অফিসে গিয়ে" },
+    fee: { en: "None mentioned", bn: "কোনো ফি-র উল্লেখ নেই" },
+    summary: {
+      en: "Use Python and machine learning on biology data at a biotech company. A good match only if you already know some coding.",
+      bn: "একটি বায়োটেক কোম্পানিতে জীববিজ্ঞানের তথ্য নিয়ে Python ও মেশিন লার্নিং দিয়ে কাজ। আগে থেকে কিছুটা কোডিং জানলে তবেই ভালো মিল।"
+    },
+    todo: {
+      en: ["Clean and study biology data sets on a computer.", "Try machine learning on questions from early drug research.", "Write down your methods and present your results to the team."],
+      bn: ["কম্পিউটারে জীববিজ্ঞানের তথ্য গুছিয়ে বিশ্লেষণ করা।", "ওষুধ গবেষণার শুরুর দিকের প্রশ্নে মেশিন লার্নিং ব্যবহার করে দেখা।", "কাজের পদ্ধতি লিখে রাখা আর দলের সামনে ফলাফল তুলে ধরা।"]
+    },
+    who: {
+      en: ["Students doing a B.Tech in Biotechnology, or who finished one recently.", "You need to know Python, machine learning and basic biology."],
+      bn: ["B.Tech বায়োটেকনোলজির পড়ুয়া, অথবা সদ্য পাশ করেছে এমন কেউ।", "Python, মেশিন লার্নিং ও সাধারণ জীববিজ্ঞান জানা দরকার।"]
+    },
+    apply: {
+      en: ["Open Enveda's job page and look for “Research Intern, Biology” in Hyderabad.", "Ask if 2nd-year students can apply, when it starts and if it is paid.", "Apply soon. Companies often close a post once it is filled."],
+      bn: ["Enveda-র চাকরির পাতা খুলে হায়দ্রাবাদের “Research Intern, Biology” খোঁজো।", "দ্বিতীয় বর্ষের পড়ুয়ারা পারবে কি না, কবে শুরু আর ভাতা আছে কি না, জিজ্ঞেস করো।", "তাড়াতাড়ি আবেদন করো। লোক পেয়ে গেলে কোম্পানি প্রায়ই আগেই পদ বন্ধ করে দেয়।"]
+    },
+    unsure: {
+      en: ["The last date of 20 February comes from one job website only.", "We could not open Enveda's own notice. Check that the post is still there.", "The start date is not given, so it may clash with your classes."],
+      bn: ["শেষ তারিখ ২০ ফেব্রুয়ারি, এই তথ্য শুধু একটি চাকরির ওয়েবসাইটের।", "Enveda-র নিজের বিজ্ঞপ্তি আমরা খুলে দেখতে পারিনি। পদটি এখনও আছে কি না দেখে নাও।", "কবে শুরু, তা জানানো হয়নি, তাই ক্লাসের সঙ্গে সময় মিলে যেতে পারে।"]
+    },
+    docs: ["cv", "letter"],
+    rules: {},
+    link: "https://jobs.lever.co/enveda",
+    sources: ["https://www.biotecnika.org/2026/12/enveda-research-internship-hyderabad/", "https://syronza.com/jobs/col-0f988980f77c"]
+  },
+  {
     id: "iiserpune",
     kind: "expected",
     opens: "2027-02-02",
