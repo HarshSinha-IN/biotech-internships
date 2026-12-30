@@ -324,6 +324,84 @@ window.LISTINGS = [
     sources: ["https://www.biotecnika.org/2026/12/enveda-research-internship-hyderabad/", "https://syronza.com/jobs/col-0f988980f77c"]
   },
   {
+    id: "weizmann",
+    kind: "expected",
+    opens: "2026-12-30",
+    closes: "2027-01-15",
+    fit: "tough",
+    paid: true, abroad: true, remote: false,
+    places: ["abroad"],
+    name: { en: "Kupcinet-Getz summer programme", bn: "কুপচিনেট-গেটস সামার প্রোগ্রাম" },
+    host: { en: "Weizmann Institute of Science, Israel", bn: "ভাইজমান ইনস্টিটিউট অফ সায়েন্স, ইজরায়েল" },
+    city: { en: "Rehovot, Israel", bn: "রেহোভোট, ইজরায়েল" },
+    pay: { en: "US$1,100 in total (2026)", bn: "মোট ১,১০০ মার্কিন ডলার (২০২৬)" },
+    length: { en: "About 8 weeks, June to August", bn: "প্রায় ৮ সপ্তাহ, জুন থেকে আগস্ট" },
+    fee: { en: "Not known", bn: "জানা নেই" },
+    summary: {
+      en: "Summer research at a well-known science institute in Israel. You can apply after finishing your first year, but you need very high marks.",
+      bn: "ইজরায়েলের একটি নামী বিজ্ঞান প্রতিষ্ঠানে গ্রীষ্মের গবেষণা। প্রথম বর্ষ শেষ হলেই আবেদন করা যায়, তবে নম্বর খুব বেশি লাগে।"
+    },
+    todo: {
+      en: ["Join a research group and work on a science project over the summer."],
+      bn: ["একটি গবেষকদলে যোগ দিয়ে গ্রীষ্মজুড়ে বিজ্ঞানের একটি প্রকল্পে কাজ করা।"]
+    },
+    who: {
+      en: ["Students of science, maths or computer science who have finished their first year.", "A GPA of 3.6 out of 4, or equal to that."],
+      bn: ["বিজ্ঞান, গণিত বা কম্পিউটার সায়েন্সের পড়ুয়া, যাদের প্রথম বর্ষ শেষ হয়েছে।", "৪-এর মধ্যে ৩.৬ GPA, বা তার সমান নম্বর।"]
+    },
+    apply: {
+      en: ["Open the official page and check that the 2027 form is open, and its last date.", "Ask a teacher for a recommendation now. You need at least one.", "Read the Indian government's travel advice for Israel and talk to your family first."],
+      bn: ["অফিসিয়াল পাতা খুলে দেখে নাও, ২০২৭-এর ফর্ম খুলেছে কি না আর শেষ তারিখ কবে।", "এখনই একজন শিক্ষককে সুপারিশের কথা বলো। অন্তত একটি লাগবে।", "ইজরায়েল যাওয়া নিয়ে ভারত সরকারের পরামর্শ পড়ো, আগে বাড়িতে কথা বলো।"]
+    },
+    unsure: {
+      en: ["The last date is not confirmed. One website says 15 January and others say 20 January, so aim for the earlier one.", "The pay and rules here are from the 2026 programme.", "Some websites say housing is free and up to US$400 of the flight is paid. Check this on the official page."],
+      bn: ["শেষ তারিখ নিশ্চিত নয়। একটি ওয়েবসাইটে ১৫ জানুয়ারি, অন্যগুলোতে ২০ জানুয়ারি, তাই আগেরটি ধরে এগোও।", "এখানকার ভাতা ও নিয়ম ২০২৬-এর প্রোগ্রামের।", "কিছু ওয়েবসাইট বলছে থাকা বিনামূল্যে আর বিমান ভাড়ার ৪০০ ডলার পর্যন্ত দেওয়া হয়। অফিসিয়াল পাতায় মিলিয়ে নাও।"]
+    },
+    docs: ["cv", "marks", "statement", "recommendation", "passport"],
+    rules: {},
+    link: "https://info.weizmann.ac.il/en/kupcinet-getz-international/",
+    sources: ["https://simplytk.com/research-internships"]
+  },
+  {
+    id: "tezpur",
+    kind: "expected",
+    opens: "2027-04-01",
+    closes: "2027-04-30",
+    fit: "good",
+    paid: false, abroad: false, remote: false,
+    places: ["Tezpur"],
+    name: { en: "Tezpur University Summer Internship", bn: "তেজপুর বিশ্ববিদ্যালয় সামার ইন্টার্নশিপ" },
+    host: { en: "Tezpur University, a central university", bn: "তেজপুর বিশ্ববিদ্যালয়, একটি কেন্দ্রীয় বিশ্ববিদ্যালয়" },
+    city: { en: "Tezpur, Assam", bn: "তেজপুর, আসাম" },
+    pay: { en: "None mentioned, and there is a fee", bn: "ভাতার উল্লেখ নেই, উল্টে ফি আছে" },
+    length: { en: "30 to 45 days, June to July", bn: "৩০ থেকে ৪৫ দিন, জুন থেকে জুলাই" },
+    fee: { en: "₹5,000 (2026)", bn: "₹৫,০০০ (২০২৬)" },
+    summary: {
+      en: "A short summer project in Assam, with molecular biology and biotechnology on the list. Last year it had no rule about year of study, but you pay a fee.",
+      bn: "আসামে গ্রীষ্মের একটি ছোট প্রকল্প, তালিকায় মলিকিউলার বায়োলজি ও বায়োটেকনোলজি আছে। গত বছর কোন বর্ষ তার কোনো নিয়ম ছিল না, তবে ফি দিতে হয়।"
+    },
+    todo: {
+      en: ["Work with a professor on a topic such as bioinformatics or plant chemicals.", "Write a detailed report at the end to get your certificate."],
+      bn: ["বায়োইনফরমেটিক্স বা উদ্ভিদের রাসায়নিকের মতো বিষয়ে একজন অধ্যাপকের সঙ্গে কাজ করা।", "সার্টিফিকেট পেতে শেষে একটি বিস্তারিত রিপোর্ট লেখা।"]
+    },
+    who: {
+      en: ["Last year: bachelor's and master's students."],
+      bn: ["গত বছর: স্নাতক ও স্নাতকোত্তরের পড়ুয়া।"]
+    },
+    apply: {
+      en: ["Check the Tezpur University notices in April.", "Choose a topic under Molecular Biology and Biotechnology.", "Fill in the online form. Ask internship@tezu.ernet.in about a hostel room."],
+      bn: ["এপ্রিলে তেজপুর বিশ্ববিদ্যালয়ের বিজ্ঞপ্তি দেখো।", "মলিকিউলার বায়োলজি ও বায়োটেকনোলজির একটি বিষয় বেছে নাও।", "অনলাইন ফর্ম পূরণ করো। হোস্টেলের ব্যাপারে internship@tezu.ernet.in-এ জিজ্ঞেস করো।"]
+    },
+    unsure: {
+      en: ["The 2027 programme is not announced yet. Everything here is from last year.", "Last year's exact opening day is not known. The last date was 30 April.", "The notice does not say if interns get a hostel room."],
+      bn: ["২০২৭-এর প্রোগ্রাম এখনও ঘোষণা হয়নি। এখানকার সব তথ্য গত বছরের।", "গত বছর ঠিক কবে ফর্ম খুলেছিল, জানা নেই। শেষ তারিখ ছিল ৩০ এপ্রিল।", "ইন্টার্নরা হোস্টেল পাবে কি না, বিজ্ঞপ্তিতে লেখা নেই।"]
+    },
+    docs: ["cv", "marks"],
+    rules: {},
+    link: "https://www.tezu.ernet.in",
+    sources: ["https://www.tezu.ernet.in/notice/2026/April/ntc-SIP2026.pdf"]
+  },
+  {
     id: "iiserpune",
     kind: "expected",
     opens: "2027-02-02",
@@ -687,6 +765,7 @@ window.REGIONS = {
 window.PLACES = {
   Kolkata: { r: "east", bn: "কলকাতা" },
   Bhubaneswar: { r: "east", bn: "ভুবনেশ্বর" },
+  Tezpur: { r: "northeast", bn: "তেজপুর" },
   Guwahati: { r: "northeast", bn: "গুয়াহাটি" },
   Chandigarh: { r: "north", bn: "চণ্ডীগড়" },
   Delhi: { r: "north", bn: "দিল্লি" },
@@ -704,6 +783,7 @@ window.PLACES = {
 
 /* May be possible this summer, but there are no fixed or known dates. */
 window.WATCH = [
+  { name: { en: "CRG research internship, Barcelona", bn: "CRG রিসার্চ ইন্টার্নশিপ, বার্সেলোনা" }, link: "https://www.crg.eu", why: { en: "For bachelor's and master's students of any country. Reported pay is €700 a month for up to four months, plus a return flight. You write to a research group first, and your college must sign an agreement.", bn: "যেকোনো দেশের স্নাতক ও স্নাতকোত্তরের পড়ুয়াদের জন্য। জানা গেছে, সর্বোচ্চ চার মাস মাসে €৭০০ আর যাতায়াতের বিমান ভাড়া দেওয়া হয়। আগে কোনো গবেষকদলকে লিখতে হয়, আর কলেজকে একটি চুক্তিতে সই করতে হয়।" } },
   { name: { en: "IBAB, Bengaluru: bioinformatics projects", bn: "IBAB, বেঙ্গালুরু: বায়োইনফরমেটিক্স প্রকল্প" }, link: "https://www.ibab.ac.in/research/internship/", why: { en: "For bachelor's and master's students, for at least two months. No fee and no pay. There is no common form: email the professor whose work you like, with your dates.", bn: "স্নাতক ও স্নাতকোত্তরের পড়ুয়াদের জন্য, অন্তত দুই মাস। ফি নেই, ভাতাও নেই। আলাদা কোনো ফর্ম নেই: যে অধ্যাপকের কাজ ভালো লাগে, তাঁকে নিজের তারিখ জানিয়ে ইমেল করো।" } },
   { name: { en: "IIT Guwahati biosciences summer training", bn: "IIT গুয়াহাটি বায়োসায়েন্সেস সামার ট্রেনিং" }, link: "https://www.iitg.ac.in/biotech/", why: { en: "Takes students from other colleges between May and July, for up to 10 weeks. There is a ₹5,000 fee. No dates or year-of-study rule posted yet.", bn: "মে থেকে জুলাইয়ের মধ্যে সর্বোচ্চ ১০ সপ্তাহের জন্য অন্য কলেজের পড়ুয়া নেয়। ফি ₹৫,০০০। তারিখ বা কোন বর্ষ লাগবে, এখনও জানানো হয়নি।" } },
   { name: { en: "National Institute of Biologicals, Noida", bn: "ন্যাশনাল ইনস্টিটিউট অফ বায়োলজিক্যালস, নয়ডা" }, link: "https://www.biotecnika.org/2026/05/summer-training-program-2026-at-national-institute-of-biologicals/", why: { en: "Six weeks of training for B.Tech biotechnology students. In 2026 the last date was 15 May. Ask if 2nd-year students can join.", bn: "B.Tech বায়োটেকনোলজির পড়ুয়াদের জন্য ছয় সপ্তাহের ট্রেনিং। ২০২৬-এ শেষ তারিখ ছিল ১৫ মে। দ্বিতীয় বর্ষের পড়ুয়ারা পারবে কি না, জিজ্ঞেস করো।" } },
