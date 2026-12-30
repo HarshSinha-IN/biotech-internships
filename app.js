@@ -29,7 +29,7 @@ var T = {
   nextUp: ["Closing next", "সবার আগে শেষ হচ্ছে"], view: ["View details", "বিস্তারিত দেখো"],
   search: ["Search", "খোঁজো"], searchPh: ["City, institute or topic", "শহর, প্রতিষ্ঠান বা বিষয়"],
   sort: ["Sort by", "কোন ক্রমে"], sDate: ["Last date, soonest first", "শেষ তারিখ আগে যার"], sFit: ["Best fit for 2nd year", "দ্বিতীয় বর্ষের জন্য উপযুক্ত"],
-  filters: ["Filters", "ফিল্টার"], fOpen: ["Open now", "এখন খোলা"], fPaid: ["Paid", "ভাতা আছে"], fGood: ["Good fit", "ভালো মিল"], where_: ["Where", "কোথায়"], wAll: ["Anywhere", "যেকোনো জায়গা"], wRemote: ["Remote, from home", "রিমোট, বাড়ি থেকে"], wAbroad: ["Abroad", "বিদেশ"], wAllOf: ["All of {r}", "পুরো {r}"], watch: ["Watch these: dates not known yet", "নজর রাখো: তারিখ এখনও জানা যায়নি"],
+  filters: ["Filters", "ফিল্টার"], fOpen: ["Open now", "এখন খোলা"], fPaid: ["Paid", "ভাতা আছে"], fGood: ["Good fit", "ভালো মিল"], where_: ["Where", "কোথায়"], wAll: ["Anywhere", "যেকোনো জায়গা"], wRemote: ["Remote, from home", "রিমোট, বাড়ি থেকে"], wAbroad: ["Abroad", "বিদেশ"], wAllOf: ["All of {r}", "পুরো {r}"], watch: ["Also worth a look: no fixed dates", "এগুলোও দেখো: নির্দিষ্ট তারিখ নেই"],
   list: ["List", "তালিকা"], timeline: ["Timeline", "সময়রেখা"], none: ["Nothing matches these filters.", "এই ফিল্টারে কিছু মিলছে না।"], clear: ["Clear filters", "ফিল্টার মুছে দাও"],
   save: ["Save", "সেভ করো"], saved: ["Saved", "সেভ করা আছে"], tSaved: ["Saved to My list", "আমার তালিকায় সেভ হয়েছে"], tGone: ["Removed from My list", "আমার তালিকা থেকে সরানো হয়েছে"],
   noSave: ["This browser is blocking saving, so your list will be lost when you close the page.", "এই ব্রাউজারে সেভ করা যাচ্ছে না, পাতা বন্ধ করলে তালিকা মুছে যাবে।"],

@@ -8,7 +8,7 @@
    places: cities from PLACES below, "abroad", or "any" for anywhere in India. Used by the "Where" filter.
    rules: used by the "Can I apply?" check. Only put rules a source actually states. */
 
-window.CHECKED_ON = "2026-12-29";
+window.CHECKED_ON = "2026-12-30";
 
 window.LISTINGS = [
   {
@@ -159,8 +159,8 @@ window.LISTINGS = [
       bn: ["hrg.iicb@csir.res.in-এ ইমেল করে জেনে নাও, B.Tech চলবে কি না আর পরের ফর্ম কবে খুলবে। ইমেল কিটে খসড়া আছে।", "ইন্টার্নশিপ যে বাধ্যতামূলক, তা জানিয়ে বিভাগ থেকে একটি চিঠি নাও।", "১ জানুয়ারি থেকে IICB-র খবরের পাতা দেখতে থাকো।", "ফর্ম খুললে মার্কশিট আর IICB-র নিজস্ব ছকে লেখা কলেজের সুপারিশপত্র দিয়ে অনলাইনে আবেদন করো।"]
     },
     unsure: {
-      en: ["Other websites say a form is open from 1 to 31 January for May to December. On 29 December, IICB's own website did not show this.", "The only 2027 notice on IICB's website was for January to May, and it closed on 18 December.", "Another IICB page describes a summer internship for final-year B.Sc and M.Sc students, with forms in February and March."],
-      bn: ["অন্য ওয়েবসাইট বলছে, মে থেকে ডিসেম্বরের জন্য ফর্ম ১ থেকে ৩১ জানুয়ারি খোলা থাকবে। ২৯ ডিসেম্বর IICB-র নিজের ওয়েবসাইটে এমন কিছু ছিল না।", "IICB-র ওয়েবসাইটে ২০২৭-এর একমাত্র বিজ্ঞপ্তিটি ছিল জানুয়ারি থেকে মে-র জন্য, আর সেটি ১৮ ডিসেম্বর বন্ধ হয়ে গেছে।", "IICB-র আরেকটি পাতায় শেষ বর্ষের B.Sc ও M.Sc পড়ুয়াদের জন্য গ্রীষ্মকালীন ইন্টার্নশিপের কথা আছে, ফর্ম ফেব্রুয়ারি ও মার্চে।"]
+      en: ["Other websites say a form is open from 1 to 31 January for May to December. On 30 December, IICB's own website did not show this.", "The only 2027 notice on IICB's website was for January to May, and it closed on 18 December.", "Another IICB page describes a summer internship for final-year B.Sc and M.Sc students, with forms in February and March."],
+      bn: ["অন্য ওয়েবসাইট বলছে, মে থেকে ডিসেম্বরের জন্য ফর্ম ১ থেকে ৩১ জানুয়ারি খোলা থাকবে। ৩০ ডিসেম্বর IICB-র নিজের ওয়েবসাইটে এমন কিছু ছিল না।", "IICB-র ওয়েবসাইটে ২০২৭-এর একমাত্র বিজ্ঞপ্তিটি ছিল জানুয়ারি থেকে মে-র জন্য, আর সেটি ১৮ ডিসেম্বর বন্ধ হয়ে গেছে।", "IICB-র আরেকটি পাতায় শেষ বর্ষের B.Sc ও M.Sc পড়ুয়াদের জন্য গ্রীষ্মকালীন ইন্টার্নশিপের কথা আছে, ফর্ম ফেব্রুয়ারি ও মার্চে।"]
     },
     docs: ["marks", "recommendation", "compulsory", "statement", "photo"],
     rules: { x: 65, xii: 65, sem: 65, compulsory: true },
@@ -702,8 +702,9 @@ window.PLACES = {
   Thiruvananthapuram: { r: "south", bn: "তিরুবনন্তপুরম" }
 };
 
-/* May open for this summer, but no dates are known yet. */
+/* May be possible this summer, but there are no fixed or known dates. */
 window.WATCH = [
+  { name: { en: "IBAB, Bengaluru: bioinformatics projects", bn: "IBAB, বেঙ্গালুরু: বায়োইনফরমেটিক্স প্রকল্প" }, link: "https://www.ibab.ac.in/research/internship/", why: { en: "For bachelor's and master's students, for at least two months. No fee and no pay. There is no common form: email the professor whose work you like, with your dates.", bn: "স্নাতক ও স্নাতকোত্তরের পড়ুয়াদের জন্য, অন্তত দুই মাস। ফি নেই, ভাতাও নেই। আলাদা কোনো ফর্ম নেই: যে অধ্যাপকের কাজ ভালো লাগে, তাঁকে নিজের তারিখ জানিয়ে ইমেল করো।" } },
   { name: { en: "IIT Guwahati biosciences summer training", bn: "IIT গুয়াহাটি বায়োসায়েন্সেস সামার ট্রেনিং" }, link: "https://www.iitg.ac.in/biotech/", why: { en: "Takes students from other colleges between May and July, for up to 10 weeks. There is a ₹5,000 fee. No dates or year-of-study rule posted yet.", bn: "মে থেকে জুলাইয়ের মধ্যে সর্বোচ্চ ১০ সপ্তাহের জন্য অন্য কলেজের পড়ুয়া নেয়। ফি ₹৫,০০০। তারিখ বা কোন বর্ষ লাগবে, এখনও জানানো হয়নি।" } },
   { name: { en: "National Institute of Biologicals, Noida", bn: "ন্যাশনাল ইনস্টিটিউট অফ বায়োলজিক্যালস, নয়ডা" }, link: "https://www.biotecnika.org/2026/05/summer-training-program-2026-at-national-institute-of-biologicals/", why: { en: "Six weeks of training for B.Tech biotechnology students. In 2026 the last date was 15 May. Ask if 2nd-year students can join.", bn: "B.Tech বায়োটেকনোলজির পড়ুয়াদের জন্য ছয় সপ্তাহের ট্রেনিং। ২০২৬-এ শেষ তারিখ ছিল ১৫ মে। দ্বিতীয় বর্ষের পড়ুয়ারা পারবে কি না, জিজ্ঞেস করো।" } },
   { name: { en: "NPTEL internships at IITs and IISc", bn: "IIT ও IISc-তে NPTEL ইন্টার্নশিপ" }, link: "https://nptel.ac.in/internship", why: { en: "Only for students who topped an NPTEL course or got an Elite-Gold certificate. The summer call usually comes by April.", bn: "শুধু তাদের জন্য, যারা NPTEL কোর্সে সেরা হয়েছে বা Elite-Gold সার্টিফিকেট পেয়েছে। গ্রীষ্মের বিজ্ঞপ্তি সাধারণত এপ্রিলের মধ্যে আসে।" } }
