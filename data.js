@@ -363,6 +363,45 @@ window.LISTINGS = [
     sources: ["https://simplytk.com/research-internships"]
   },
   {
+    id: "nitrourkela",
+    kind: "expected",
+    opens: "2027-02-15",
+    closes: "2027-03-16",
+    fit: "good",
+    paid: false, abroad: false, remote: false,
+    places: ["Rourkela"],
+    name: { en: "NIT Rourkela Summer Internship", bn: "NIT রাউরকেলা সামার ইন্টার্নশিপ" },
+    host: { en: "National Institute of Technology Rourkela", bn: "ন্যাশনাল ইনস্টিটিউট অফ টেকনোলজি রাউরকেলা" },
+    city: { en: "Rourkela, Odisha", bn: "রাউরকেলা, ওড়িশা" },
+    pay: { en: "No pay (2026)", bn: "ভাতা নেই (২০২৬)" },
+    length: { en: "About 2 months, mid-May to mid-July", bn: "প্রায় ২ মাস, মে-র মাঝামাঝি থেকে জুলাইয়ের মাঝামাঝি" },
+    fee: { en: "Hostel and food about ₹7,500 a month", bn: "হোস্টেল ও খাবার মাসে প্রায় ₹৭,৫০০" },
+    summary: {
+      en: "A summer project at a national engineering institute, with Life Science on the list. Last year B.Tech students could join once they had sat their 4th-semester exams.",
+      bn: "একটি জাতীয় ইঞ্জিনিয়ারিং প্রতিষ্ঠানে গ্রীষ্মের প্রকল্প, তালিকায় লাইফ সায়েন্সও আছে। গত বছর চতুর্থ সেমেস্টারের পরীক্ষা দিলেই B.Tech পড়ুয়ারা যোগ দিতে পারত।"
+    },
+    todo: {
+      en: ["Work on a project with a professor in the Life Science department.", "Stay for the whole period. Bring your own bedding if you live in the hostel."],
+      bn: ["লাইফ সায়েন্স বিভাগের একজন অধ্যাপকের সঙ্গে প্রকল্পে কাজ করা।", "পুরো সময় থাকা। হোস্টেলে থাকলে বিছানাপত্র নিজে নিয়ে যেতে হবে।"]
+    },
+    who: {
+      en: ["Last year: B.Tech students of other colleges who had sat at least the 4th-semester exam.", "Last year: a good academic record. No exact marks were given."],
+      bn: ["গত বছর: অন্য কলেজের B.Tech পড়ুয়া, যারা অন্তত চতুর্থ সেমেস্টারের পরীক্ষা দিয়েছে।", "গত বছর: ভালো ফল দরকার ছিল। নির্দিষ্ট নম্বর লেখা ছিল না।"]
+    },
+    apply: {
+      en: ["Check the official page from the middle of February.", "Keep the marksheets of all your finished semesters ready to upload.", "Apply online, and ask for a hostel place early. They go to whoever asks first."],
+      bn: ["ফেব্রুয়ারির মাঝামাঝি থেকে অফিসিয়াল পাতা দেখো।", "শেষ হওয়া সব সেমেস্টারের মার্কশিট আপলোডের জন্য তৈরি রাখো।", "অনলাইনে আবেদন করো, হোস্টেলের জায়গাও আগেভাগে চেয়ে রাখো। যে আগে চায়, সে আগে পায়।"]
+    },
+    unsure: {
+      en: ["The 2027 programme is not announced yet. Everything here is from last year.", "We do not know when the form opened last year. The last date was 16 March.", "The internship starts in mid-May. Ask if that is fine when your 4th-semester exams end later."],
+      bn: ["২০২৭-এর প্রোগ্রাম এখনও ঘোষণা হয়নি। এখানকার সব তথ্য গত বছরের।", "গত বছর ফর্ম কবে খুলেছিল, জানা নেই। শেষ তারিখ ছিল ১৬ মার্চ।", "ইন্টার্নশিপ শুরু মে-র মাঝামাঝি। তোমার চতুর্থ সেমেস্টারের পরীক্ষা তার পরে শেষ হলে চলবে কি না, জিজ্ঞেস করো।"]
+    },
+    docs: ["marks", "cv"],
+    rules: {},
+    link: "https://eapplication.nitrkl.ac.in/internship/",
+    sources: ["https://www.masaischool.com/blog/nit-summer-internship-2027/"]
+  },
+  {
     id: "tezpur",
     kind: "expected",
     opens: "2027-04-01",
@@ -764,6 +803,7 @@ window.REGIONS = {
 };
 window.PLACES = {
   Kolkata: { r: "east", bn: "কলকাতা" },
+  Rourkela: { r: "east", bn: "রাউরকেলা" },
   Bhubaneswar: { r: "east", bn: "ভুবনেশ্বর" },
   Tezpur: { r: "northeast", bn: "তেজপুর" },
   Guwahati: { r: "northeast", bn: "গুয়াহাটি" },
