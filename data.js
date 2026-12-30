@@ -402,6 +402,45 @@ window.LISTINGS = [
     sources: ["https://www.masaischool.com/blog/nit-summer-internship-2027/"]
   },
   {
+    id: "iitdharwad",
+    kind: "expected",
+    opens: "2027-03-30",
+    closes: "2027-04-12",
+    fit: "good",
+    paid: false, abroad: false, remote: false,
+    places: ["Dharwad"],
+    name: { en: "IIT Dharwad Summer Internship", bn: "IIT ধারওয়াড় সামার ইন্টার্নশিপ" },
+    host: { en: "Indian Institute of Technology Dharwad", bn: "ইন্ডিয়ান ইনস্টিটিউট অফ টেকনোলজি ধারওয়াড়" },
+    city: { en: "Dharwad, Karnataka", bn: "ধারওয়াড়, কর্ণাটক" },
+    pay: { en: "No pay and no travel money (2026)", bn: "ভাতা বা যাতায়াত খরচ নেই (২০২৬)" },
+    length: { en: "1 to 2 months, mid-May to mid-July", bn: "১ থেকে ২ মাস, মে-র মাঝামাঝি থেকে জুলাইয়ের মাঝামাঝি" },
+    fee: { en: "Not clear, ask", bn: "স্পষ্ট নয়, জিজ্ঞেস করো" },
+    summary: {
+      en: "A summer project with an IIT professor, open to bachelor's students of any college. Last year's biology topics included the brain, blood vessels and cancer.",
+      bn: "একজন IIT অধ্যাপকের সঙ্গে গ্রীষ্মের প্রকল্প, যেকোনো কলেজের স্নাতক পড়ুয়াদের জন্য খোলা। গত বছর জীববিজ্ঞানের বিষয়ের মধ্যে ছিল মস্তিষ্ক, রক্তনালি ও ক্যানসার।"
+    },
+    todo: {
+      en: ["Choose the Biosciences and Bioengineering department and a professor in the form.", "Work on that professor's research project for at least one month."],
+      bn: ["ফর্মে বায়োসায়েন্সেস ও বায়োইঞ্জিনিয়ারিং বিভাগ আর একজন অধ্যাপক বেছে নেওয়া।", "সেই অধ্যাপকের গবেষণা প্রকল্পে অন্তত এক মাস কাজ করা।"]
+    },
+    who: {
+      en: ["Last year: bachelor's and master's students of recognised Indian colleges. We found no year-of-study limit.", "Last year: CGPA 6.5 or 65% in your latest finished semester."],
+      bn: ["গত বছর: স্বীকৃত ভারতীয় কলেজের স্নাতক ও স্নাতকোত্তরের পড়ুয়া। কোন বর্ষ লাগবে, এমন কোনো শর্ত চোখে পড়েনি।", "গত বছর: শেষ হওয়া সর্বশেষ সেমেস্টারে CGPA ৬.৫ বা ৬৫%।"]
+    },
+    apply: {
+      en: ["Get a bonafide certificate with your principal's signature and seal in March.", "Look for the form at the end of March. Last year it was open for only two weeks.", "Fill in every part. Incomplete forms were not considered."],
+      bn: ["মার্চেই অধ্যক্ষের সই ও সিলসহ বোনাফাইড সার্টিফিকেট নিয়ে রাখো।", "মার্চের শেষে ফর্ম খোঁজো। গত বছর মাত্র দুই সপ্তাহ খোলা ছিল।", "ফর্মের সব অংশ পূরণ করো। অসম্পূর্ণ ফর্ম দেখা হয়নি।"]
+    },
+    unsure: {
+      en: ["The 2027 programme is not announced yet. Everything here is from last year.", "We could not confirm hostel and food costs. Ask before you apply.", "Many people apply: more than 10,000 in 2025.", "It started on 11 May last year. Ask if you can join after your exams."],
+      bn: ["২০২৭-এর প্রোগ্রাম এখনও ঘোষণা হয়নি। এখানকার সব তথ্য গত বছরের।", "থাকা-খাওয়ার খরচ আমরা নিশ্চিত করতে পারিনি। আবেদনের আগে জিজ্ঞেস করো।", "অনেকে আবেদন করে: ২০২৫-এ ১০,০০০-এরও বেশি।", "গত বছর শুরু হয়েছিল ১১ মে। পরীক্ষার পরে যোগ দেওয়া যাবে কি না, জিজ্ঞেস করো।"]
+    },
+    docs: ["photo", "cv", "marks", "bonafide"],
+    rules: { sem: 65 },
+    link: "https://www.iitdh.ac.in/academic-internship",
+    sources: ["https://www.iitdh.ac.in/sites/default/files/2026-04/Web%20Page_Summer%20Internship%202026.pdf"]
+  },
+  {
     id: "tezpur",
     kind: "expected",
     opens: "2027-04-01",
@@ -815,6 +854,7 @@ window.PLACES = {
   Gandhinagar: { r: "west", bn: "গান্ধীনগর" },
   Mumbai: { r: "west", bn: "মুম্বই" },
   Pune: { r: "west", bn: "পুণে" },
+  Dharwad: { r: "south", bn: "ধারওয়াড়" },
   Bengaluru: { r: "south", bn: "বেঙ্গালুরু" },
   Chennai: { r: "south", bn: "চেন্নাই" },
   Hyderabad: { r: "south", bn: "হায়দ্রাবাদ" },
@@ -823,6 +863,7 @@ window.PLACES = {
 
 /* May be possible this summer, but there are no fixed or known dates. */
 window.WATCH = [
+  { name: { en: "NIT Calicut Summer Internship, Kerala", bn: "NIT কালিকট সামার ইন্টার্নশিপ, কেরালা" }, link: "https://placement.nitc.ac.in/sip", why: { en: "Takes 2nd-year B.Tech students of other colleges with CGPA 6.5 or 65%. In 2026 the form closed on 23 March, and two months cost about ₹5,900. Ask if biology projects are offered.", bn: "অন্য কলেজের দ্বিতীয় বর্ষের B.Tech পড়ুয়া নেয়, CGPA ৬.৫ বা ৬৫% লাগে। ২০২৬-এ ফর্ম বন্ধ হয়েছিল ২৩ মার্চ, দুই মাসের ফি ছিল প্রায় ₹৫,৯০০। জীববিজ্ঞানের প্রকল্প আছে কি না, জিজ্ঞেস করো।" } },
   { name: { en: "South Asian University, Delhi: biotechnology summer internship", bn: "সাউথ এশিয়ান ইউনিভার্সিটি, দিল্লি: বায়োটেকনোলজি সামার ইন্টার্নশিপ" }, link: "https://sau.int", why: { en: "In 2026 the form opened at the start of March. B.Tech students could reportedly apply. Ask about year of study, fees and dates.", bn: "২০২৬-এ মার্চের শুরুতে ফর্ম খুলেছিল। জানা গেছে, B.Tech পড়ুয়ারা আবেদন করতে পেরেছিল। কোন বর্ষ, ফি ও তারিখ জিজ্ঞেস করে নাও।" } },
   { name: { en: "CRG research internship, Barcelona", bn: "CRG রিসার্চ ইন্টার্নশিপ, বার্সেলোনা" }, link: "https://www.crg.eu", why: { en: "For bachelor's and master's students of any country. Reported pay is €700 a month for up to four months, plus a return flight. You write to a research group first, and your college must sign an agreement.", bn: "যেকোনো দেশের স্নাতক ও স্নাতকোত্তরের পড়ুয়াদের জন্য। জানা গেছে, সর্বোচ্চ চার মাস মাসে €৭০০ আর যাতায়াতের বিমান ভাড়া দেওয়া হয়। আগে কোনো গবেষকদলকে লিখতে হয়, আর কলেজকে একটি চুক্তিতে সই করতে হয়।" } },
   { name: { en: "IBAB, Bengaluru: bioinformatics projects", bn: "IBAB, বেঙ্গালুরু: বায়োইনফরমেটিক্স প্রকল্প" }, link: "https://www.ibab.ac.in/research/internship/", why: { en: "For bachelor's and master's students, for at least two months. No fee and no pay. There is no common form: email the professor whose work you like, with your dates.", bn: "স্নাতক ও স্নাতকোত্তরের পড়ুয়াদের জন্য, অন্তত দুই মাস। ফি নেই, ভাতাও নেই। আলাদা কোনো ফর্ম নেই: যে অধ্যাপকের কাজ ভালো লাগে, তাঁকে নিজের তারিখ জানিয়ে ইমেল করো।" } },
@@ -854,6 +895,7 @@ window.DOCS = {
   vaccine: { en: "COVID vaccine certificate", bn: "কোভিড টিকার সার্টিফিকেট" },
   passport: { en: "Passport", bn: "পাসপোর্ট" },
   acceptance: { en: "Professor's acceptance", bn: "অধ্যাপকের সম্মতিপত্র" },
+  bonafide: { en: "Bonafide certificate from college", bn: "কলেজের বোনাফাইড সার্টিফিকেট" },
   rank: { en: "Proof of class rank", bn: "ক্লাস র‍্যাঙ্কের প্রমাণপত্র" },
   noc: { en: "No-objection letter from college", bn: "কলেজের অনাপত্তি পত্র (NOC)" },
   draft: { en: "₹500 demand draft", bn: "₹৫০০-র ডিমান্ড ড্রাফট" }
