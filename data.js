@@ -170,8 +170,7 @@ window.LISTINGS = [
   },
   {
     id: "iiscphcco",
-    kind: "expected",
-    opens: "2026-12-29",
+    kind: "dated",
     closes: "2027-01-31",
     fit: "ask",
     paid: true, abroad: false, remote: false,
@@ -180,7 +179,7 @@ window.LISTINGS = [
     host: { en: "Param Hansa Centre for Computational Oncology, Indian Institute of Science", bn: "পরম হংস সেন্টার ফর কম্পিউটেশনাল অঙ্কোলজি, ইন্ডিয়ান ইনস্টিটিউট অফ সায়েন্স" },
     city: { en: "Bengaluru", bn: "বেঙ্গালুরু" },
     pay: { en: "₹15,000 mentioned, not confirmed", bn: "₹১৫,০০০-এর উল্লেখ আছে, নিশ্চিত নয়" },
-    length: { en: "About 6 weeks, May to June", bn: "প্রায় ৬ সপ্তাহ, মে থেকে জুন" },
+    length: { en: "6 weeks, 17 May to 25 June 2027", bn: "৬ সপ্তাহ, ১৭ মে থেকে ২৫ জুন ২০২৭" },
     fee: { en: "None, according to one website", bn: "একটি ওয়েবসাইট অনুযায়ী লাগে না" },
     summary: {
       en: "Learn how computers and maths are used to study cancer, at one of India's top institutes. About 25 bachelor's students were taken in past years.",
@@ -199,13 +198,13 @@ window.LISTINGS = [
       bn: ["IISc-এর পাতা খুলে ২০২৭-এর বিজ্ঞপ্তি খোঁজো।", "শেষ তারিখ আর দ্বিতীয় বর্ষের পড়ুয়ারা আবেদন করতে পারে কি না, দেখে নাও।", "ফর্ম খোলা থাকলে আগেভাগে অনলাইনে আবেদন করো।"]
     },
     unsure: {
-      en: ["The last date of 31 January comes from one website only. In 2024 the last date was 10 January, so check this week.", "The dates, pay and rules for 2027 were not confirmed on IISc's own website."],
-      bn: ["শেষ তারিখ ৩১ জানুয়ারি, এই তথ্য শুধু একটি ওয়েবসাইটের। ২০২৪-এ শেষ তারিখ ছিল ১০ জানুয়ারি, তাই এই সপ্তাহেই দেখে নাও।", "২০২৭-এর তারিখ, ভাতা ও নিয়ম IISc-এর নিজের ওয়েবসাইটে মিলিয়ে দেখা যায়নি।"]
+      en: ["Two websites give 31 January as the last date. We could not open IISc's own page to confirm it.", "The pay is mentioned on one website only."],
+      bn: ["দুটি ওয়েবসাইটে শেষ তারিখ ৩১ জানুয়ারি লেখা। IISc-এর নিজের পাতা খুলে আমরা মিলিয়ে দেখতে পারিনি।", "ভাতার কথা শুধু একটি ওয়েবসাইটে লেখা আছে।"]
     },
     docs: ["cv", "marks", "statement"],
     rules: {},
     link: "https://be.iisc.ac.in/~mkjolly/summer-training-program-at-param-hansa-centre-for-computational-oncology/",
-    sources: ["https://pharmastuff.org/job/iisc-phcco-summer-training"]
+    sources: ["https://www.biotecnika.org/2026/12/iisc-bengaluru-offers-phcco-summer-school-2027/", "https://pharmastuff.org/job/iisc-phcco-summer-training"]
   },
   {
     id: "amgen",
@@ -439,6 +438,44 @@ window.LISTINGS = [
     rules: { sem: 65 },
     link: "https://www.iitdh.ac.in/academic-internship",
     sources: ["https://www.iitdh.ac.in/sites/default/files/2026-04/Web%20Page_Summer%20Internship%202026.pdf"]
+  },
+  {
+    id: "johninnes",
+    kind: "dated",
+    closes: "2027-01-15",
+    fit: "tough",
+    paid: true, abroad: true, remote: false,
+    places: ["abroad"],
+    name: { en: "John Innes Centre Summer School", bn: "জন ইনেস সেন্টার সামার স্কুল" },
+    host: { en: "John Innes Centre, United Kingdom", bn: "জন ইনেস সেন্টার, যুক্তরাজ্য" },
+    city: { en: "Norwich, United Kingdom", bn: "নরউইচ, যুক্তরাজ্য" },
+    pay: { en: "Living money and housing. Flights may not be fully paid", bn: "থাকা ও খরচের টাকা আছে। বিমান ভাড়া পুরোটা না-ও মিলতে পারে" },
+    length: { en: "8 weeks, 28 June to 20 August 2027", bn: "৮ সপ্তাহ, ২৮ জুন থেকে ২০ আগস্ট ২০২৭" },
+    fee: { en: "None, according to one website", bn: "একটি ওয়েবসাইট অনুযায়ী লাগে না" },
+    summary: {
+      en: "Eight weeks of plant and microbe research at a famous UK institute. It is meant for students in the middle years of a degree, so moving from 2nd to 3rd year fits.",
+      bn: "যুক্তরাজ্যের এক বিখ্যাত প্রতিষ্ঠানে আট সপ্তাহ উদ্ভিদ ও জীবাণু নিয়ে গবেষণা। ডিগ্রির মাঝের বছরের পড়ুয়াদের জন্য, তাই দ্বিতীয় থেকে তৃতীয় বর্ষে ওঠার সময়টা মানানসই।"
+    },
+    todo: {
+      en: ["Do a research project in a lab at the institute.", "Stay for the full eight weeks."],
+      bn: ["প্রতিষ্ঠানের একটি ল্যাবে গবেষণা প্রকল্প করা।", "পুরো আট সপ্তাহ থাকা।"]
+    },
+    who: {
+      en: ["Students registered on a degree course.", "Not in your first or final year.", "Free for all eight weeks, from 28 June."],
+      bn: ["কোনো ডিগ্রি কোর্সে ভর্তি থাকা পড়ুয়া।", "প্রথম বা শেষ বর্ষে থাকলে চলবে না।", "২৮ জুন থেকে পুরো আট সপ্তাহ ফাঁকা থাকতে হবে।"]
+    },
+    apply: {
+      en: ["Ask a teacher now if they will be your referee. They get an email and must reply by 25 January.", "Choose three projects and write everything in the online form. Extra papers are not accepted.", "Submit by 14 January to be safe. The form closes at midnight UK time on 15 January.", "Results are expected by 8 March."],
+      bn: ["এখনই একজন শিক্ষককে রেফারি হতে বলো। তিনি ইমেল পাবেন, ২৫ জানুয়ারির মধ্যে উত্তর দিতে হবে।", "তিনটি প্রকল্প বেছে নিয়ে সব তথ্য অনলাইন ফর্মেই লেখো। আলাদা কাগজ নেওয়া হয় না।", "নিরাপদ থাকতে ১৪ জানুয়ারির মধ্যে জমা দাও। ফর্ম বন্ধ হবে ১৫ জানুয়ারি যুক্তরাজ্যের সময় মধ্যরাতে।", "ফল জানা যাবে ৮ মার্চের মধ্যে।"]
+    },
+    unsure: {
+      en: ["The amount for 2027 is not given. An older page said £250 a week and free housing.", "An older page said students from outside Europe could get back half of the travel cost, up to £500. Ask if this still applies.", "You will need a passport and a UK visa. Ask who pays the visa fee."],
+      bn: ["২০২৭-এর টাকার পরিমাণ লেখা নেই। পুরোনো একটি পাতায় সপ্তাহে £২৫০ ও বিনামূল্যে থাকার কথা ছিল।", "পুরোনো একটি পাতায় ছিল, ইউরোপের বাইরের পড়ুয়ারা যাতায়াত খরচের অর্ধেক, সর্বোচ্চ £৫০০ ফেরত পেতে পারে। এখনও তা আছে কি না, জিজ্ঞেস করো।", "পাসপোর্ট ও যুক্তরাজ্যের ভিসা লাগবে। ভিসার ফি কে দেবে, জিজ্ঞেস করো।"]
+    },
+    docs: ["marks", "recommendation", "passport"],
+    rules: {},
+    link: "https://jic.ac.uk/training-careers/summer-schools/international-undergraduate/",
+    sources: ["https://jic.ac.uk/training-careers/summer-schools/international-undergraduate/international-undergraduate-summer-school-faqs/", "https://opportunities.jic.ac.uk/summerprogramme/FAQs.htm"]
   },
   {
     id: "tezpur",
