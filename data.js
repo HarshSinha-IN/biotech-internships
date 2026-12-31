@@ -478,6 +478,82 @@ window.LISTINGS = [
     sources: ["https://jic.ac.uk/training-careers/summer-schools/international-undergraduate/international-undergraduate-summer-school-faqs/", "https://opportunities.jic.ac.uk/summerprogramme/FAQs.htm"]
   },
   {
+    id: "stowers",
+    kind: "dated",
+    closes: "2027-01-16",
+    fit: "tough",
+    paid: true, abroad: true, remote: false,
+    places: ["abroad"],
+    name: { en: "Stowers Summer Scholars", bn: "স্টাওয়ার্স সামার স্কলার্স" },
+    host: { en: "Stowers Institute for Medical Research, USA", bn: "স্টাওয়ার্স ইনস্টিটিউট ফর মেডিক্যাল রিসার্চ, আমেরিকা" },
+    city: { en: "Kansas City, USA", bn: "ক্যানসাস সিটি, আমেরিকা" },
+    pay: { en: "$5,000, with housing and travel help reported", bn: "$৫,০০০, থাকা ও যাতায়াতে সাহায্যের কথাও জানা গেছে" },
+    length: { en: "8 weeks, 7 June to 30 July 2027", bn: "৮ সপ্তাহ, ৭ জুন থেকে ৩০ জুলাই ২০২৭" },
+    fee: { en: "None mentioned", bn: "কোনো ফি-র উল্লেখ নেই" },
+    summary: {
+      en: "Paid biology research at a well-known American institute. Students from other countries can apply after one full year of college. Very competitive.",
+      bn: "আমেরিকার এক নামী প্রতিষ্ঠানে ভাতাসহ জীববিজ্ঞান গবেষণা। কলেজের পুরো এক বছর শেষ হলে অন্য দেশের পড়ুয়ারাও আবেদন করতে পারে। প্রতিযোগিতা খুব বেশি।"
+    },
+    todo: {
+      en: ["Work full time in a research lab for eight weeks."],
+      bn: ["আট সপ্তাহ একটি গবেষণা ল্যাবে পুরো সময় কাজ করা।"]
+    },
+    who: {
+      en: ["At least one year of a bachelor's degree finished.", "Aged 18 or over, studying biology, engineering or a similar subject.", "Free for the whole programme. A shorter stay is not allowed."],
+      bn: ["স্নাতক স্তরের অন্তত এক বছর শেষ হতে হবে।", "বয়স ১৮ বা তার বেশি, বিষয় জীববিজ্ঞান, ইঞ্জিনিয়ারিং বা এর কাছাকাছি কিছু।", "পুরো সময় ফাঁকা থাকতে হবে। কম দিন থাকা যায় না।"]
+    },
+    apply: {
+      en: ["Check that your 4th-semester exams end before 7 June.", "Ask your teachers for recommendation letters today. The letters must also arrive by the last date.", "Leave several days for the form. It has long written answers.", "Submit by 16 January, 11:59 pm US Eastern time. That is 10:29 am on 17 January in India."],
+      bn: ["দেখে নাও তোমার চতুর্থ সেমেস্টারের পরীক্ষা ৭ জুনের আগে শেষ হবে কি না।", "আজই শিক্ষকদের কাছে সুপারিশপত্র চাও। চিঠিও শেষ তারিখের মধ্যে পৌঁছতে হবে।", "ফর্মের জন্য কয়েক দিন হাতে রাখো। লম্বা লিখিত উত্তর দিতে হয়।", "আমেরিকার পূর্বাঞ্চলের সময় ১৬ জানুয়ারি রাত ১১:৫৯-এর মধ্যে জমা দাও। ভারতে তখন ১৭ জানুয়ারি সকাল ১০:২৯।"]
+    },
+    unsure: {
+      en: ["The pay, housing and travel details come from other websites, not from the institute.", "It is not clear if flights from India are fully paid. Ask first.", "You will need a passport and a US visa. The institute says it helps chosen students with the visa."],
+      bn: ["ভাতা, থাকা ও যাতায়াতের তথ্য অন্য ওয়েবসাইট থেকে পাওয়া, প্রতিষ্ঠানের নিজের নয়।", "ভারত থেকে বিমান ভাড়া পুরোটা দেয় কি না, স্পষ্ট নয়। আগে জিজ্ঞেস করো।", "পাসপোর্ট ও আমেরিকার ভিসা লাগবে। প্রতিষ্ঠান বলছে, নির্বাচিত পড়ুয়াদের ভিসার কাজে সাহায্য করে।"]
+    },
+    docs: ["marks", "recommendation", "cv", "passport"],
+    rules: {},
+    link: "https://www.stowers.org/gradschool/summer-scholars",
+    sources: ["https://www.stowers.org/gradschool/summer-scholars-faq", "https://www.biotecnika.com/stowers-summer-scholars-2027/"]
+  },
+  {
+    id: "rockefeller",
+    kind: "dated",
+    closes: "2027-02-01",
+    fit: "tough",
+    paid: true, abroad: true, remote: false,
+    places: ["abroad"],
+    name: { en: "Rockefeller University SURF", bn: "রকফেলার ইউনিভার্সিটি SURF" },
+    host: { en: "The Rockefeller University, USA", bn: "দ্য রকফেলার ইউনিভার্সিটি, আমেরিকা" },
+    city: { en: "New York, USA", bn: "নিউ ইয়র্ক, আমেরিকা" },
+    pay: { en: "$6,500 and free housing", bn: "$৬,৫০০ ও বিনামূল্যে থাকা" },
+    length: { en: "10 weeks, 7 June to 13 August 2027", bn: "১০ সপ্তাহ, ৭ জুন থেকে ১৩ আগস্ট ২০২৭" },
+    fee: { en: "None mentioned", bn: "কোনো ফি-র উল্লেখ নেই" },
+    summary: {
+      en: "Ten weeks of paid research at one of the world's best biology universities. 2nd and 3rd-year students from any country can apply, but only about 25 of 700 get in.",
+      bn: "বিশ্বের সেরা জীববিজ্ঞান বিশ্ববিদ্যালয়গুলোর একটিতে দশ সপ্তাহ ভাতাসহ গবেষণা। যেকোনো দেশের দ্বিতীয় ও তৃতীয় বর্ষের পড়ুয়া আবেদন করতে পারে, তবে ৭০০ জনে সুযোগ পায় প্রায় ২৫ জন।"
+    },
+    todo: {
+      en: ["Work on a research project in a Rockefeller lab."],
+      bn: ["রকফেলারের একটি ল্যাবে গবেষণা প্রকল্পে কাজ করা।"]
+    },
+    who: {
+      en: ["In 2nd or 3rd year of college when you apply.", "Students from other countries can apply."],
+      bn: ["আবেদনের সময় কলেজের দ্বিতীয় বা তৃতীয় বর্ষে থাকতে হবে।", "অন্য দেশের পড়ুয়ারাও আবেদন করতে পারে।"]
+    },
+    apply: {
+      en: ["Check that your 4th-semester exams end before 7 June.", "Ask two teachers for recommendation letters now.", "Write a personal statement of up to two pages.", "Submit by 31 January to be safe. The last date is 1 February in the USA.", "Results are expected by mid-March."],
+      bn: ["দেখে নাও তোমার চতুর্থ সেমেস্টারের পরীক্ষা ৭ জুনের আগে শেষ হবে কি না।", "এখনই দুজন শিক্ষকের কাছে সুপারিশপত্র চাও।", "সর্বোচ্চ দুই পাতার একটি ব্যক্তিগত বিবৃতি লেখো।", "নিরাপদ থাকতে ৩১ জানুয়ারির মধ্যে জমা দাও। আমেরিকায় শেষ তারিখ ১ ফেব্রুয়ারি।", "ফল জানা যাবে মার্চের মাঝামাঝি।"]
+    },
+    unsure: {
+      en: ["We found nothing about flights. Ask if you must pay for them.", "You will need a passport and a US visa. Ask what help they give."],
+      bn: ["বিমান ভাড়া নিয়ে কিছু পাওয়া যায়নি। নিজেকে দিতে হবে কি না, জিজ্ঞেস করো।", "পাসপোর্ট ও আমেরিকার ভিসা লাগবে। কী সাহায্য পাওয়া যায়, জিজ্ঞেস করো।"]
+    },
+    docs: ["marks", "recommendation", "statement", "cv", "passport"],
+    rules: {},
+    link: "https://www.rockefeller.edu/education-and-training/surf/",
+    sources: ["https://www.rockefeller.edu/education-and-training/surf/application-information/"]
+  },
+  {
     id: "tezpur",
     kind: "expected",
     opens: "2027-04-01",
@@ -915,6 +991,7 @@ window.WATCH = [
 
 /* Not possible for this summer, worth planning for in 3rd year. */
 window.NEXT_YEAR = [
+  { name: { en: "HZDR Summer Student Program, Dresden, Germany", bn: "HZDR সামার স্টুডেন্ট প্রোগ্রাম, ড্রেসডেন, জার্মানি" }, why: { en: "Eight weeks of research, biology included. You must have finished three years of university by the end of September. The 2027 form is open from November to 24 January.", bn: "আট সপ্তাহের গবেষণা, জীববিজ্ঞানও আছে। সেপ্টেম্বরের শেষে বিশ্ববিদ্যালয়ের তিন বছর পূর্ণ হতে হয়। ২০২৭-এর ফর্ম খোলা নভেম্বর থেকে ২৪ জানুয়ারি।" } },
   { name: { en: "UTRIP, University of Tokyo, Japan", bn: "UTRIP, টোকিও বিশ্ববিদ্যালয়, জাপান" }, why: { en: "Six weeks of research with free housing and money towards travel. You need one full year of college finished. The 2027 form reportedly closed on 25 December, so look again next December.", bn: "ছয় সপ্তাহের গবেষণা, থাকা বিনামূল্যে, যাতায়াতের জন্যও কিছু টাকা দেওয়া হয়। কলেজের পুরো এক বছর শেষ হতে হয়। জানা গেছে, ২০২৭-এর ফর্ম বন্ধ হয়েছে ২৫ ডিসেম্বর, তাই আগামী ডিসেম্বরে আবার দেখো।" } },
   { name: { en: "Taiwan government internship (IIPP)", bn: "তাইওয়ান সরকারের ইন্টার্নশিপ (IIPP)" }, why: { en: "For 3rd-year students and above. NT$1,000 a day for 60 to 90 days with a professor in Taiwan. For 2027 the last date was given as mid-February.", bn: "তৃতীয় বর্ষ বা তার ওপরের পড়ুয়াদের জন্য। তাইওয়ানের একজন অধ্যাপকের সঙ্গে ৬০ থেকে ৯০ দিন, দিনে NT$১,০০০। ২০২৭-এর শেষ তারিখ বলা হয়েছে ফেব্রুয়ারির মাঝামাঝি।" } },
   { name: { en: "CCMB Summer Training, Hyderabad", bn: "CCMB সামার ট্রেনিং, হায়দ্রাবাদ" }, why: { en: "One of India's top biology labs. B.Tech students must have finished three years. In 2026 the form was open from 10 February to 10 March.", bn: "দেশের সেরা জীববিজ্ঞান গবেষণাগারগুলোর একটি। B.Tech পড়ুয়াদের তিন বছর শেষ হতে হয়। ২০২৬-এ ফর্ম খোলা ছিল ১০ ফেব্রুয়ারি থেকে ১০ মার্চ।" } },
