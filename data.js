@@ -758,9 +758,9 @@ window.LISTINGS = [
     name: { en: "Vienna BioCenter Summer School", bn: "ভিয়েনা বায়োসেন্টার সামার স্কুল" },
     host: { en: "Vienna BioCenter, Austria", bn: "ভিয়েনা বায়োসেন্টার, অস্ট্রিয়া" },
     city: { en: "Vienna, Austria", bn: "ভিয়েনা, অস্ট্রিয়া" },
-    pay: { en: "Paid, with housing and travel", bn: "ভাতা, থাকা ও যাতায়াত খরচ আছে" },
+    pay: { en: "About €820 a month after tax, plus housing, travel and visa costs", bn: "কর বাদে মাসে প্রায় €৮২০, সঙ্গে থাকা, যাতায়াত ও ভিসার খরচ" },
     length: { en: "2 months, July and August", bn: "২ মাস, জুলাই ও আগস্ট" },
-    fee: { en: "None mentioned", bn: "কোনো ফি-র উল্লেখ নেই" },
+    fee: { en: "No application fee", bn: "আবেদনের ফি নেই" },
     summary: {
       en: "A funded summer of life science research in Vienna, open to every nationality. Very competitive, and you need some lab experience already.",
       bn: "ভিয়েনায় খরচসহ এক গ্রীষ্মের জীববিজ্ঞান গবেষণা, সব দেশের পড়ুয়ার জন্য খোলা। প্রতিযোগিতা খুব বেশি, আর আগে থেকে ল্যাবে কাজের অভিজ্ঞতা লাগবে।"
@@ -778,13 +778,13 @@ window.LISTINGS = [
       bn: ["দেখে নাও তোমার চতুর্থ সেমেস্টার ৩০ জুনের আগে শেষ হবে কি না।", "অফিসিয়াল পাতা খুলে Open Program বেছে নাও।", "ভিয়েনার সময় ১১ জানুয়ারি রাত ১১টার মধ্যে জমা দাও। ভারতে তখন ১২ জানুয়ারি ভোর ৩:৩০।", "ফল জানা যাবে ১ মার্চের মধ্যে।"]
     },
     unsure: {
-      en: ["Whether college lab classes count as experience is not clear. Ask them.", "Some websites say about €820 a month. We could not confirm this."],
-      bn: ["কলেজের ল্যাব ক্লাস অভিজ্ঞতা হিসেবে ধরা হবে কি না, স্পষ্ট নয়। ওদের জিজ্ঞেস করো।", "কিছু ওয়েবসাইটে মাসে প্রায় €৮২০ লেখা আছে। আমরা তা নিশ্চিত করতে পারিনি।"]
+      en: ["Whether college lab classes count as experience is not clear. Ask them.", "Travel money is paid back to you. It is usually given at the start of the programme, so you may have to buy the ticket first."],
+      bn: ["কলেজের ল্যাব ক্লাস অভিজ্ঞতা হিসেবে ধরা হবে কি না, স্পষ্ট নয়। ওদের জিজ্ঞেস করো।", "যাতায়াতের টাকা পরে ফেরত দেওয়া হয়, সাধারণত প্রোগ্রামের শুরুতে। তাই টিকিট আগে নিজেকে কাটতে হতে পারে।"]
     },
     docs: ["cv", "marks", "statement", "recommendation", "passport"],
     rules: {},
     link: "https://training.vbc.ac.at/summer-school",
-    sources: ["https://natur.cuni.cz/en/faculty/foreign-affairs/summer-winter-schools/vienna-biocenter-summer-school-2027-open-program"]
+    sources: ["https://training.vbc.ac.at/summer-school/housing/benefits/", "https://natur.cuni.cz/en/faculty/foreign-affairs/summer-winter-schools/vienna-biocenter-summer-school-2027-open-program"]
   },
   {
     id: "spark",
