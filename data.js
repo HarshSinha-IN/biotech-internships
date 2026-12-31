@@ -237,8 +237,8 @@ window.LISTINGS = [
       bn: ["কোন কোন বিশ্ববিদ্যালয়ে আবেদন করবে, ঠিক করো। প্রতিটির ফর্ম আলাদা।", "পাসপোর্ট আছে কি না দেখো, না থাকলে এখনই আবেদন করো।", "সুপারিশপত্রের জন্য শিক্ষকদের আগে থেকেই বলে রাখো।", "৩১ জানুয়ারির মধ্যে জমা দাও। ১ ফেব্রুয়ারির শেষ সময় শহর অনুযায়ী আলাদা।"]
     },
     unsure: {
-      en: ["One website gives 1 March as Beijing's last date. Others say 1 February.", "Whether flights are paid depends on the university."],
-      bn: ["একটি ওয়েবসাইটে বেজিংয়ের শেষ তারিখ ১ মার্চ লেখা। অন্যগুলোতে ১ ফেব্রুয়ারি।", "বিমান ভাড়া দেওয়া হবে কি না, তা বিশ্ববিদ্যালয়ের ওপর নির্ভর করে।"]
+      en: ["For Beijing, Tsinghua University says 1 March but Amgen's site says 1 February. Apply by the earlier date to be safe.", "Whether flights are paid depends on the university."],
+      bn: ["বেজিংয়ের জন্য সিংহুয়া বিশ্ববিদ্যালয় বলছে ১ মার্চ, কিন্তু Amgen-এর সাইটে ১ ফেব্রুয়ারি। নিরাপদ থাকতে আগের তারিখের মধ্যেই আবেদন করো।", "বিমান ভাড়া দেওয়া হবে কি না, তা বিশ্ববিদ্যালয়ের ওপর নির্ভর করে।"]
     },
     docs: ["marks", "recommendation", "statement", "cv", "passport"],
     rules: {},
@@ -878,6 +878,8 @@ window.WATCH = [
 
 /* Not possible for this summer, worth planning for in 3rd year. */
 window.NEXT_YEAR = [
+  { name: { en: "UTRIP, University of Tokyo, Japan", bn: "UTRIP, টোকিও বিশ্ববিদ্যালয়, জাপান" }, why: { en: "Six weeks of research with free housing and money towards travel. You need one full year of college finished. The 2027 form reportedly closed on 25 December, so look again next December.", bn: "ছয় সপ্তাহের গবেষণা, থাকা বিনামূল্যে, যাতায়াতের জন্যও কিছু টাকা দেওয়া হয়। কলেজের পুরো এক বছর শেষ হতে হয়। জানা গেছে, ২০২৭-এর ফর্ম বন্ধ হয়েছে ২৫ ডিসেম্বর, তাই আগামী ডিসেম্বরে আবার দেখো।" } },
+  { name: { en: "Taiwan government internship (IIPP)", bn: "তাইওয়ান সরকারের ইন্টার্নশিপ (IIPP)" }, why: { en: "For 3rd-year students and above. NT$1,000 a day for 60 to 90 days with a professor in Taiwan. For 2027 the last date was given as mid-February.", bn: "তৃতীয় বর্ষ বা তার ওপরের পড়ুয়াদের জন্য। তাইওয়ানের একজন অধ্যাপকের সঙ্গে ৬০ থেকে ৯০ দিন, দিনে NT$১,০০০। ২০২৭-এর শেষ তারিখ বলা হয়েছে ফেব্রুয়ারির মাঝামাঝি।" } },
   { name: { en: "CCMB Summer Training, Hyderabad", bn: "CCMB সামার ট্রেনিং, হায়দ্রাবাদ" }, why: { en: "One of India's top biology labs. B.Tech students must have finished three years. In 2026 the form was open from 10 February to 10 March.", bn: "দেশের সেরা জীববিজ্ঞান গবেষণাগারগুলোর একটি। B.Tech পড়ুয়াদের তিন বছর শেষ হতে হয়। ২০২৬-এ ফর্ম খোলা ছিল ১০ ফেব্রুয়ারি থেকে ১০ মার্চ।" } },
   { name: { en: "NIG-INTERN, Japan", bn: "NIG-INTERN, জাপান" }, why: { en: "Six weeks of genetics research for students one year before their final year. Up to 200,000 yen of the flight is paid. This year's form opened on 1 December.", bn: "শেষ বর্ষের ঠিক আগের বছরের পড়ুয়াদের জন্য ছয় সপ্তাহের জেনেটিক্স গবেষণা। বিমান ভাড়ার ২,০০,০০০ ইয়েন পর্যন্ত দেওয়া হয়। এ বছরের ফর্ম খুলেছিল ১ ডিসেম্বর।" } },
   { name: { en: "Science Academies' Summer Research Fellowship", bn: "সায়েন্স অ্যাকাডেমিজ সামার রিসার্চ ফেলোশিপ" }, why: { en: "Open to 2nd and 3rd-year B.Tech, but the last date for 2027 was 30 November. Apply next November.", bn: "B.Tech দ্বিতীয় ও তৃতীয় বর্ষের জন্য খোলা, কিন্তু ২০২৭-এর শেষ তারিখ ছিল ৩০ নভেম্বর। আগামী নভেম্বরে আবেদন করো।" } },
