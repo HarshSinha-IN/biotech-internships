@@ -487,9 +487,9 @@ window.LISTINGS = [
     name: { en: "Stowers Summer Scholars", bn: "স্টাওয়ার্স সামার স্কলার্স" },
     host: { en: "Stowers Institute for Medical Research, USA", bn: "স্টাওয়ার্স ইনস্টিটিউট ফর মেডিক্যাল রিসার্চ, আমেরিকা" },
     city: { en: "Kansas City, USA", bn: "ক্যানসাস সিটি, আমেরিকা" },
-    pay: { en: "$5,000, with housing and travel help reported", bn: "$৫,০০০, থাকা ও যাতায়াতে সাহায্যের কথাও জানা গেছে" },
+    pay: { en: "$5,000, plus housing and travel between your college and Kansas City", bn: "$৫,০০০, সঙ্গে থাকা এবং কলেজ থেকে ক্যানসাস সিটি যাতায়াত" },
     length: { en: "8 weeks, 7 June to 30 July 2027", bn: "৮ সপ্তাহ, ৭ জুন থেকে ৩০ জুলাই ২০২৭" },
-    fee: { en: "None mentioned", bn: "কোনো ফি-র উল্লেখ নেই" },
+    fee: { en: "No fee to take part", bn: "যোগ দিতে কোনো ফি নেই" },
     summary: {
       en: "Paid biology research at a well-known American institute. Students from other countries can apply after one full year of college. Very competitive.",
       bn: "আমেরিকার এক নামী প্রতিষ্ঠানে ভাতাসহ জীববিজ্ঞান গবেষণা। কলেজের পুরো এক বছর শেষ হলে অন্য দেশের পড়ুয়ারাও আবেদন করতে পারে। প্রতিযোগিতা খুব বেশি।"
@@ -507,8 +507,8 @@ window.LISTINGS = [
       bn: ["দেখে নাও তোমার চতুর্থ সেমেস্টারের পরীক্ষা ৭ জুনের আগে শেষ হবে কি না।", "আজই শিক্ষকদের কাছে সুপারিশপত্র চাও। চিঠিও শেষ তারিখের মধ্যে পৌঁছতে হবে।", "ফর্মের জন্য কয়েক দিন হাতে রাখো। লম্বা লিখিত উত্তর দিতে হয়।", "আমেরিকার পূর্বাঞ্চলের সময় ১৬ জানুয়ারি রাত ১১:৫৯-এর মধ্যে জমা দাও। ভারতে তখন ১৭ জানুয়ারি সকাল ১০:২৯।"]
     },
     unsure: {
-      en: ["The pay, housing and travel details come from other websites, not from the institute.", "It is not clear if flights from India are fully paid. Ask first.", "You will need a passport and a US visa. The institute says it helps chosen students with the visa."],
-      bn: ["ভাতা, থাকা ও যাতায়াতের তথ্য অন্য ওয়েবসাইট থেকে পাওয়া, প্রতিষ্ঠানের নিজের নয়।", "ভারত থেকে বিমান ভাড়া পুরোটা দেয় কি না, স্পষ্ট নয়। আগে জিজ্ঞেস করো।", "পাসপোর্ট ও আমেরিকার ভিসা লাগবে। প্রতিষ্ঠান বলছে, নির্বাচিত পড়ুয়াদের ভিসার কাজে সাহায্য করে।"]
+      en: ["The institute says it pays for travel between your college and Kansas City. Ask if that covers the full flight from India.", "You will need a passport and a US visa. The institute says it helps chosen students with the visa."],
+      bn: ["প্রতিষ্ঠান বলছে, কলেজ থেকে ক্যানসাস সিটি যাতায়াতের খরচ তারা দেয়। ভারত থেকে পুরো বিমান ভাড়া এর মধ্যে পড়ে কি না, জিজ্ঞেস করো।", "পাসপোর্ট ও আমেরিকার ভিসা লাগবে। প্রতিষ্ঠান বলছে, নির্বাচিত পড়ুয়াদের ভিসার কাজে সাহায্য করে।"]
     },
     docs: ["marks", "recommendation", "cv", "passport"],
     rules: {},
@@ -976,6 +976,7 @@ window.PLACES = {
 
 /* May be possible this summer, but there are no fixed or known dates. */
 window.WATCH = [
+  { name: { en: "ICMR-NIRT, Chennai: 15-day internship", bn: "ICMR-NIRT, চেন্নাই: ১৫ দিনের ইন্টার্নশিপ" }, link: "https://www.nirt.res.in/internship", why: { en: "A government tuberculosis research institute. The form opens on 15 January, 15 April, 15 July and 15 October, for about 7 days, so check on the first day. The fee is ₹500 and no pay is mentioned. B.Tech Biotechnology is listed, but ask if 2nd-year students can apply. Your college must be a government or autonomous one, or set up by an Act of Parliament. Places change each time, and some departments have none.", bn: "সরকারি যক্ষ্মা গবেষণা প্রতিষ্ঠান। ফর্ম খোলে ১৫ জানুয়ারি, ১৫ এপ্রিল, ১৫ জুলাই ও ১৫ অক্টোবর, প্রায় ৭ দিনের জন্য, তাই প্রথম দিনেই দেখো। ফি ₹৫০০, ভাতার উল্লেখ নেই। তালিকায় B.Tech বায়োটেকনোলজি আছে, তবে দ্বিতীয় বর্ষ আবেদন করতে পারে কি না জিজ্ঞেস করো। কলেজটি সরকারি, স্বশাসিত বা সংসদের আইনে তৈরি হতে হবে। আসন প্রতিবার বদলায়, কোনো কোনো বিভাগে থাকেই না।" } },
   { name: { en: "Charpak Summer Training Scholarship, France", bn: "শারপাক সামার ট্রেনিং স্কলারশিপ, ফ্রান্স" }, link: "https://www.inde.campusfrance.org/france-excellence-charpak-summer-training-scholarship", why: { en: "For Indian bachelor's and master's students up to age 30. €700 a month for up to 2 months, and no student visa fee. Flights and housing are not reported as covered. Find a French lab that will invite you first, so start emailing now. The 2027 last date is not posted, and it may come early in the year.", bn: "৩০ বছর পর্যন্ত বয়সী ভারতীয় স্নাতক ও স্নাতকোত্তর পড়ুয়াদের জন্য। সর্বোচ্চ ২ মাস, মাসে €৭০০, স্টুডেন্ট ভিসার ফি লাগে না। যতদূর জানা গেছে, বিমান ভাড়া ও থাকার খরচ দেওয়া হয় না। আগে ফ্রান্সের কোনো ল্যাবের আমন্ত্রণ লাগবে, তাই এখনই ইমেল শুরু করো। ২০২৭-এর শেষ তারিখ জানানো হয়নি, বছরের শুরুতেই হতে পারে।" } },
   { name: { en: "IIT Indore summer internship, Madhya Pradesh", bn: "IIT ইন্দোর সামার ইন্টার্নশিপ, মধ্যপ্রদেশ" }, link: "https://www.iiti.ac.in", why: { en: "For bachelor's students of any recognised college. We found no year-of-study limit, but a first-division CGPA was reportedly needed. No pay: in 2026 it reportedly cost ₹3,000 a month, plus hostel and food. A professor must agree in writing before you apply. The 2026 form closed on 20 April.", bn: "স্বীকৃত যেকোনো কলেজের স্নাতক পড়ুয়াদের জন্য। কোন বর্ষ লাগবে, এমন শর্ত চোখে পড়েনি, তবে জানা গেছে প্রথম বিভাগের CGPA লাগে। ভাতা নেই: জানা গেছে, ২০২৬-এ মাসে ₹৩,০০০ ফি ছিল, সঙ্গে থাকা-খাওয়ার খরচ। আবেদনের আগে একজন অধ্যাপকের লিখিত সম্মতি লাগে। ২০২৬-এর ফর্ম বন্ধ হয়েছিল ২০ এপ্রিল।" } },
   { name: { en: "IISER Mohali Summer Research Program", bn: "IISER মোহালি সামার রিসার্চ প্রোগ্রাম" }, link: "https://www.iisermohali.ac.in/admission-news/summer-research-program", why: { en: "Mid-May to mid-July at a top science institute. In 2026 it took 2nd and 3rd-year B.Sc. students \"or equivalent\", so ask if B.Tech counts. The institute gives no pay. The form reportedly closed on 25 April.", bn: "একটি সেরা বিজ্ঞান প্রতিষ্ঠানে মে-র মাঝামাঝি থেকে জুলাইয়ের মাঝামাঝি। ২০২৬-এ দ্বিতীয় ও তৃতীয় বর্ষের B.Sc. \"বা সমতুল্য\" পড়ুয়া নিয়েছিল, তাই B.Tech চলবে কি না জিজ্ঞেস করো। প্রতিষ্ঠান ভাতা দেয় না। জানা গেছে, ফর্ম বন্ধ হয়েছিল ২৫ এপ্রিল।" } },
