@@ -224,8 +224,8 @@ window.LISTINGS = [
       bn: "এশিয়ার সেরা কোনো বিশ্ববিদ্যালয়ে খরচসহ এক গ্রীষ্মের বায়োটেকনোলজি গবেষণা। প্রতিযোগিতা খুব বেশি, তবে দ্বিতীয় বর্ষের পড়ুয়ারাও চেষ্টা করতে পারে।"
     },
     todo: {
-      en: ["Do a research project in a university lab.", "Meet students from across Asia at a symposium in Japan in early August. Travel and stay are paid for.", "The National University of Singapore, for example, gives SGD 6,000 and housing."],
-      bn: ["বিশ্ববিদ্যালয়ের ল্যাবে একটি গবেষণা প্রকল্প করা।", "আগস্টের শুরুতে জাপানের সিম্পোজিয়ামে এশিয়ার নানা দেশের পড়ুয়াদের সঙ্গে দেখা করা। যাতায়াত ও থাকার খরচ দেওয়া হয়।", "যেমন, ন্যাশনাল ইউনিভার্সিটি অফ সিঙ্গাপুর ৬,০০০ সিঙ্গাপুর ডলার ও থাকার জায়গা দেয়।"]
+      en: ["Do a research project in a university lab.", "Meet students from across Asia at a symposium in Japan in early August. Travel and stay are paid for.", "The National University of Singapore, for example, runs from 31 May to 5 August. It gives SGD 6,000, housing, up to SGD 1,500 for flights, and pays the visa fees."],
+      bn: ["বিশ্ববিদ্যালয়ের ল্যাবে একটি গবেষণা প্রকল্প করা।", "আগস্টের শুরুতে জাপানের সিম্পোজিয়ামে এশিয়ার নানা দেশের পড়ুয়াদের সঙ্গে দেখা করা। যাতায়াত ও থাকার খরচ দেওয়া হয়।", "যেমন, ন্যাশনাল ইউনিভার্সিটি অফ সিঙ্গাপুরে চলে ৩১ মে থেকে ৫ আগস্ট। তারা ৬,০০০ সিঙ্গাপুর ডলার, থাকার জায়গা, বিমান ভাড়ার জন্য সর্বোচ্চ ১,৫০০ সিঙ্গাপুর ডলার ও ভিসার ফি দেয়।"]
     },
     who: {
       en: ["Bachelor's students at a university in Asia. Any nationality.", "You must have finished at least your first year.", "You must go back to your course for at least one semester afterwards.", "Hyderabad (IIIT) reportedly wants two full years finished by 6 June 2027."],
@@ -236,13 +236,13 @@ window.LISTINGS = [
       bn: ["কোন কোন বিশ্ববিদ্যালয়ে আবেদন করবে, ঠিক করো। প্রতিটির ফর্ম আলাদা।", "পাসপোর্ট আছে কি না দেখো, না থাকলে এখনই আবেদন করো।", "সুপারিশপত্রের জন্য শিক্ষকদের আগে থেকেই বলে রাখো।", "৩১ জানুয়ারির মধ্যে জমা দাও। ১ ফেব্রুয়ারির শেষ সময় শহর অনুযায়ী আলাদা।"]
     },
     unsure: {
-      en: ["For Beijing, Tsinghua University says 1 March but Amgen's site says 1 February. Apply by the earlier date to be safe.", "Whether flights are paid depends on the university."],
-      bn: ["বেজিংয়ের জন্য সিংহুয়া বিশ্ববিদ্যালয় বলছে ১ মার্চ, কিন্তু Amgen-এর সাইটে ১ ফেব্রুয়ারি। নিরাপদ থাকতে আগের তারিখের মধ্যেই আবেদন করো।", "বিমান ভাড়া দেওয়া হবে কি না, তা বিশ্ববিদ্যালয়ের ওপর নির্ভর করে।"]
+      en: ["For Beijing, Tsinghua University says 1 March but Amgen's site says 1 February. Apply by the earlier date to be safe.", "Singapore helps with flights. For the other universities, check each one's page.", "Singapore starts on 31 May, so check that your exams end before then. You must also buy your own health and travel insurance."],
+      bn: ["বেজিংয়ের জন্য সিংহুয়া বিশ্ববিদ্যালয় বলছে ১ মার্চ, কিন্তু Amgen-এর সাইটে ১ ফেব্রুয়ারি। নিরাপদ থাকতে আগের তারিখের মধ্যেই আবেদন করো।", "সিঙ্গাপুর বিমান ভাড়ায় সাহায্য করে। অন্য বিশ্ববিদ্যালয়ের জন্য তাদের নিজের পাতা দেখো।", "সিঙ্গাপুরে শুরু ৩১ মে, তাই পরীক্ষা তার আগে শেষ হবে কি না দেখো। স্বাস্থ্য ও ভ্রমণ বিমাও নিজেকে কিনতে হবে।"]
     },
     docs: ["marks", "recommendation", "statement", "cv", "passport"],
     rules: {},
     link: "https://amgenscholars.com",
-    sources: ["https://www.biotecnika.org/2026/11/amgen-scholars-asia-program-2027-nus-2/", "https://psigenei.com/blog/amgen-scholars-program-india"]
+    sources: ["https://www.dbs.nus.edu.sg/outreach/amgen-scholars-program/", "https://www.biotecnika.org/2026/11/amgen-scholars-asia-program-2027-nus-2/", "https://psigenei.com/blog/amgen-scholars-program-india"]
   },
   {
     id: "ngsf",
