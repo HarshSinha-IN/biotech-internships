@@ -553,6 +553,45 @@ window.LISTINGS = [
     sources: ["https://www.rockefeller.edu/education-and-training/surf/application-information/"]
   },
   {
+    id: "sainsbury",
+    kind: "dated",
+    opens: "2027-01-15",
+    closes: "2027-03-31",
+    fit: "tough",
+    paid: true, abroad: true, remote: false,
+    places: ["abroad"],
+    name: { en: "Sainsbury Laboratory summer research", bn: "সেইন্সবেরি ল্যাবরেটরি সামার রিসার্চ" },
+    host: { en: "Sainsbury Laboratory, University of Cambridge, UK", bn: "সেইন্সবেরি ল্যাবরেটরি, কেমব্রিজ বিশ্ববিদ্যালয়, ব্রিটেন" },
+    city: { en: "Cambridge, UK", bn: "কেমব্রিজ, ব্রিটেন" },
+    pay: { en: "Living-cost support, amount not given", bn: "থাকা-খাওয়ার খরচে সাহায্য, পরিমাণ জানানো হয়নি" },
+    length: { en: "Not given", bn: "জানানো হয়নি" },
+    fee: { en: "None mentioned", bn: "কোনো ফি-র উল্লেখ নেই" },
+    summary: {
+      en: "A summer plant biology project at Cambridge. The lab welcomes students from other universities, but ask about visas and flights before you apply.",
+      bn: "কেমব্রিজে গ্রীষ্মে উদ্ভিদ জীববিজ্ঞানের প্রকল্প। ল্যাবটি অন্য বিশ্ববিদ্যালয়ের পড়ুয়াদেরও নেয়, তবে আবেদনের আগে ভিসা ও বিমান ভাড়ার কথা জিজ্ঞেস করো।"
+    },
+    todo: {
+      en: ["Work on a research project in the lab. You have to be there in person."],
+      bn: ["ল্যাবে একটি গবেষণা প্রকল্পে কাজ করা। সশরীরে থাকতে হবে।"]
+    },
+    who: {
+      en: ["Studying for your first bachelor's degree in a related science subject.", "Not in your final year.", "A strong record of good marks."],
+      bn: ["সংশ্লিষ্ট বিজ্ঞান বিষয়ে প্রথম স্নাতক ডিগ্রির পড়ুয়া।", "শেষ বর্ষের পড়ুয়া হলে চলবে না।", "বরাবর ভালো নম্বর।"]
+    },
+    apply: {
+      en: ["Email the lab and ask if students from India can get the support and a visa.", "Write a 500-word cover letter about why you want to do plant research.", "Apply online between 15 January and 31 March. Results come by 30 April."],
+      bn: ["ল্যাবকে ইমেল করে জেনে নাও, ভারতের পড়ুয়ারা আর্থিক সাহায্য ও ভিসা পাবে কি না।", "কেন উদ্ভিদ নিয়ে গবেষণা করতে চাও, তা নিয়ে ৫০০ শব্দের কভার লেটার লেখো।", "১৫ জানুয়ারি থেকে ৩১ মার্চের মধ্যে অনলাইনে আবেদন করো। ফল জানা যাবে ৩০ এপ্রিলের মধ্যে।"]
+    },
+    unsure: {
+      en: ["The page does not say how much money you get or how many weeks it lasts.", "It does not clearly say if students from outside the UK can apply.", "We found nothing about flights or visa help."],
+      bn: ["কত টাকা পাওয়া যায় আর কত সপ্তাহ চলে, পাতায় লেখা নেই।", "ব্রিটেনের বাইরের পড়ুয়ারা আবেদন করতে পারে কি না, স্পষ্ট লেখা নেই।", "বিমান ভাড়া বা ভিসার সাহায্য নিয়ে কিছু পাওয়া যায়নি।"]
+    },
+    docs: ["letter", "marks", "cv", "passport"],
+    rules: {},
+    link: "https://www.slcu.cam.ac.uk/careers/undergraduates/summer-research-projects",
+    sources: ["https://www.slcu.cam.ac.uk/careers/undergraduates/undergraduate-summer-research-placements"]
+  },
+  {
     id: "tezpur",
     kind: "expected",
     opens: "2027-04-01",
@@ -975,6 +1014,7 @@ window.PLACES = {
 
 /* May be possible this summer, but there are no fixed or known dates. */
 window.WATCH = [
+  { name: { en: "IIT Goa summer internship", bn: "IIT গোয়া সামার ইন্টার্নশিপ" }, link: "https://iitgoa.ac.in/summer-internships-2026-iit-goa/", why: { en: "For students of other colleges. In 2026 the form closed on 13 April, and the work ran from 16 May to 10 July. 23 places paid ₹5,000 a month. One of those projects was for B.Tech Biotechnology or Biology students with CGPA 7. The 2027 dates and projects are not out yet, so check in March.", bn: "অন্য কলেজের পড়ুয়াদের জন্য। ২০২৬-এ ফর্ম বন্ধ হয়েছিল ১৩ এপ্রিল, কাজ চলেছিল ১৬ মে থেকে ১০ জুলাই। ২৩টি আসনে মাসে ₹৫,০০০ ভাতা ছিল। তার একটি প্রকল্প ছিল CGPA ৭ পাওয়া B.Tech বায়োটেকনোলজি বা বায়োলজির পড়ুয়াদের জন্য। ২০২৭-এর তারিখ ও প্রকল্প এখনও জানানো হয়নি, তাই মার্চে দেখো।" } },
   { name: { en: "ICMR-NIRT, Chennai: 15-day internship", bn: "ICMR-NIRT, চেন্নাই: ১৫ দিনের ইন্টার্নশিপ" }, link: "https://www.nirt.res.in/internship", why: { en: "A government tuberculosis research institute. The form opens on 15 January, 15 April, 15 July and 15 October, for about 7 days, so check on the first day. The fee is ₹500 and no pay is mentioned. B.Tech Biotechnology is listed, but ask if 2nd-year students can apply. Your college must be a government or autonomous one, or set up by an Act of Parliament. Places change each time, and some departments have none.", bn: "সরকারি যক্ষ্মা গবেষণা প্রতিষ্ঠান। ফর্ম খোলে ১৫ জানুয়ারি, ১৫ এপ্রিল, ১৫ জুলাই ও ১৫ অক্টোবর, প্রায় ৭ দিনের জন্য, তাই প্রথম দিনেই দেখো। ফি ₹৫০০, ভাতার উল্লেখ নেই। তালিকায় B.Tech বায়োটেকনোলজি আছে, তবে দ্বিতীয় বর্ষ আবেদন করতে পারে কি না জিজ্ঞেস করো। কলেজটি সরকারি, স্বশাসিত বা সংসদের আইনে তৈরি হতে হবে। আসন প্রতিবার বদলায়, কোনো কোনো বিভাগে থাকেই না।" } },
   { name: { en: "Charpak Summer Training Scholarship, France", bn: "শারপাক সামার ট্রেনিং স্কলারশিপ, ফ্রান্স" }, link: "https://www.inde.campusfrance.org/france-excellence-charpak-summer-training-scholarship", why: { en: "For Indian bachelor's and master's students up to age 30. €700 a month for up to 2 months, and no student visa fee. Flights and housing are not reported as covered. Find a French lab that will invite you first, so start emailing now. The 2027 last date is not posted, and it may come early in the year.", bn: "৩০ বছর পর্যন্ত বয়সী ভারতীয় স্নাতক ও স্নাতকোত্তর পড়ুয়াদের জন্য। সর্বোচ্চ ২ মাস, মাসে €৭০০, স্টুডেন্ট ভিসার ফি লাগে না। যতদূর জানা গেছে, বিমান ভাড়া ও থাকার খরচ দেওয়া হয় না। আগে ফ্রান্সের কোনো ল্যাবের আমন্ত্রণ লাগবে, তাই এখনই ইমেল শুরু করো। ২০২৭-এর শেষ তারিখ জানানো হয়নি, বছরের শুরুতেই হতে পারে।" } },
   { name: { en: "IIT Indore summer internship, Madhya Pradesh", bn: "IIT ইন্দোর সামার ইন্টার্নশিপ, মধ্যপ্রদেশ" }, link: "https://www.iiti.ac.in", why: { en: "For bachelor's students of any recognised college. We found no year-of-study limit, but a first-division CGPA was reportedly needed. No pay: in 2026 it reportedly cost ₹3,000 a month, plus hostel and food. A professor must agree in writing before you apply. The 2026 form closed on 20 April.", bn: "স্বীকৃত যেকোনো কলেজের স্নাতক পড়ুয়াদের জন্য। কোন বর্ষ লাগবে, এমন শর্ত চোখে পড়েনি, তবে জানা গেছে প্রথম বিভাগের CGPA লাগে। ভাতা নেই: জানা গেছে, ২০২৬-এ মাসে ₹৩,০০০ ফি ছিল, সঙ্গে থাকা-খাওয়ার খরচ। আবেদনের আগে একজন অধ্যাপকের লিখিত সম্মতি লাগে। ২০২৬-এর ফর্ম বন্ধ হয়েছিল ২০ এপ্রিল।" } },
