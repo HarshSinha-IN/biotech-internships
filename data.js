@@ -324,9 +324,8 @@ window.LISTINGS = [
   },
   {
     id: "weizmann",
-    kind: "expected",
-    opens: "2026-12-30",
-    closes: "2027-01-15",
+    kind: "dated",
+    closes: "2027-01-20",
     fit: "tough",
     paid: true, abroad: true, remote: false,
     places: ["abroad"],
@@ -334,7 +333,7 @@ window.LISTINGS = [
     host: { en: "Weizmann Institute of Science, Israel", bn: "ভাইজমান ইনস্টিটিউট অফ সায়েন্স, ইজরায়েল" },
     city: { en: "Rehovot, Israel", bn: "রেহোভোট, ইজরায়েল" },
     pay: { en: "US$1,100 in total (2026)", bn: "মোট ১,১০০ মার্কিন ডলার (২০২৬)" },
-    length: { en: "About 8 weeks, June to August", bn: "প্রায় ৮ সপ্তাহ, জুন থেকে আগস্ট" },
+    length: { en: "8 weeks, 15 June to 10 August 2027", bn: "৮ সপ্তাহ, ১৫ জুন থেকে ১০ আগস্ট ২০২৭" },
     fee: { en: "Not known", bn: "জানা নেই" },
     summary: {
       en: "Summer research at a well-known science institute in Israel. You can apply after finishing your first year, but you need very high marks.",
@@ -349,17 +348,17 @@ window.LISTINGS = [
       bn: ["বিজ্ঞান, গণিত বা কম্পিউটার সায়েন্সের পড়ুয়া, যাদের প্রথম বর্ষ শেষ হয়েছে।", "৪-এর মধ্যে ৩.৬ GPA, বা তার সমান নম্বর।"]
     },
     apply: {
-      en: ["Open the official page and check that the 2027 form is open, and its last date.", "Ask a teacher for a recommendation now. You need at least one.", "Read the Indian government's travel advice for Israel and talk to your family first."],
-      bn: ["অফিসিয়াল পাতা খুলে দেখে নাও, ২০২৭-এর ফর্ম খুলেছে কি না আর শেষ তারিখ কবে।", "এখনই একজন শিক্ষককে সুপারিশের কথা বলো। অন্তত একটি লাগবে।", "ইজরায়েল যাওয়া নিয়ে ভারত সরকারের পরামর্শ পড়ো, আগে বাড়িতে কথা বলো।"]
+      en: ["Fill in the form on the official page. Submit by 18 January to be safe.", "Ask a teacher for a recommendation now. You need at least one.", "Read the Indian government's travel advice for Israel and talk to your family first."],
+      bn: ["অফিসিয়াল পাতার ফর্ম পূরণ করো। নিরাপদ থাকতে ১৮ জানুয়ারির মধ্যে জমা দাও।", "এখনই একজন শিক্ষককে সুপারিশের কথা বলো। অন্তত একটি লাগবে।", "ইজরায়েল যাওয়া নিয়ে ভারত সরকারের পরামর্শ পড়ো, আগে বাড়িতে কথা বলো।"]
     },
     unsure: {
-      en: ["The last date is not confirmed. One website says 15 January and others say 20 January, so aim for the earlier one.", "The pay and rules here are from the 2026 programme.", "Some websites say housing is free and up to US$400 of the flight is paid. Check this on the official page."],
-      bn: ["শেষ তারিখ নিশ্চিত নয়। একটি ওয়েবসাইটে ১৫ জানুয়ারি, অন্যগুলোতে ২০ জানুয়ারি, তাই আগেরটি ধরে এগোও।", "এখানকার ভাতা ও নিয়ম ২০২৬-এর প্রোগ্রামের।", "কিছু ওয়েবসাইট বলছে থাকা বিনামূল্যে আর বিমান ভাড়ার ৪০০ ডলার পর্যন্ত দেওয়া হয়। অফিসিয়াল পাতায় মিলিয়ে নাও।"]
+      en: ["Two Weizmann websites give 20 January as the last date, but one other website says 15 January. Check the date on the form.", "Some websites give slightly different programme dates, 16 June to 12 August.", "The pay and rules here are from the 2026 programme.", "Some websites say housing is free and up to US$400 of the flight is paid. Check this on the official page."],
+      bn: ["ভাইজমানের দুটি ওয়েবসাইটে শেষ তারিখ ২০ জানুয়ারি, তবে অন্য একটি ওয়েবসাইটে ১৫ জানুয়ারি। ফর্মে তারিখটা মিলিয়ে নাও।", "কিছু ওয়েবসাইটে প্রোগ্রামের তারিখ একটু আলাদা, ১৬ জুন থেকে ১২ আগস্ট।", "এখানকার ভাতা ও নিয়ম ২০২৬-এর প্রোগ্রামের।", "কিছু ওয়েবসাইট বলছে থাকা বিনামূল্যে আর বিমান ভাড়ার ৪০০ ডলার পর্যন্ত দেওয়া হয়। অফিসিয়াল পাতায় মিলিয়ে নাও।"]
     },
     docs: ["cv", "marks", "statement", "recommendation", "passport"],
     rules: {},
     link: "https://info.weizmann.ac.il/en/kupcinet-getz-international/",
-    sources: ["https://simplytk.com/research-internships"]
+    sources: ["https://info.weizmann.ac.il/en/research-opportunities", "https://www.weizmann.org.uk/education/summer-science-schools/kupcinet-getz-international-summer-science-school", "https://simplytk.com/research-internships"]
   },
   {
     id: "nitrourkela",
@@ -992,6 +991,7 @@ window.WATCH = [
 
 /* Not possible for this summer, worth planning for in 3rd year. */
 window.NEXT_YEAR = [
+  { name: { en: "PSI Summer Student Programme, Switzerland", bn: "PSI সামার স্টুডেন্ট প্রোগ্রাম, সুইজারল্যান্ড" }, why: { en: "8 to 12 weeks at a large Swiss research centre, with life science projects and money for living costs. You need three years of university. The 2027 form closes on 31 January. Ask if students from India can apply.", bn: "সুইজারল্যান্ডের একটি বড় গবেষণাকেন্দ্রে ৮ থেকে ১২ সপ্তাহ, জীববিজ্ঞানের প্রকল্পও আছে, থাকার খরচে সাহায্য মেলে। বিশ্ববিদ্যালয়ের তিন বছর পূর্ণ হতে হয়। ২০২৭-এর ফর্ম বন্ধ হবে ৩১ জানুয়ারি। ভারত থেকে আবেদন করা যায় কি না জিজ্ঞেস করো।" } },
   { name: { en: "HZDR Summer Student Program, Dresden, Germany", bn: "HZDR সামার স্টুডেন্ট প্রোগ্রাম, ড্রেসডেন, জার্মানি" }, why: { en: "Eight weeks of research, biology included. You must have finished three years of university by the end of September. The 2027 form is open from November to 24 January.", bn: "আট সপ্তাহের গবেষণা, জীববিজ্ঞানও আছে। সেপ্টেম্বরের শেষে বিশ্ববিদ্যালয়ের তিন বছর পূর্ণ হতে হয়। ২০২৭-এর ফর্ম খোলা নভেম্বর থেকে ২৪ জানুয়ারি।" } },
   { name: { en: "UTRIP, University of Tokyo, Japan", bn: "UTRIP, টোকিও বিশ্ববিদ্যালয়, জাপান" }, why: { en: "Six weeks of research with free housing and money towards travel. You need one full year of college finished. The 2027 form reportedly closed on 25 December, so look again next December.", bn: "ছয় সপ্তাহের গবেষণা, থাকা বিনামূল্যে, যাতায়াতের জন্যও কিছু টাকা দেওয়া হয়। কলেজের পুরো এক বছর শেষ হতে হয়। জানা গেছে, ২০২৭-এর ফর্ম বন্ধ হয়েছে ২৫ ডিসেম্বর, তাই আগামী ডিসেম্বরে আবার দেখো।" } },
   { name: { en: "Taiwan government internship (IIPP)", bn: "তাইওয়ান সরকারের ইন্টার্নশিপ (IIPP)" }, why: { en: "For 3rd-year students and above. NT$1,000 a day for 60 to 90 days with a professor in Taiwan. For 2027 the last date was given as mid-February.", bn: "তৃতীয় বর্ষ বা তার ওপরের পড়ুয়াদের জন্য। তাইওয়ানের একজন অধ্যাপকের সঙ্গে ৬০ থেকে ৯০ দিন, দিনে NT$১,০০০। ২০২৭-এর শেষ তারিখ বলা হয়েছে ফেব্রুয়ারির মাঝামাঝি।" } },
