@@ -592,6 +592,44 @@ window.LISTINGS = [
     sources: ["https://www.slcu.cam.ac.uk/careers/undergraduates/undergraduate-summer-research-placements"]
   },
   {
+    id: "dresden",
+    kind: "dated",
+    closes: "2027-01-12",
+    fit: "tough",
+    paid: true, abroad: true, remote: false,
+    places: ["abroad"],
+    name: { en: "Max Planck Dresden research internship", bn: "ম্যাক্স প্ল্যাঙ্ক ড্রেসডেন রিসার্চ ইন্টার্নশিপ" },
+    host: { en: "Max Planck research school (IMPRS) and partners, Dresden, Germany", bn: "ম্যাক্স প্ল্যাঙ্ক রিসার্চ স্কুল (IMPRS) ও সহযোগীরা, ড্রেসডেন, জার্মানি" },
+    city: { en: "Dresden, Germany", bn: "ড্রেসডেন, জার্মানি" },
+    pay: { en: "About €1,000 a month", bn: "মাসে প্রায় €১,০০০" },
+    length: { en: "About 3 months, in summer 2027", bn: "প্রায় ৩ মাস, ২০২৭-এর গ্রীষ্মে" },
+    fee: { en: "None mentioned", bn: "কোনো ফি-র উল্লেখ নেই" },
+    summary: {
+      en: "Paid lab research in Germany for strong students from any university outside Dresden. You can apply if your 4th semester ends before it starts. Very competitive.",
+      bn: "ড্রেসডেনের বাইরের যেকোনো বিশ্ববিদ্যালয়ের ভালো পড়ুয়াদের জন্য জার্মানিতে ভাতাসহ ল্যাবের গবেষণা। শুরুর আগে চতুর্থ সেমেস্টার শেষ হলে আবেদন করা যায়। প্রতিযোগিতা খুব বেশি।"
+    },
+    todo: {
+      en: ["Work on a research project with a group in Dresden.", "Agree the exact dates with your group. They can be flexible."],
+      bn: ["ড্রেসডেনের একটি গবেষকদলের সঙ্গে প্রকল্পে কাজ করা।", "দলের সঙ্গে কথা বলে সঠিক তারিখ ঠিক করা। তারিখ কিছুটা বদলানো যায়।"]
+    },
+    who: {
+      en: ["Bachelor's students must finish at least four semesters before the internship starts.", "You must stay enrolled at your college for the whole internship.", "Very good marks and strong English."],
+      bn: ["স্নাতক পড়ুয়াদের ইন্টার্নশিপ শুরুর আগে অন্তত চারটি সেমেস্টার শেষ করতে হবে।", "পুরো সময় নিজের কলেজে ভর্তি থাকতে হবে।", "খুব ভালো নম্বর ও ভালো ইংরেজি।"]
+    },
+    apply: {
+      en: ["Open the online form now and read the project list.", "Write about your studies, your interests and what you want to learn.", "Put the projects you like in order.", "Submit by 11 January to be safe. The form closes on 12 January at 3 pm in Germany, which is 7:30 pm in India.", "If chosen, you get a video interview between 22 February and 5 March."],
+      bn: ["এখনই অনলাইন ফর্ম খুলে প্রকল্পের তালিকা পড়ো।", "তোমার পড়াশোনা, আগ্রহ আর কী শিখতে চাও, তা লেখো।", "পছন্দের প্রকল্পগুলো পরপর সাজাও।", "নিরাপদ থাকতে ১১ জানুয়ারির মধ্যে জমা দাও। ফর্ম বন্ধ হবে ১২ জানুয়ারি জার্মানির বেলা ৩টেয়, ভারতে তখন সন্ধ্যা ৭:৩০।", "বাছাই হলে ২২ ফেব্রুয়ারি থেকে ৫ মার্চের মধ্যে ভিডিও ইন্টারভিউ হবে।"]
+    },
+    unsure: {
+      en: ["Three months may be longer than your summer break. Ask if a shorter stay is possible.", "They say they help with travel, visa and housing, but not how much they pay. Ask first.", "We could not confirm if recommendation letters are needed. Check the form early."],
+      bn: ["তিন মাস তোমার গ্রীষ্মের ছুটির চেয়ে বেশি হতে পারে। কম দিন থাকা যায় কি না জিজ্ঞেস করো।", "তারা যাতায়াত, ভিসা ও থাকার ব্যাপারে সাহায্য করে বলছে, তবে কত টাকা দেয় তা লেখা নেই। আগে জিজ্ঞেস করো।", "সুপারিশপত্র লাগবে কি না, নিশ্চিত হওয়া যায়নি। আগেভাগে ফর্মটা দেখে নাও।"]
+    },
+    docs: ["cv", "marks", "statement", "passport"],
+    rules: {},
+    link: "https://imprs.mpi-cbg.de/3768/Internships",
+    sources: ["https://dipp.cmcb.tu-dresden.de/ausschreibung?0=&amp=&call=internships-2027", "https://www.biotecnika.com/imprs-dresden-internship-2027/"]
+  },
+  {
     id: "tezpur",
     kind: "expected",
     opens: "2027-04-01",
