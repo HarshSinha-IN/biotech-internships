@@ -8,7 +8,7 @@
    places: cities from PLACES below, "abroad", or "any" for anywhere in India. Used by the "Where" filter.
    rules: used by the "Can I apply?" check. Only put rules a source actually states. */
 
-window.CHECKED_ON = "2026-12-31";
+window.CHECKED_ON = "2027-01-01";
 
 window.LISTINGS = [
   {
@@ -159,8 +159,8 @@ window.LISTINGS = [
       bn: ["hrg.iicb@csir.res.in-এ ইমেল করে জেনে নাও, B.Tech চলবে কি না আর পরের ফর্ম কবে খুলবে। ইমেল কিটে খসড়া আছে।", "ইন্টার্নশিপ যে বাধ্যতামূলক, তা জানিয়ে বিভাগ থেকে একটি চিঠি নাও।", "১ জানুয়ারি থেকে IICB-র খবরের পাতা দেখতে থাকো।", "ফর্ম খুললে মার্কশিট আর IICB-র নিজস্ব ছকে লেখা কলেজের সুপারিশপত্র দিয়ে অনলাইনে আবেদন করো।"]
     },
     unsure: {
-      en: ["Other websites say a form is open from 1 to 31 January for May to December. On 30 December, IICB's own website did not show this.", "The only 2027 notice on IICB's website was for January to May, and it closed on 18 December.", "Another IICB page describes a summer internship for final-year B.Sc and M.Sc students, with forms in February and March."],
-      bn: ["অন্য ওয়েবসাইট বলছে, মে থেকে ডিসেম্বরের জন্য ফর্ম ১ থেকে ৩১ জানুয়ারি খোলা থাকবে। ৩০ ডিসেম্বর IICB-র নিজের ওয়েবসাইটে এমন কিছু ছিল না।", "IICB-র ওয়েবসাইটে ২০২৭-এর একমাত্র বিজ্ঞপ্তিটি ছিল জানুয়ারি থেকে মে-র জন্য, আর সেটি ১৮ ডিসেম্বর বন্ধ হয়ে গেছে।", "IICB-র আরেকটি পাতায় শেষ বর্ষের B.Sc ও M.Sc পড়ুয়াদের জন্য গ্রীষ্মকালীন ইন্টার্নশিপের কথা আছে, ফর্ম ফেব্রুয়ারি ও মার্চে।"]
+      en: ["Other websites say a form is open from 1 to 31 January for May to December. On 1 January, IICB's own website did not show this.", "The only 2027 notice on IICB's website was for January to May, and it closed on 18 December.", "IICB also has a separate paid summer internship: ₹5,000 a month for 6 to 8 weeks between May and July, with forms in February and March. It asks for 60%. Its page names only final-year B.Sc. and M.Sc. students, so ask if 2nd-year B.Tech students can apply."],
+      bn: ["অন্য ওয়েবসাইট বলছে, মে থেকে ডিসেম্বরের জন্য ফর্ম ১ থেকে ৩১ জানুয়ারি খোলা থাকবে। ১ জানুয়ারি IICB-র নিজের ওয়েবসাইটে এমন কিছু ছিল না।", "IICB-র ওয়েবসাইটে ২০২৭-এর একমাত্র বিজ্ঞপ্তিটি ছিল জানুয়ারি থেকে মে-র জন্য, আর সেটি ১৮ ডিসেম্বর বন্ধ হয়ে গেছে।", "IICB-র আলাদা একটি ভাতাসহ গ্রীষ্মকালীন ইন্টার্নশিপও আছে: মে থেকে জুলাইয়ের মধ্যে ৬ থেকে ৮ সপ্তাহ, মাসে ₹৫,০০০, ফর্ম ফেব্রুয়ারি ও মার্চে। ৬০% নম্বর লাগে। পাতায় শুধু শেষ বর্ষের B.Sc. ও M.Sc. পড়ুয়াদের কথা লেখা, তাই দ্বিতীয় বর্ষের B.Tech আবেদন করতে পারে কি না জিজ্ঞেস করো।"]
     },
     docs: ["marks", "recommendation", "compulsory", "statement", "photo"],
     rules: { x: 65, xii: 65, sem: 65, compulsory: true },
