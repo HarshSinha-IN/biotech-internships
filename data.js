@@ -668,6 +668,45 @@ window.LISTINGS = [
     sources: ["https://molbioschool.org/en/alumni/scholarship/"]
   },
   {
+    id: "aalto",
+    kind: "dated",
+    opens: "2027-01-07",
+    closes: "2027-01-31",
+    fit: "tough",
+    paid: true, abroad: true, remote: false,
+    places: ["abroad"],
+    name: { en: "Aalto University summer research, Finland", bn: "আলটো ইউনিভার্সিটি সামার রিসার্চ, ফিনল্যান্ড" },
+    host: { en: "Aalto University Science Institute (AScI), Finland", bn: "আলটো ইউনিভার্সিটি সায়েন্স ইনস্টিটিউট (AScI), ফিনল্যান্ড" },
+    city: { en: "Espoo and Helsinki, Finland", bn: "এসপো ও হেলসিঙ্কি, ফিনল্যান্ড" },
+    pay: { en: "Salary from €2,000 a month, plus €800 for travel", bn: "মাসে €২,০০০ থেকে বেতন, সঙ্গে যাতায়াতের জন্য €৮০০" },
+    length: { en: "About 12 weeks, June to August", bn: "প্রায় ১২ সপ্তাহ, জুন থেকে আগস্ট" },
+    fee: { en: "None mentioned", bn: "কোনো ফি-র উল্লেখ নেই" },
+    summary: {
+      en: "A well-paid summer job as a research assistant in Finland, open to students worldwide from 2nd year. Most projects are physics, computing or materials, so few suit biotechnology.",
+      bn: "ফিনল্যান্ডে গবেষণা সহকারীর ভালো বেতনের গ্রীষ্মকালীন কাজ, দ্বিতীয় বর্ষ থেকে সব দেশের পড়ুয়াদের জন্য। বেশিরভাগ প্রকল্প পদার্থবিদ্যা, কম্পিউটার বা উপাদান নিয়ে, তাই বায়োটেকনোলজির উপযোগী প্রকল্প কম।"
+    },
+    todo: {
+      en: ["Work full time on one research project on campus.", "One 2027 project that takes bachelor's students grows fungus threads (mycelium) to make new materials."],
+      bn: ["ক্যাম্পাসে একটি গবেষণা প্রকল্পে পুরো সময় কাজ করা।", "২০২৭-এর একটি প্রকল্পে স্নাতক পড়ুয়া নেয়, সেখানে ছত্রাকের সুতো (মাইসেলিয়াম) দিয়ে নতুন উপাদান তৈরি হয়।"]
+    },
+    who: {
+      en: ["Students in at least their 2nd year, from any country.", "Very good marks and excellent English.", "Your studies should suit the project you pick."],
+      bn: ["অন্তত দ্বিতীয় বর্ষের পড়ুয়া, যেকোনো দেশের।", "খুব ভালো নম্বর ও খুব ভালো ইংরেজি।", "যে প্রকল্প বাছবে, তোমার পড়াশোনা তার সঙ্গে মানানসই হতে হবে।"]
+    },
+    apply: {
+      en: ["Read the 2027 project list now. Each project says if bachelor's students can apply.", "Pick one to three projects.", "Ask a teacher for a recommendation letter now.", "Read the How to Apply page for the papers you must attach.", "The form opens on 7 January. Submit by 30 January to be safe. It closes at 3:29 am on 1 February in India.", "Interviews are in February, and results come in March."],
+      bn: ["এখনই ২০২৭-এর প্রকল্পের তালিকা পড়ো। স্নাতক পড়ুয়া চলবে কি না, প্রতিটিতে লেখা আছে।", "এক থেকে তিনটি প্রকল্প বাছো।", "এখনই একজন শিক্ষকের কাছে সুপারিশপত্র চাও।", "কোন কোন কাগজ লাগবে, তা How to Apply পাতায় পড়ে নাও।", "ফর্ম খুলবে ৭ জানুয়ারি। নিরাপদ থাকতে ৩০ জানুয়ারির মধ্যে জমা দাও। ভারতের সময়ে বন্ধ হবে ১ ফেব্রুয়ারি ভোর ৩:২৯।", "ইন্টারভিউ ফেব্রুয়ারিতে, ফল মার্চে।"]
+    },
+    unsure: {
+      en: ["We could not read the whole project list, so we do not know how many projects suit biotechnology.", "It runs until August, so it may clash with your 5th semester.", "They help you look for low-cost student housing, but you seem to pay for it yourself."],
+      bn: ["প্রকল্পের পুরো তালিকা আমরা পড়তে পারিনি, তাই বায়োটেকনোলজির উপযোগী কতগুলো আছে জানি না।", "এটি আগস্ট পর্যন্ত চলে, তাই পঞ্চম সেমেস্টারের সঙ্গে মিলে যেতে পারে।", "কম খরচের স্টুডেন্ট হাউজিং খুঁজতে তারা সাহায্য করে, তবে খরচ সম্ভবত নিজেকেই দিতে হবে।"]
+    },
+    docs: ["cv", "marks", "recommendation", "statement", "passport"],
+    rules: {},
+    link: "https://www.aalto.fi/en/aalto-university-science-institute-asci/aalto-university-science-institute-international-summer-research-programme",
+    sources: ["https://www.aalto.fi/sites/default/files/2026-12/AScI_summer_research_project_list_2027.pdf", "https://iiserconnect.com/aalto-asci-summer-research-programme-2027/"]
+  },
+  {
     id: "tezpur",
     kind: "expected",
     opens: "2027-04-01",
@@ -1090,6 +1129,8 @@ window.PLACES = {
 
 /* May be possible this summer, but there are no fixed or known dates. */
 window.WATCH = [
+  { name: { en: "ATREE internships, Bengaluru", bn: "ATREE ইন্টার্নশিপ, বেঙ্গালুরু" }, link: "https://www.atree.org/internship/", why: { en: "Nature and conservation research for bachelor's students, for at least 8 weeks. Open all year. Usually no pay, but some projects give a small amount. Email a researcher there and copy internship@atree.org, with your CV, the form, a letter of purpose and a reference letter.", bn: "স্নাতক পড়ুয়াদের জন্য প্রকৃতি ও সংরক্ষণ নিয়ে গবেষণা, অন্তত ৮ সপ্তাহ। সারা বছর খোলা। সাধারণত ভাতা নেই, তবে কিছু প্রকল্পে অল্প টাকা দেয়। সেখানকার একজন গবেষককে ইমেল করো, কপি দাও internship@atree.org-তে। সঙ্গে CV, ফর্ম, উদ্দেশ্য জানিয়ে চিঠি আর একটি সুপারিশপত্র দাও।" } },
+  { name: { en: "Guwahati Biotech Park internships, Assam", bn: "গুয়াহাটি বায়োটেক পার্ক ইন্টার্নশিপ, অসম" }, link: "https://www.guwahatibiotechpark.com/internship-project-dissertation/", why: { en: "Molecular biology, microbiology and lab instrument work for biotechnology students, from 2 weeks to 6 months. The winter session is closed, and the summer one is not announced yet. We could not find the fee or pay, so ask before you register.", bn: "বায়োটেকনোলজি পড়ুয়াদের জন্য মলিকিউলার বায়োলজি, মাইক্রোবায়োলজি ও ল্যাবের যন্ত্রের কাজ, ২ সপ্তাহ থেকে ৬ মাস। শীতের সেশন বন্ধ, গ্রীষ্মেরটা এখনও ঘোষণা হয়নি। ফি বা ভাতা কত জানা যায়নি, তাই নাম লেখানোর আগে জিজ্ঞেস করো।" } },
   { name: { en: "Microbiology Society Vacation Studentship (closes 10 February)", bn: "মাইক্রোবায়োলজি সোসাইটি ভ্যাকেশন স্টুডেন্টশিপ (শেষ তারিখ ১০ ফেব্রুয়ারি)" }, link: "https://microbiologysociety.org/grants-prizes/all-grants/vacation-studentships.html", why: { en: "A UK society pays £461 a week for 6 to 8 weeks of summer lab work. The lab can be in India, but you and the professor must be in the same country. The professor must already be a full member, and they apply for you. You need two years finished before it starts and must not be in your final year. Ask microbiology professors now if they are members.", bn: "ব্রিটেনের একটি সোসাইটি গ্রীষ্মে ৬ থেকে ৮ সপ্তাহ ল্যাবের কাজের জন্য সপ্তাহে £৪৬১ দেয়। ল্যাব ভারতেও হতে পারে, তবে তুমি আর অধ্যাপক একই দেশে থাকতে হবে। অধ্যাপককে আগে থেকেই পূর্ণ সদস্য হতে হবে, আবেদনও তিনিই করবেন। শুরুর আগে দুই বছর শেষ হতে হবে, আর শেষ বর্ষে থাকা চলবে না। মাইক্রোবায়োলজির অধ্যাপকদের এখনই জিজ্ঞেস করো তাঁরা সদস্য কি না।" } },
   { name: { en: "Biochemical Society research studentship (opens end of February)", bn: "বায়োকেমিক্যাল সোসাইটি রিসার্চ স্টুডেন্টশিপ (ফেব্রুয়ারির শেষে খোলে)" }, link: "https://www.biochemistry.org/grants-and-awards/grants-and-bursaries/summer-vacation-studentships/research-studentship", why: { en: "Pays for 4 to 6 weeks in a lab anywhere in the world, between July and September. Overseas students can apply. The last rate was £445 a week. The professor must have been a member for 6 to 12 months, and you apply together. Last year it closed on 6 April. The 2027 last date is not posted. July may clash with your classes.", bn: "জুলাই থেকে সেপ্টেম্বরের মধ্যে পৃথিবীর যেকোনো ল্যাবে ৪ থেকে ৬ সপ্তাহের খরচ দেয়। ব্রিটেনের বাইরের পড়ুয়ারাও আবেদন করতে পারে। গতবারের হার ছিল সপ্তাহে £৪৪৫। অধ্যাপককে ৬ থেকে ১২ মাস ধরে সদস্য হতে হবে, আবেদন দুজনে মিলে। গত বছর শেষ তারিখ ছিল ৬ এপ্রিল। ২০২৭-এর শেষ তারিখ জানানো হয়নি। জুলাইয়ে তোমার ক্লাসের সঙ্গে মিলে যেতে পারে।" } },
   { name: { en: "IISER Berhampur summer internship, Odisha", bn: "IISER বহরমপুর সামার ইন্টার্নশিপ, ওড়িশা" }, link: "https://www.iiserbpr.ac.in/all-forms/AA", why: { en: "Takes summer interns from other colleges. First email a professor there. Once they agree, send the external student form with your college's no-objection letter. No pay is given. The hostel was ₹1,750 a month plus food, and a room is not guaranteed. We found no last date or year-of-study rule, so ask the professor.", bn: "অন্য কলেজের পড়ুয়াদের গ্রীষ্মে ইন্টার্ন হিসেবে নেয়। আগে সেখানকার একজন অধ্যাপককে ইমেল করো। তিনি রাজি হলে কলেজের অনাপত্তি পত্রসহ বাইরের পড়ুয়াদের ফর্ম পাঠাও। ভাতা নেই। হস্টেল ছিল মাসে ₹১,৭৫০, খাওয়া আলাদা, আর ঘর পাওয়া নিশ্চিত নয়। শেষ তারিখ বা কোন বর্ষ চলবে, তা পাওয়া যায়নি, তাই অধ্যাপককে জিজ্ঞেস করো।" } },
