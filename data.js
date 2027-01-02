@@ -8,7 +8,7 @@
    places: cities from PLACES below, "abroad", or "any" for anywhere in India. Used by the "Where" filter.
    rules: used by the "Can I apply?" check. Only put rules a source actually states. */
 
-window.CHECKED_ON = "2027-01-01";
+window.CHECKED_ON = "2027-01-02";
 
 window.LISTINGS = [
   {
@@ -1072,6 +1072,7 @@ window.WATCH = [
 
 /* Not possible for this summer, worth planning for in 3rd year. */
 window.NEXT_YEAR = [
+  { name: { en: "Washington University international research internship, St. Louis, USA", bn: "ওয়াশিংটন ইউনিভার্সিটি আন্তর্জাতিক রিসার্চ ইন্টার্নশিপ, সেন্ট লুইস, আমেরিকা" }, why: { en: "About ten weeks of summer research in the engineering school, including biomedical engineering. Only for students in their second-last year, which is 3rd year in a B.Tech. Reported pay is $3,000 with housing. The 2027 form closes on 18 January, so look for the next one from December. It needs a professor's reference and an English test score.", bn: "ইঞ্জিনিয়ারিং স্কুলে গ্রীষ্মে প্রায় দশ সপ্তাহের গবেষণা, বায়োমেডিক্যাল ইঞ্জিনিয়ারিংও আছে। শুধু শেষ বর্ষের আগের বর্ষের পড়ুয়াদের জন্য, B.Tech-এ যা তৃতীয় বর্ষ। জানা গেছে ভাতা $৩,০০০, সঙ্গে থাকার জায়গা। ২০২৭-এর ফর্ম বন্ধ হবে ১৮ জানুয়ারি, তাই পরেরটা ডিসেম্বর থেকে খোঁজো। একজন অধ্যাপকের সুপারিশ আর ইংরেজি পরীক্ষার স্কোর লাগে।" } },
   { name: { en: "PSI Summer Student Programme, Switzerland", bn: "PSI সামার স্টুডেন্ট প্রোগ্রাম, সুইজারল্যান্ড" }, why: { en: "8 to 12 weeks at a large Swiss research centre, with life science projects and money for living costs. You need three years of university. The 2027 form closes on 31 January. Ask if students from India can apply.", bn: "সুইজারল্যান্ডের একটি বড় গবেষণাকেন্দ্রে ৮ থেকে ১২ সপ্তাহ, জীববিজ্ঞানের প্রকল্পও আছে, থাকার খরচে সাহায্য মেলে। বিশ্ববিদ্যালয়ের তিন বছর পূর্ণ হতে হয়। ২০২৭-এর ফর্ম বন্ধ হবে ৩১ জানুয়ারি। ভারত থেকে আবেদন করা যায় কি না জিজ্ঞেস করো।" } },
   { name: { en: "HZDR Summer Student Program, Dresden, Germany", bn: "HZDR সামার স্টুডেন্ট প্রোগ্রাম, ড্রেসডেন, জার্মানি" }, why: { en: "Eight weeks of research, biology included. You must have finished three years of university by the end of September. The 2027 form is open from November to 24 January.", bn: "আট সপ্তাহের গবেষণা, জীববিজ্ঞানও আছে। সেপ্টেম্বরের শেষে বিশ্ববিদ্যালয়ের তিন বছর পূর্ণ হতে হয়। ২০২৭-এর ফর্ম খোলা নভেম্বর থেকে ২৪ জানুয়ারি।" } },
   { name: { en: "UTRIP, University of Tokyo, Japan", bn: "UTRIP, টোকিও বিশ্ববিদ্যালয়, জাপান" }, why: { en: "Six weeks of research with free housing and money towards travel. You need one full year of college finished. The 2027 form reportedly closed on 25 December, so look again next December.", bn: "ছয় সপ্তাহের গবেষণা, থাকা বিনামূল্যে, যাতায়াতের জন্যও কিছু টাকা দেওয়া হয়। কলেজের পুরো এক বছর শেষ হতে হয়। জানা গেছে, ২০২৭-এর ফর্ম বন্ধ হয়েছে ২৫ ডিসেম্বর, তাই আগামী ডিসেম্বরে আবার দেখো।" } },
