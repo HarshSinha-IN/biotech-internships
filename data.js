@@ -630,6 +630,44 @@ window.LISTINGS = [
     sources: ["https://dipp.cmcb.tu-dresden.de/ausschreibung?0=&amp=&call=internships-2027", "https://www.biotecnika.com/imprs-dresden-internship-2027/"]
   },
   {
+    id: "smtb",
+    kind: "dated",
+    closes: "2027-01-15",
+    fit: "tough",
+    paid: true, abroad: true, remote: false,
+    places: ["abroad"],
+    name: { en: "SMTB life sciences summer grant", bn: "SMTB লাইফ সায়েন্সেস সামার গ্রান্ট" },
+    host: { en: "School of Molecular and Theoretical Biology, for a lab you find", bn: "স্কুল অফ মলিকিউলার অ্যান্ড থিওরেটিক্যাল বায়োলজি, ল্যাব তোমার পছন্দের" },
+    city: { en: "Any country, wherever your lab is", bn: "যে দেশে তোমার ল্যাব, সেখানে" },
+    pay: { en: "Return flight and living costs. Amount not given", bn: "যাতায়াতের বিমান ভাড়া ও থাকা-খাওয়ার খরচ। পরিমাণ লেখা নেই" },
+    length: { en: "6 weeks to 3 months, in summer 2027", bn: "৬ সপ্তাহ থেকে ৩ মাস, ২০২৭-এর গ্রীষ্মে" },
+    fee: { en: "None mentioned", bn: "কোনো ফি-র উল্লেখ নেই" },
+    summary: {
+      en: "Money for a summer of research in a biology lab anywhere in the world. You must find the lab yourself, and it must say yes before 15 January.",
+      bn: "পৃথিবীর যেকোনো জায়গার জীববিজ্ঞান ল্যাবে এক গ্রীষ্ম গবেষণার খরচ। ল্যাব নিজেকেই খুঁজতে হবে, আর ১৫ জানুয়ারির আগে তাদের রাজি হতে হবে।"
+    },
+    todo: {
+      en: ["Do a life sciences research project in the lab that agreed to take you."],
+      bn: ["যে ল্যাব রাজি হয়েছে, সেখানে জীববিজ্ঞানের একটি গবেষণা প্রকল্প করা।"]
+    },
+    who: {
+      en: ["Bachelor's or master's students who have not been admitted to a PhD.", "You need a host lab before you apply.", "One application only, for one lab."],
+      bn: ["স্নাতক বা স্নাতকোত্তর পড়ুয়া, যারা এখনও PhD-তে ভর্তি হয়নি।", "আবেদনের আগেই একটি ল্যাব ঠিক করতে হবে।", "একটিই আবেদন, একটি ল্যাবের জন্য।"]
+    },
+    apply: {
+      en: ["Email labs today. Say who you are, why their work interests you, and that this grant could pay your costs.", "Ask the lab that says yes to email its confirmation straight to the programme, with your dates and a line saying it will help with your visa.", "Write your research plan and why you want to go.", "Fill in the form and add your CV in English.", "Submit by 14 January to be safe. It closes at 23:59 UTC on 15 January, which is 5:29 am on 16 January in India.", "Results come by mid-April."],
+      bn: ["আজই ল্যাবগুলোকে ইমেল করো। তুমি কে, তাদের কাজ কেন ভালো লাগে, আর এই গ্রান্ট তোমার খরচ দিতে পারে, তা লেখো।", "যে ল্যাব রাজি হবে, তাকে বলো সরাসরি প্রোগ্রামকে ইমেলে সম্মতি জানাতে। তাতে তোমার তারিখ আর ভিসায় সাহায্যের কথা থাকবে।", "গবেষণার পরিকল্পনা আর কেন যেতে চাও, তা লেখো।", "ফর্ম পূরণ করে ইংরেজিতে লেখা CV যোগ করো।", "নিরাপদ থাকতে ১৪ জানুয়ারির মধ্যে জমা দাও। বন্ধ হবে ১৫ জানুয়ারি ২৩:৫৯ UTC-তে, ভারতে তখন ১৬ জানুয়ারি ভোর ৫:২৯।", "ফল জানা যাবে এপ্রিলের মাঝামাঝির মধ্যে।"]
+    },
+    unsure: {
+      en: ["We found no rule about country, but India is not named either. Email them to check.", "The amount for living costs is not given.", "We could not confirm if your lab can be in India."],
+      bn: ["কোন দেশের পড়ুয়া চলবে, তেমন কোনো নিয়ম পাইনি, তবে ভারতের নামও লেখা নেই। ইমেল করে জেনে নাও।", "থাকা-খাওয়ার জন্য কত টাকা, তা লেখা নেই।", "ল্যাব ভারতে হতে পারে কি না, নিশ্চিত হওয়া যায়নি।"]
+    },
+    docs: ["acceptance", "statement", "cv", "passport"],
+    rules: {},
+    link: "https://molbioschool.org/en/school/news/summer-internships-2027/",
+    sources: ["https://molbioschool.org/en/alumni/scholarship/"]
+  },
+  {
     id: "tezpur",
     kind: "expected",
     opens: "2027-04-01",
